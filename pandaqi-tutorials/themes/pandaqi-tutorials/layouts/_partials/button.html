@@ -4,7 +4,7 @@
 {{- end -}}
 
 {{- $content := or .content "" -}}
-{{- $rand := index (seq 8 | shuffle) 0 -}}
+{{- $rand := add 1 (mod (len (printf "%s|%s" $url $content)) 8) -}}
 {{- $class := or .class "" -}}
 {{- $id := or .id "" -}}
 

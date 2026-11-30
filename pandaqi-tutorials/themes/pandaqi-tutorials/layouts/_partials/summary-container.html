@@ -2,9 +2,6 @@
 {{ $context := .context }}
 {{ $class := or .class "" }}
 {{ $pages := .pages }}
-{{ if eq $layout_style "grid" }}
-    {{ $pages = $pages | shuffle }}
-{{ end }}
 {{ $num_pages := len $pages }}
 
 <div class="summary-container summary-{{ $layout_style }} {{ $class }}" data-count="{{ $num_pages }}">
