@@ -6,12 +6,20 @@
 	<main class="padding">
 		<div class="front-page-explanation-flexbox">
 			<div>
-				<img src="{{ "theme/front-page-image.webp" | relURL }}" alt="Pandaqi Tutorials">
+				<img src="{{ "theme/front-page-image.webp" | relURL }}" alt="Pandaqi Tutorials logo">
 			</div>
 			<div class="frontpage-text">
 				{{ .Content }}
+
+				<div class="frontpage-actions">
+					<a class="frontpage-cta" href="{{ "programming/learn-to-code/" | relURL }}">Start with Learn to Code</a>
+					<a class="frontpage-secondary" href="#all-courses">Browse all courses</a>
+				</div>
+				<p class="frontpage-note">Free forever · No account needed · {{ len .Site.Sections }} subject areas</p>
 			</div>
 		</div>
+
+		<h2 id="all-courses">All courses</h2>
 
 		{{ $pages := (where .Site.Pages ".Params.type" "==" "course") }}
 		

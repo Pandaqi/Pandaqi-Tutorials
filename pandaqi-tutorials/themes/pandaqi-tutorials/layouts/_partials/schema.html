@@ -1,0 +1,107 @@
+{{ $siteName := .Site.Title }}
+{{ $siteURL := .Site.Home.Permalink }}
+{{ $siteDescription := .Site.Params.description | default "Free, playful tutorials in programming, writing, design, music, health and more." }}
+{{ $person := dict
+    "@type" "Person"
+    "name" "Tiamo Pastoor"
+    "url" "https://tiamopastoor.com"
+    "jobTitle" "Writer, composer and game developer"
+    "sameAs" (slice "https://pandaqi.com" "https://tiamopastoor.com" "https://github.com/Pandaqi")
+}}
+{{ $publisher := dict
+    "@type" "Organization"
+    "name" "Pandaqi"
+    "url" "https://pandaqi.com"
+    "founder" $person
+    "sameAs" (slice "https://pandaqi.com" "https://tiamopastoor.com" "https://github.com/Pandaqi")
+}}
+{{ $website := dict
+    "@type" "WebSite"
+    "name" $siteName
+    "url" $siteURL
+    "description" $siteDescription
+    "inLanguage" "en"
+    "publisher" $publisher
+}}
+
+{{ $description := "" }}
+{{ with .Description }}{{ $description = . }}{{ end }}
+{{ if not $description }}{{ with .Params.description }}{{ $description = . }}{{ end }}{{ end }}
+{{ if not $description }}{{ $description = .Summary | plainify | truncate 160 }}{{ end }}
+{{ if not $description }}{{ $description = $siteDescription }}{{ end }}
+
+{{ $graph := slice }}
+
+{{ if .IsHome }}
+    {{ $graph = $graph | append $website $person }}
+
+    {{ $courses := slice }}
+    {{ $position := 0 }}
+    {{ range where .Site.Pages ".Params.type" "eq" "course" }}
+        {{ $position = add $position 1 }}
+        {{ $courses = $courses | append (dict
+            "@type" "ListItem"
+            "position" $position
+            "name" .Title
+            "url" .Permalink
+        ) }}
+    {{ end }}
+    {{ with $courses }}
+        {{ $graph = $graph | append (dict
+            "@type" "ItemList"
+            "name" "Courses"
+            "itemListElement" .
+        ) }}
+    {{ end }}
+{{ else }}
+    {{ $pageType := "WebPage" }}
+    {{ if eq .Params.type "course" }}{{ $pageType = "Course" }}{{ end }}
+    {{ if eq .Params.type "article" }}{{ $pageType = "Article" }}{{ end }}
+
+    {{ $page := dict
+        "@type" $pageType
+        "name" .Title
+        "url" .Permalink
+        "description" $description
+        "inLanguage" "en"
+        "isPartOf" (dict "@type" "WebSite" "name" $siteName "url" $siteURL)
+        "publisher" $publisher
+    }}
+
+    {{ if eq $pageType "Course" }}
+        {{ $page = merge $page (dict "isAccessibleForFree" true "provider" $publisher) }}
+    {{ else if eq $pageType "Article" }}
+        {{ $page = merge $page (dict "author" $person "headline" .Title) }}
+    {{ end }}
+
+    {{ $graph = $graph | append $page }}
+
+    {{ $crumbs := slice }}
+    {{ $position := 0 }}
+    {{ range .Ancestors.Reverse }}
+        {{ $position = add $position 1 }}
+        {{ $crumbs = $crumbs | append (dict
+            "@type" "ListItem"
+            "position" $position
+            "name" .Title
+            "item" .Permalink
+        ) }}
+    {{ end }}
+    {{ if not .IsHome }}
+        {{ $position = add $position 1 }}
+        {{ $crumbs = $crumbs | append (dict
+            "@type" "ListItem"
+            "position" $position
+            "name" .Title
+            "item" .Permalink
+        ) }}
+    {{ end }}
+    {{ with $crumbs }}
+        {{ $graph = $graph | append (dict
+            "@type" "BreadcrumbList"
+            "itemListElement" .
+        ) }}
+    {{ end }}
+{{ end }}
+
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

@@ -1,6 +1,14 @@
 {{ if not .Site.Params.testOnlyCriticalStyle }}
     {{ $options := (dict "targetPath" "css/style.css" "outputStyle" "compressed" "transpiler" "dartsass") }}
-    {{ $style := resources.Get "sass/style.scss" | css.Sass $options | fingerprint }}
+    {{ $site := resources.Get "sass/style.scss" | css.Sass $options }}
+
+    {{/* The widget stylesheets come from the @pandaqi/pq-* packages, so there is exactly one copy of them. */}}
+    {{ $parts := slice $site }}
+    {{ range resources.Match "node_modules/@pandaqi/pq-*/dist/styles.css" }}
+        {{ $parts = $parts | append . }}
+    {{ end }}
+
+    {{ $style := resources.Concat "css/style.css" $parts | fingerprint }}
     <script>
 		const head = document.getElementsByTagName("head")[0];
 		let cssLink = document.createElement("link");

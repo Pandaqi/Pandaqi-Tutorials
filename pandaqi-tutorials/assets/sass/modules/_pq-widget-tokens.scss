@@ -1,0 +1,20 @@
+@use "sass:map";
+@use "critical_modules/globals" as g;
+
+/* The widget stylesheets shipped by @pandaqi/pq-* read their colours from CSS custom properties,
+ * and fall back to a sensible default when a page sets none of them. This file supplies the values
+ * for this site: one set per theme, so the widgets follow the rest of the design.
+ *
+ * Override any of these on any ancestor element to recolour a single widget. */
+@each $theme, $map in g.$themes {
+    .theme-#{$theme} {
+        --pq-font-header: #{'"' + g.$header-font + '"'};
+
+        --pq-button-bg: #{map.get($map, "midi-button-bg-color")};
+        --pq-overlay-text: #{map.get($map, "def-bg-color")};
+        --pq-overlay-bg: #{map.get($map, "transparent-bg-heavy")};
+
+        --pq-midi-canvas-bg: #{map.get($map, "midi-canvas-bg-color")};
+        --pq-midi-error: #{map.get($map, "midi-error-color")};
+    }
+}

@@ -10,6 +10,7 @@ pygmentsUseClasses = true
 pygmentsCodefences = true
 
 sectionPagesMenu = "main"
+enableRobotsTXT = true
 
 [pagination]
   pagerSize = 10
@@ -30,6 +31,8 @@ sectionPagesMenu = "main"
         table = true
 
 [params]
+    author = "Pandaqi"
+    description = 'Tutorials about anything and everything'
     testOnlyCriticalStyle = false
 
 [markup.highlight]
@@ -41,3 +44,29 @@ sectionPagesMenu = "main"
     lineNumbersInTable = false
     tabWidth = 4
     noClasses = false
+
+[module]
+    # A user mount for a component replaces that component's default mount, so the default `assets`
+    # mount is repeated here explicitly.
+    [[module.mounts]]
+        source = "assets"
+        target = "assets"
+    # The widget bundles in assets/js/vendor/*.ts import the @pandaqi/* npm packages. This mount is
+    # what lets Hugo's js.Build (esbuild) resolve those imports.
+    [[module.mounts]]
+        source = "node_modules"
+        target = "assets/node_modules"
+    # The widget markup (shortcodes and partials) is part of each npm package; mounting it into the
+    # layout component keeps a single copy, in the package, and none in this repository.
+    [[module.mounts]]
+        source = "node_modules/@pandaqi/pq-bamboo/dist/hugo"
+        target = "layouts"
+    [[module.mounts]]
+        source = "node_modules/@pandaqi/pq-daw/dist/hugo"
+        target = "layouts"
+    [[module.mounts]]
+        source = "node_modules/@pandaqi/pq-midi/dist/hugo"
+        target = "layouts"
+    [[module.mounts]]
+        source = "node_modules/@pandaqi/pq-paint/dist/hugo"
+        target = "layouts"

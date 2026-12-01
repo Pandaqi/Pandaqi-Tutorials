@@ -1,19 +1,39 @@
-@use "sass:math";
 @use "critical_modules/globals" as g;
 
 // Type 1: GRID summary container and summaries
 $hexagon-size: 8.0rem;
-$margin: 0.5rem;
-$offset: $hexagon-size * 1.732 + 4 * $margin - 0.05rem;
-$offset-reduced: $offset - 0.15rem;
-$bottom-margin-lost: $margin - $hexagon-size * 0.2885;
+$hexagon-height: $hexagon-size * 1.1547;
+$gap: 0.9rem;
+$step-x: $hexagon-size + $gap;
+$step-y: 8.0rem;
 
-$offset-pusher-width: 0.5 * $hexagon-size + $margin;
+$breakpoint-hex-to-square: 500px;
 
-$breakpoint-hex-to-square: 350px;
+// Width the grid needs for a given number of columns, including the room for a second, offset row.
+// Single-row grids skip that room; the padding calculation below handles it per item count.
+@function hex-grid-width($cols) {
+    @return $cols * $hexagon-size + ($cols - 1) * $gap + 0.5 * $step-x;
+}
+
+// Rows alternate between aligned and half-a-hex offset, so the hexagons interlock.
+// This only needs one rule per column count, because the column count is fixed per width range.
+@mixin hex-stagger($cols) {
+    $period: $cols * 2;
+
+    @for $i from ($cols + 1) through $period {
+        > .summary:nth-child(#{$period}n + #{$i}) {
+            left: (0.5 * $step-x);
+        }
+    }
+}
 
 .summary-container.summary-grid {
     filter: drop-shadow(0 0 4px black);
+    container: hexgrid / inline-size;
+
+    // Give the grid room to breathe above and below, especially on the short overview pages.
+    margin-block: clamp(2rem, 4vw, 3.5rem);
+    margin-inline: auto;
 
     a {
         .label {
@@ -62,29 +82,40 @@ $breakpoint-hex-to-square: 350px;
     }
 }
 
-@media all and (min-width: ($breakpoint-hex-to-square + 1px)) 
+@media all and (min-width: ($breakpoint-hex-to-square + 1px))
 {
     .summary-container.summary-grid {
         display: flex;
         clear: both;
 
         justify-content: center;
-        margin-bottom: -20*$bottom-margin-lost;
 
         .sub-container {
-            font-size: 0; // disable white space between inline block element
-            display: block;
+            --cols: 2;
+
+            display: grid;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            column-gap: $gap;
+            row-gap: 0;
+            grid-auto-rows: $step-y;
+            justify-content: center;
+
+            // Only a second (offset) row needs the extra room on the right. A single row stays
+            // perfectly centered, while multi-row grids reserve exactly half a step.
+            width: max-content;
+            max-width: 100%;
+            box-sizing: content-box;
+            margin: 0 auto;
+            padding-right: calc(clamp(0, var(--item-count) - var(--cols), 1) * #{0.5 * $step-x});
+            padding-bottom: ($hexagon-height - $step-y);
+            font-size: initial;
 
             article.summary, div.summary {
                 width: $hexagon-size;
-                margin: $margin;
-                height: ($hexagon-size * 1.1547);
-                display: inline-block;
-                font-size: initial;
-                clip-path: polygon(0% 25%, 0% 75%, 50% 100%, 100% 75%, 100% 25%, 50% 0%);
-                margin-bottom: $bottom-margin-lost;
-                
+                height: $hexagon-height;
+                margin: 0;
                 position: relative;
+                clip-path: polygon(0% 25%, 0% 75%, 50% 100%, 100% 75%, 100% 25%, 50% 0%);
                 transition: transform g.$def-trans;
 
                 a {
@@ -100,14 +131,59 @@ $breakpoint-hex-to-square: 350px;
                     transform: scale(1.1);
                 }
             }
+        }
+    }
+}
 
-            &:before {
-                content: "";
-                width: $offset-pusher-width;
-                float: left;
-                height: 120%;
-                shape-outside: repeating-linear-gradient(#0000 0 $offset-reduced, #000 0 $offset);
-            }
+// One fixed column count per width range. Container queries follow the grid's real width, so the
+// honeycomb still tiles correctly when the page is zoomed, the scrollbar appears, or padding changes.
+// These only apply above the hex breakpoint: below it the square cards must not receive row offsets.
+@media all and (min-width: ($breakpoint-hex-to-square + 1px)) {
+    @container hexgrid (min-width: #{hex-grid-width(2)}) and (max-width: #{hex-grid-width(3) - 0.01rem}) {
+        .summary-container.summary-grid .sub-container {
+            --cols: 2;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            @include hex-stagger(2);
+        }
+    }
+
+    @container hexgrid (min-width: #{hex-grid-width(3)}) and (max-width: #{hex-grid-width(4) - 0.01rem}) {
+        .summary-container.summary-grid .sub-container {
+            --cols: 3;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            @include hex-stagger(3);
+        }
+    }
+
+    @container hexgrid (min-width: #{hex-grid-width(4)}) and (max-width: #{hex-grid-width(5) - 0.01rem}) {
+        .summary-container.summary-grid .sub-container {
+            --cols: 4;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            @include hex-stagger(4);
+        }
+    }
+
+    @container hexgrid (min-width: #{hex-grid-width(5)}) and (max-width: #{hex-grid-width(6) - 0.01rem}) {
+        .summary-container.summary-grid .sub-container {
+            --cols: 5;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            @include hex-stagger(5);
+        }
+    }
+
+    @container hexgrid (min-width: #{hex-grid-width(6)}) and (max-width: #{hex-grid-width(7) - 0.01rem}) {
+        .summary-container.summary-grid .sub-container {
+            --cols: 6;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            @include hex-stagger(6);
+        }
+    }
+
+    @container hexgrid (min-width: #{hex-grid-width(7)}) {
+        .summary-container.summary-grid .sub-container {
+            --cols: 7;
+            grid-template-columns: repeat(min(var(--item-count), var(--cols)), $hexagon-size);
+            @include hex-stagger(7);
         }
     }
 }

@@ -16,10 +16,69 @@
 }
 
 .frontpage-text {
-	font-size: 0.9em;
+	font-size: 0.95em;
+	line-height: 1.6;
+	max-width: 60ch;
 
     a { 
         text-decoration: underline;
+    }
+}
+
+.frontpage-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75em 1.25em;
+    margin-top: 1.25em;
+}
+
+.frontpage-text .frontpage-cta {
+    text-decoration: none;
+}
+
+.frontpage-cta {
+    display: inline-block;
+    padding: 0.65em 1.2em;
+    border-radius: 0.35em;
+    font-family: g.$header-font;
+    font-weight: 700;
+    text-decoration: none;
+    transition: filter g.$def-trans, transform g.$def-trans;
+
+    @include g.themed() {
+        color: g.t("header-footer-text-color");
+        background-color: g.t("header-footer-bg-color");
+        border: 2px solid g.t("header-footer-border-color");
+    }
+
+    &:hover {
+        filter: brightness(1.08);
+        transform: translateY(-1px);
+    }
+}
+
+.frontpage-secondary {
+    font-weight: 600;
+    text-decoration: underline 2px currentColor;
+    text-underline-offset: 0.2em;
+}
+
+.frontpage-note {
+    margin-top: 0.75em;
+    font-size: 0.85em;
+    opacity: 0.85;
+}
+
+#all-courses {
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    text-align: center;
+    padding-left: 0;
+    margin: 3rem 0 1.5rem;
+
+    // The homepage heading stands on its own; the little divider hexagon is for headings in prose.
+    &::before {
+        display: none;
     }
 }
 
@@ -39,7 +98,9 @@
         text-align: center;
         margin: 0;
         padding-top: 11vw;
-        font-size: 5vw;
+        font-size: clamp(2.25rem, 5vw, 4rem);
+        letter-spacing: 0.02em;
         color: #BAFFEB;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
     }
 }

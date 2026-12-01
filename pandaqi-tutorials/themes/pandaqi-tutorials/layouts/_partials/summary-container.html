@@ -4,7 +4,7 @@
 {{ $pages := .pages }}
 {{ $num_pages := len $pages }}
 
-<div class="summary-container summary-{{ $layout_style }} {{ $class }}" data-count="{{ $num_pages }}">
+<div class="summary-container summary-{{ $layout_style }} {{ $class }}" data-count="{{ $num_pages }}" style="--item-count: {{ $num_pages }}">
     <nav class="sub-container">
         {{ range $pages }}
             {{ if eq $layout_style "grid" }}

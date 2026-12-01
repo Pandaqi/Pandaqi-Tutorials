@@ -1,0 +1,22 @@
+{
+  "name": "pandaqi-tutorials",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Hugo site behind pandaqi.com/tutorials.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Pandaqi",
+  "homepage": "https://pandaqi.com/tutorials/",
+  "repository": { "type": "git", "url": "git+https://github.com/Pandaqi/Pandaqi-Tutorials.git" },
+  "scripts": {
+    "build": "hugo --gc --minify",
+    "dev": "hugo server"
+  },
+  "dependencies": {
+    "@pandaqi/pq-bamboo": "file:../../../Shared/pq-bamboo",
+    "@pandaqi/pq-daw": "file:../../../Shared/pq-daw",
+    "@pandaqi/pq-midi": "file:../../../Shared/pq-midi",
+    "@pandaqi/pq-paint": "file:../../../Shared/pq-paint",
+    "@pandaqi/pq-words": "file:../../../Shared/pq-words"
+  }
+}

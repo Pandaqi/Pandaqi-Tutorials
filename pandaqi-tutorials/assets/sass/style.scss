@@ -14,8 +14,15 @@
 @use "modules/masked-links";
 @use "modules/core-blocks";
 @use "modules/pagination";
-@use "modules/midi";
-@use "modules/daw";
-@use "modules/bamboo";
-@use "modules/paint";
 @use "modules/data-transformation";
+@use "modules/pq-widget-tokens";
+
+/* Respect the visitor's reduced-motion preference across the whole site. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

@@ -14,9 +14,7 @@
 
 {{ $title := delimit $slice " | " }}
 {{ if .IsHome }}
-    {{ $title = "Homepage | Pandaqi Tutorials | Free learning for everyone" }}
+    {{ $title = "Pandaqi Tutorials | Free learning for everyone" }}
 {{ end }}
 
-<title>
-    {{ $title }}
-</title>
+{{ return $title }}

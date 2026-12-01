@@ -211,29 +211,29 @@ $arrow-margin: 0.25em;
 }
 
 $colorschemes-light: (
-    style-writing: ("col": #f7e2ff, "bg": #9b59b6, "border": #81B200, "h": #ffdcff, "toc": #eea3ee),
+    style-writing: ("col": #f7e2ff, "bg": #7d3b96, "border": #81B200, "h": #ffdcff, "toc": #eea3ee),
     //style-writing-alt: ("col": #402401, "bg": #C1FF4C, "border": #6EE83A, "h": #354d08, "toc": black),
 
-    style-general-knowledge: ("col": #370517, "bg": #FF5A95, "border": #FFEF47, "h": #ffe2ed, "toc": #ffc8dc),
+    style-general-knowledge: ("col": #370517, "bg": #FF5A95, "border": #FFEF47, "h": #370517, "toc": #ffc8dc),
     //style-general-knowledge-alt: ("col": #402401, "bg": #FF5DA0, "border": #E84E49, "h": white, "toc": black),
 
     style-visual: ("col": #022222, "bg": #7cbbbb, "border": #FF7C2F, "h": #044545, "toc": #a7e7e7),
     //style-visual-alt: ("col": #fff, "bg": #2c3e50, "border": #2F97FF, "h": white, "toc": black),
 
-    style-life-skills: ("col": #ffd2ce, "bg": #c0392b, "border": #ffee37, "h": #ffe2df, "toc": #f7adad),
+    style-life-skills: ("col": #ffd2ce, "bg": #a62c1f, "border": #ffee37, "h": #ffe2df, "toc": #f7adad),
     //style-life-skills-alt: ("col": #402401, "bg": #FF5DA0, "border": #E84E49, "h": white, "toc": black),
 
     style-audio: ("col": #402401, "bg": #f1c40f, "border": #B218A6, "h": #363100, "toc": #f4d96d),
     //style-audio-alt: ("col": #402401, "bg": #FFB52F, "border": #4451B2, "h": white, "toc": black),
 
-    style-programming: ("col": #fff, "bg": #3FB186, "border": #FF532F, "h": white, "toc": #73e7bb),
+    style-programming: ("col": #08291f, "bg": #3FB186, "border": #FF532F, "h": #0b3a2b, "toc": #73e7bb),
     //style-programming-alt: ("col": #fff, "bg": #2ecc71, "border": #FF3E2F, "h": white, "toc": black),
 
     style-article: ("col": #402401, "bg": transparent, "border": #eeb850, "h": #402401, "toc": black),
-    style-overview: ("col": #53142c, "bg": #ffa7c9, "border": #bb3b81, "h": white, "toc": black),
-    style-support: ("col": #402401, "bg": #fbcf77, "border": #e67e22, "h": white, "toc": black),
-    style-nav: ("col": #402401, "bg": beige, "border": #eeb850, "h": white, "toc": black),
-    style-quiz: ("col": #0a274b, "bg": #77a3fb, "border": #8d77fb, "h": white, "toc": black),
+    style-overview: ("col": #53142c, "bg": #ffa7c9, "border": #bb3b81, "h": #53142c, "toc": black),
+    style-support: ("col": #402401, "bg": #fbcf77, "border": #e67e22, "h": #402401, "toc": black),
+    style-nav: ("col": #402401, "bg": beige, "border": #eeb850, "h": #402401, "toc": black),
+    style-quiz: ("col": #0a274b, "bg": #77a3fb, "border": #8d77fb, "h": #0a274b, "toc": black),
 
     //style-video: ("col": #fff, "bg": brown, "border": #ffdfdf, "h": white, "toc": black),
 
@@ -242,7 +242,7 @@ $colorschemes-light: (
 $colorschemes-dark: (
     style-writing: ("col": #dba2f0, "bg": #45105a, "border": #81B200, "h": #ddaaf1, "toc": #783991),
     style-general-knowledge: ("col": #f8a4c3, "bg": #5d132d, "border": #837b21, "h": #eba9c3, "toc": #631b36),
-    style-visual: ("col": #8ff2f2, "bg": #1f7777, "border": #9e5327, "h": #adfbfb, "toc": #0b4141),
+    style-visual: ("col": #8ff2f2, "bg": #1b6a6a, "border": #9e5327, "h": #adfbfb, "toc": #0b4141),
     style-life-skills: ("col": #d9a49f, "bg": #59160f, "border": #ada224, "h": #cd9e98, "toc": #721e1e),
     style-audio: ("col": #e9b87c, "bg": #5e4e0c, "border": #ba34ae, "h": #dacb41, "toc": #53450a),
     style-programming: ("col": #a2f2d3, "bg": #0f4e36, "border": #8f2915, "h": #a2f2d3, "toc": #196d4d),
@@ -312,7 +312,7 @@ $themes: (
 		support-link-color: #ffdec1,
         support-link-bg-color: #7b491a,
 
-        prerequisite-link-color: #99a238,
+        prerequisite-link-color: #5c6a10,
 
         toc-text-color: #53142c,
         toc-text-color-hover: black,
@@ -330,7 +330,7 @@ $themes: (
         footer-link-color: hsl(152, 79%, 15%),
         footer-link-bg-color: rgb(220, 245, 225),
         footer-link-color-hover: rgb(220, 245, 226),
-        footer-link-bg-color-hover: hsl(146, 76%, 35%)
+        footer-link-bg-color-hover: hsl(146, 76%, 25%)
     ),
 
     dark: (
@@ -402,7 +402,7 @@ $themes: (
 
         footer-link-color:  rgb(220, 245, 225),
         footer-link-bg-color: hsl(152, 78%, 21%),
-        footer-link-color-hover: hsl(146, 76%, 35%),
+        footer-link-color-hover: hsl(146, 76%, 22%),
         footer-link-bg-color-hover:  rgb(220, 245, 226),
 
         //footer-link-color: beige,

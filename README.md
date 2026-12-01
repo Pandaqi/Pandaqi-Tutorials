@@ -30,6 +30,26 @@ Nothing is hidden or changed for this public version. It's the actual website, a
 
 I'm open sourcing all my websites in an effort towards an open world based on sharing and transparency. It's the least I can do.
 
+## Building
+
+The site is a Hugo project *plus* an npm package: the widget bundles in
+`pandaqi-tutorials/assets/js/vendor/*.ts` import the five `@pandaqi/pq-*` packages. `config.toml`
+mounts `node_modules` into Hugo's asset filesystem so `js.Build` can resolve them, and mounts each package's
+`dist/hugo` into the layout component so the widget shortcodes and partials also come from npm.
+The widget stylesheets are the packages' `dist/styles.css` files, concatenated into the site's
+stylesheet by `lazy-load.html`; the site only supplies their theme values, as CSS custom properties,
+in `pandaqi-tutorials/assets/sass/modules/_pq-widget-tokens.scss`.
+
+```bash
+cd pandaqi-tutorials
+bun install     # once, and after any dependency change
+bun run dev     # hugo server
+bun run build   # hugo --gc --minify
+```
+
+Any automated build must run `bun install` before `hugo`; without `node_modules` the widget bundles
+cannot resolve `@pandaqi/*` and the build fails.
+
 ## Roadmap
 
 Several more courses and tools/widgets are planned. 

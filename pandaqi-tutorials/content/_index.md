@@ -1,5 +1,6 @@
 ---
 title: "Pandaqi Tutorials"
+description: "Free, playful courses in programming, writing, design, music, health and more. No sign-up, no AI-generated content, just clear explanations and practice."
 ---
 
 Welcome to my tutorial website! Pick a course and start reading. 

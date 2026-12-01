@@ -1,23 +1,22 @@
 {{ $params := .Page.Params }}
 
 {{ if $params.bamboo }}
-    {{ $res := resources.Get "js/pq_bamboo/main.ts" | js.Build "js/lib-pqBamboo.js" | minify | fingerprint }}
-    {{ $workerSource := resources.Get "js/pq_bamboo/pqBamboo-webworker.js" }}
-    {{ $webworker := $workerSource | resources.ExecuteAsTemplate "js/pq_bamboo/pqBamboo-worker.js" (dict "libURL" $res.RelPermalink) | minify | fingerprint }}
+    {{ $res := resources.Get "js/vendor/bamboo.ts" | js.Build "js/lib-pqBamboo.js" | minify | fingerprint }}
+    {{ $worker := resources.Get "js/vendor/bamboo-worker.ts" | js.Build "js/lib-pqBamboo-worker.js" | minify | fingerprint }}
     {{ $res.Publish }}
-    {{ $webworker.Publish }}
-    <script>window.PQ_BAMBOO_WORKER_URL = "{{ $webworker.RelPermalink | safeJS }}";</script>
+    {{ $worker.Publish }}
+    <script>window.PQ_BAMBOO_WORKER_URL = "{{ $worker.RelPermalink | safeJS }}";</script>
     <script defer src="{{ $res.RelPermalink }}"></script>
 {{ end }}
 
 {{ if $params.midi }}
-    {{ $res := resources.Get "js/pq_midi/main.ts" | js.Build "js/lib-pqMidi.js" | minify | fingerprint }}
+    {{ $res := resources.Get "js/vendor/midi.ts" | js.Build "js/lib-pqMidi.js" | minify | fingerprint }}
     {{ $res.Publish }}
     <script defer src="{{ $res.RelPermalink }}"></script>
 {{ end }}
 
 {{ if $params.daw }}
-    {{ $res := resources.Get "js/pq_daw/main.ts" | js.Build "js/lib-pqDaw.js" | minify | fingerprint }}
+    {{ $res := resources.Get "js/vendor/daw.ts" | js.Build "js/lib-pqDaw.js" | minify | fingerprint }}
     {{ $res.Publish }}
     <script defer src="{{ $res.RelPermalink }}"></script>
 {{ end }}
@@ -29,7 +28,7 @@
 {{ end }}
 
 {{ if $params.paint }}
-    {{ $res := resources.Get "js/pq_paint/main.ts" | js.Build "js/lib-pqPaint.js" | minify | fingerprint }}
+    {{ $res := resources.Get "js/vendor/paint.ts" | js.Build "js/lib-pqPaint.js" | minify | fingerprint }}
     {{ $res.Publish }}
     <script defer src="{{ $res.RelPermalink }}"></script>
 {{ end }}
