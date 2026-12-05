@@ -55,7 +55,7 @@ The `-image` property accepts a URL to an image. But it also accepts a _gradient
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 p {
-  background-image: url(/tutorials/programming/websites/css/background/panda_image.png);
+  background-image: url(/programming/websites/css/background/panda_image.png);
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -88,8 +88,8 @@ div {
   background-color: green;
   width: 100px;
   height: 100px;
-  mask-image: url(/tutorials/programming/websites/css/background/panda_image.png);
-  -webkit-mask-image: url(/tutorials/programming/websites/css/background/panda_image.png);
+  mask-image: url(/programming/websites/css/background/panda_image.png);
+  -webkit-mask-image: url(/programming/websites/css/background/panda_image.png);
   mask-size: contain;
   -webkit-mask-size: contain;
 }
@@ -138,7 +138,7 @@ div {
   height: 64px;
   background-size: cover;
   background-position: -64px 0;
-  background-image: url(/tutorials/programming/websites/css/background/pandaqi_icons.webp)
+  background-image: url(/programming/websites/css/background/pandaqi_icons.webp)
 }
 {{< /playful-code-tab >}}
 {{< /playful-code >}}

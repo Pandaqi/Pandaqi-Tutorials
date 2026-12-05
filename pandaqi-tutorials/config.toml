@@ -1,4 +1,4 @@
-baseURL = 'https://pandaqi.com/tutorials'
+baseURL = 'https://tutorials.pandaqi.com/'
 languageCode = 'en-us'
 title = 'Pandaqi Tutorials'
 description = 'Tutorials about anything and everything'

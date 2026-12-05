@@ -17,12 +17,12 @@ More specifically, you should now know:
 * How to pick the right base colour for the emotion you want to portray
 * And how to use these colours to make a design more beautiful _and_ more clear, by grouping and codifying the right parts
 
-As I said, this is just a primer. Just with this knowledge, you can create strong palettes, and know _when_ and _how_ to use them. But colour is just one tiny part of visuals. All the other parts can be found in the [other visual courses](/tutorials/visuals/).
+As I said, this is just a primer. Just with this knowledge, you can create strong palettes, and know _when_ and _how_ to use them. But colour is just one tiny part of visuals. All the other parts can be found in the [other visual courses](/visuals/).
 
 Like most tutorials on this website, use this as a reference. I don't expect you to have all the colour associations memorized by now---and you shouldn't. 
 
-Instead, the next time you start a project and think "okay, this is for a summer project, which colours do I use?", quickly check [that chapter](/tutorials/visuals/colour-theory/emotions-and-meaning) in the course to find a good starting point. 
+Instead, the next time you start a project and think "okay, this is for a summer project, which colours do I use?", quickly check [that chapter](/visuals/colour-theory/emotions-and-meaning) in the course to find a good starting point. 
 
-And next time you think "I have my base colour; how did I create the rest of the palette again?", check [that chapter](/tutorials/visuals/colour-theory/harmonies-and-relationships).
+And next time you think "I have my base colour; how did I create the rest of the palette again?", check [that chapter](/visuals/colour-theory/harmonies-and-relationships).
 
 Best of luck, Pandaqi

@@ -166,7 +166,7 @@ Try removing the gradient and see how readable it is without.
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
 <section>
-  <img src="/tutorials/programming/websites/css/gradients/foldigami_header.webp">
+  <img src="/programming/websites/css/gradients/foldigami_header.webp">
   <div class="text-over-img">Here's some text about this game.</div>
 </section>
 {{< /playful-code-tab >}}

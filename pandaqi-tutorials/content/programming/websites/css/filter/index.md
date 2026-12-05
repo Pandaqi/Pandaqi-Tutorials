@@ -25,7 +25,7 @@ Use `blur(amount)`.
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -45,7 +45,7 @@ A 0% brightness means the element is completely black, whereas 100% brightness i
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -67,7 +67,7 @@ Play with the example below to see what this means.
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -87,7 +87,7 @@ This adds a nice shadow to the element. A higher `shadowBlur` means a _larger_ s
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -119,7 +119,7 @@ A value of `100%` means the element has become entirely grayscale. Lower values 
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -143,7 +143,7 @@ In the example below, notice how the red tie has shifted to blue. The rest of th
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -163,7 +163,7 @@ For example, if a pixel has color `rgb(255,100,0)`, the inverted color is `rgb(0
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -183,7 +183,7 @@ A value of `100%` is the original image. Lower values means it becomes more and 
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -203,7 +203,7 @@ Saturation refers to how pure the colors are. A value of `100%` is the original 
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -225,7 +225,7 @@ This is a relatively specific and subtle effect that won't make much of a differ
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -243,7 +243,7 @@ You can apply as many different filters as you want by providing it as a spaced 
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {

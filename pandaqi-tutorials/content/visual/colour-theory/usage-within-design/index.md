@@ -4,7 +4,7 @@ weight: 9
 type: "article"
 ---
 
-This course has mentioned nearly everything that has to do with pure colour theory. As I said at the start: it's meant as a supplementary course. Something that can help understand all the [other Visual design courses](/tutorials/visual).
+This course has mentioned nearly everything that has to do with pure colour theory. As I said at the start: it's meant as a supplementary course. Something that can help understand all the [other Visual design courses](/visual).
 
 Still, I wanted to add _some_ practical bit at the end. A bridge between all the theory you just learned and actually applying it to designs, whatever they may be.
 

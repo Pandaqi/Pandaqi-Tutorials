@@ -1,0 +1,7 @@
+# Hugo writes these on every build; Cloudflare Pages installs its own copies.
+public/
+resources/
+.hugo_build.lock
+
+# Installed from npm at build time (package.json + bun.lock are the source of truth).
+node_modules/

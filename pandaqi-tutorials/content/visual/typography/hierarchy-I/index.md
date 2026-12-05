@@ -16,7 +16,7 @@ Hierarchy is about clarifying the levels of importance and establishing relation
 
 **Difference** among elements is created with contrast. One or multiple visual *cues* must signal the user that a change in hierarchy is happening. 
 
-There are many ways to do this in graphic design, of course. Read more about this in the [Graphic Design](/tutorials/visual/graphic-design) course.
+There are many ways to do this in graphic design, of course. Read more about this in the [Graphic Design](/visual/graphic-design) course.
 
 I will only mention typographic contrasts here.
 
@@ -28,7 +28,7 @@ The general options for creating contrast are
 -   **Style**: A change from one style to another, such as switching from regular text to boldface.
 -   **Alignment:** Text blocks or phrases that are aligned differently will feel distinct.
 -   **Direction**: With this I refer to the general direction or dimensions of a text block. For example, body text might be put in a wide rectangular field, while a narrow column beside it might contain notes or remarks.
--   **Colour:** A change in colour can be very noticeable, or not at all, depending on the style and size of the text. Colour can also increase or decrease the importance of a piece of text, depending partly on the context. (Read more about this in the [Colour Theory](/tutorials/visual/colour-theory) course.)
+-   **Colour:** A change in colour can be very noticeable, or not at all, depending on the style and size of the text. Colour can also increase or decrease the importance of a piece of text, depending partly on the context. (Read more about this in the [Colour Theory](/visual/colour-theory) course.)
 -   **Space**: Indenting or adding more space around text blocks will literally move them away from other elements.
 -   **Placement:** Readers expect headings to be at the top, for example, while text blocks pushed against the edges of the paper seem of lesser importance or an afterthought.
 -   **Texture:** You can change the texture of a piece of text by choosing a different typeface altogether, or changing the case (as lowercase has more texture than uppercase). Whether this increases importance and attracts attention depends on the properties of this added typeface.

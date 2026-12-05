@@ -21,7 +21,7 @@ quiz:
 
 Most drawings these days are in colour. This doesn't really change much of your workflow or the principles behind the drawing, but it does require learning some colour theory, and how it interacts with shading your drawing.
 
-I strongly suggest reading the [Colour Theory](/tutorials/visual/colour-theory) course. If you already have some knowledge of colour, read on! I won't use a lot of that colour theory here, but I do use basic concepts with which it helps to be familiar.
+I strongly suggest reading the [Colour Theory](/visual/colour-theory) course. If you already have some knowledge of colour, read on! I won't use a lot of that colour theory here, but I do use basic concepts with which it helps to be familiar.
 
 ## Colour Shading
 

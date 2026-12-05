@@ -57,7 +57,7 @@ Notice, in the example, how I can just move the image anywhere---but nothing res
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<img src="/tutorials/programming/websites/css/masks-and-clipping/panda_image.png">
+<img src="/programming/websites/css/masks-and-clipping/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -73,7 +73,7 @@ This rotates an element around its center.
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/masks-and-clipping/panda_image.png">
+<img src="/programming/websites/css/masks-and-clipping/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -95,7 +95,7 @@ In the example below, hover over the image to see the scaling animation.
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/masks-and-clipping/panda_image.png">
+<img src="/programming/websites/css/masks-and-clipping/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -118,7 +118,7 @@ Really, the skew effect must be _seen_ rather than explained. As I said, not tha
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/masks-and-clipping/panda_image.png">
+<img src="/programming/websites/css/masks-and-clipping/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -134,7 +134,7 @@ Just like with `filter`, you can combine any number of transforms (on the same e
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/filter/panda_image.png">
+<img src="/programming/websites/css/filter/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {

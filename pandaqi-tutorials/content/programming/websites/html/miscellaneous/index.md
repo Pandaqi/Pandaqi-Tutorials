@@ -18,7 +18,7 @@ In a sense, it allows combining two different HTML documents into one. In my cas
 Use the `src` attribute to point towards the other page you want to load. The text inside this element is displayed if, for some reason, it can't load the frame.
 
 {{< playful-code lang="html" >}}
-<iframe src="https://pandaqi.com/tutorials">
+<iframe src="https://tutorials.pandaqi.com">
     Sorry, can't display this iframe!
 </iframe>
 {{< /playful-code >}}

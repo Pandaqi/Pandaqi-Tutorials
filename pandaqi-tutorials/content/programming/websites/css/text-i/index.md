@@ -7,7 +7,7 @@ codemirror: true
 
 Perhaps this was the chapter you'd been waiting for. I can understand that, but hopefully you agree now that changing properties of the text is a _minor_ change, relatively speaking. It shouldn't be the first thing you consider in a design, nor the second, nor the third. There's no use finding the perfect font size ... if you haven't even blocked out the skeleton of your web page.
 
-Additionally, as you read this chapter (and the next), you'll notice that these CSS properties mostly match the basic properties any [Typography](/tutorials/design/typography) course will teach you. As such, this chapter will be very quick and mostly just give you the right syntax to use for everything.
+Additionally, as you read this chapter (and the next), you'll notice that these CSS properties mostly match the basic properties any [Typography](/design/typography) course will teach you. As such, this chapter will be very quick and mostly just give you the right syntax to use for everything.
 
 It will not teach you "good typography" or the in-depth application of these properties. That's a whole different creative area you should study some other time! (Or figure out through trial and error, as many web designers have done.)
 

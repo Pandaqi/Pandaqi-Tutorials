@@ -54,7 +54,7 @@ The `<source>` element can have these attributes.
 * `type`: the image format. (`image/webp` for webp, `image/png` for png, etcetera)
 * `srcset`: one or multiple urls to source images _plus_ their ideal display size, separated by commas.
   * After each url, type `number` + `w` (to set the ideal width in pixels) or `number` + `h` (to set the ideal height in pixels). 
-* `media` (optional): a restriction for when this image should be used. (A [CSS media query](/tutorials/programming/websites/css/media-queries/), so out of scope for this course.)
+* `media` (optional): a restriction for when this image should be used. (A [CSS media query](/programming/websites/css/media-queries/), so out of scope for this course.)
 * `sizes` (optional): the base size to display the source images. (The default is `100vw`: full width. If you want your `500px` image to be displayed at `250px`, for example, the value would be `50vw`.)
 
 As mentioned, though, this is both complicated and advanced. My own websites use a lot of images, but aren't _extremely_ heavy on them, and I take great care to compress the images to tiny sizes anyway. As such, I have never actually needed to use these advanced HTML attributes.

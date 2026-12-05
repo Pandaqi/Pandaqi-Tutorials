@@ -5,7 +5,7 @@ overview: true
 weight: 1
 ---
 
-If you are _completely_ new to LaTeX, I *strongly* recommend first looking at the [LaTeX Basic Course](/tutorials/writing/latex). Many fundamental concepts will be used in this course, but not explained again.
+If you are _completely_ new to LaTeX, I *strongly* recommend first looking at the [LaTeX Basic Course](/writing/latex). Many fundamental concepts will be used in this course, but not explained again.
 
 Let's now start our journey into beautifully typesetting mathematical formulas. This course will 
 

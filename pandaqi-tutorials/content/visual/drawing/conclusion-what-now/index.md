@@ -10,6 +10,6 @@ But I don't expect you to be a master painter now. As I said at the start, most 
 
 Because this course is so general, I do encourage you to look into more specific styles or subjects now. If you want to draw cartoon strips, read a course wholly focused on cartoons. If you want to draw cats, read a course on that (or one on animals in general).
 
-Alternatively, if you just want to use your drawing skills as an aid in any visual design process, I encourage you to read my [other courses in the Visual category](/tutorials/visual/).
+Alternatively, if you just want to use your drawing skills as an aid in any visual design process, I encourage you to read my [other courses in the Visual category](/visual/).
 
 I wish you the best of luck for now. And practice, practice, practice!

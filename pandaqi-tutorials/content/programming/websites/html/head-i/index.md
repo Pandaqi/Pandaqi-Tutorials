@@ -83,7 +83,7 @@ So I add a base element to make sure it starts looking for images/media in the s
 
 {{< playful-code lang="html" nopreview="true" >}}
 <head>
-    <base href="/tutorials/programming/websites/html/head-i/">
+    <base href="/programming/websites/html/head-i/">
 </head>
 {{< /playful-code >}}
 

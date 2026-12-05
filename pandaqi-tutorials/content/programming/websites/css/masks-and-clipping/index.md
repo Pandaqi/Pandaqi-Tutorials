@@ -68,7 +68,7 @@ In the example below, try the different values. Also try _removing_ `object-fit`
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/masks-and-clipping/panda_image.png">
+<img src="/programming/websites/css/masks-and-clipping/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -95,7 +95,7 @@ Try these variants in the example below!
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/masks-and-clipping/panda_image.png">
+<img src="/programming/websites/css/masks-and-clipping/panda_image.png">
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img {
@@ -137,8 +137,8 @@ Unfortunately, here we get our first example of a property with different suppor
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 p {
-  mask-image: url(/tutorials/programming/websites/css/masks-and-clipping/panda_image.png);
-  -webkit-mask-image: url(/tutorials/programming/websites/css/masks-and-clipping/panda_image.png);
+  mask-image: url(/programming/websites/css/masks-and-clipping/panda_image.png);
+  -webkit-mask-image: url(/programming/websites/css/masks-and-clipping/panda_image.png);
   mask-size: contain;
   -webkit-mask-size: contain;
 }

@@ -69,7 +69,7 @@ Try it in the example below. Because the button has some padding inside, before 
 {{< playful-code-tab lang="html" >}}
 <div>
   <a href="https://pandaqi.com">
-    <img src="/tutorials/programming/websites/css/links/panda_image.png">
+    <img src="/programming/websites/css/links/panda_image.png">
     <p>Woah, click this amazing button!</p>
   </a>
 </div>

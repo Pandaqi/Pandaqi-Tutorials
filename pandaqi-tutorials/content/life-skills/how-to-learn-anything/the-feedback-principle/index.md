@@ -180,7 +180,7 @@ As mentioned, when I started doing (creative) projects, I struggled a lot with t
 But by trying again and again, I developed a basic sense of, well, "problem solving". I see this with everyone who has some experience within their field. You get an intuition that immediately fires all possible solutions to problems, and can even sort them based on what is the most logical (or most probable to work).
 
 {{% remark %}}
-You can, again, see this in my devlogs on [Pandaqi Blog](https://pandaqi.com/blog). Some of them are just 10,000 words of "hey, this doesn't work in the game => here are fifteen possible solutions I came up with, and I tried them _all_"
+You can, again, see this in my devlogs on [Pandaqi Blog](https://blog.pandaqi.com). Some of them are just 10,000 words of "hey, this doesn't work in the game => here are fifteen possible solutions I came up with, and I tried them _all_"
 {{% /remark %}}
 
 Again, quantity breads quality. Quantity breeds intuition and experience. You will learn how to analyze and problem solve yourself just by trying to do it a lot.

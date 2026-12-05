@@ -128,7 +128,7 @@ This structure is also well understood by search engines and screen readers. If 
 
 There are situations in which your navigation is just a single link, maybe two. Even then, wrap it in a list, and a `<nav>` tag. It's still a _block_ on the webpage with one or more pieces of content meant to _navigate_.
 
-This is not the same as [links](https://pandaqi.com/tutorials). Those are inline elements and have their own tag, which you'll learn soon. (I'm delaying them on purpose, as you need to understand _attributes_ to use them. I, however, didn't want to overwhelm you by explaining new ideas too soon.)
+This is not the same as [links](https://tutorials.pandaqi.com). Those are inline elements and have their own tag, which you'll learn soon. (I'm delaying them on purpose, as you need to understand _attributes_ to use them. I, however, didn't want to overwhelm you by explaining new ideas too soon.)
 
 {{< playful-code lang="html" >}}
 <nav>

@@ -94,7 +94,7 @@ In the example below, see how the image is moved around, yet the text respects i
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<p><img src="/tutorials/programming/websites/css/positioning/panda_image.png"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<p><img src="/programming/websites/css/positioning/panda_image.png"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img { 
@@ -108,7 +108,7 @@ Of course, you can also set the inverse. You can _forbid_ any other elements to 
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<p><img src="/tutorials/programming/websites/css/positioning/panda_image.png"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<p><img src="/programming/websites/css/positioning/panda_image.png"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 img { 
@@ -140,7 +140,7 @@ In the example below, play with the `z-index` property and see how that changes 
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<img src="/tutorials/programming/websites/css/positioning/panda_image.png">
+<img src="/programming/websites/css/positioning/panda_image.png">
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
@@ -178,7 +178,7 @@ See the example below. Change the `display` property to show the overlay (it's h
 {{< playful-code-tab lang="html" >}}
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 <div class="overlay">
-  <img src="/tutorials/programming/websites/css/positioning/panda_image.png">
+  <img src="/programming/websites/css/positioning/panda_image.png">
 </div>
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}

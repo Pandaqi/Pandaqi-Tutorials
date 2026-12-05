@@ -152,7 +152,7 @@ But I've learned all the skills I set out to learn. Websites, hosting, writing, 
 
 At no point did I need or want a degree or another system. 
 
-The same is true for all the other things I do. Read any of my devlogs (on [Pandaqi Blog](https://pandaqi.com/blog))---especially the older ones---to see just how many mistakes you can make while developing games. But I'm now at a point where I have actually _sold_ games. People started finding and recommending my page of free board games _on their own_!
+The same is true for all the other things I do. Read any of my devlogs (on [Pandaqi Blog](https://blog.pandaqi.com))---especially the older ones---to see just how many mistakes you can make while developing games. But I'm now at a point where I have actually _sold_ games. People started finding and recommending my page of free board games _on their own_!
 
 I discuss this further in a later chapter about ["self study"](../self-study-versus-no-study/).
 

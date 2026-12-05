@@ -137,7 +137,7 @@ The third common element of any design is the usage of images (or external media
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}
 p {
-  background-image: url(/tutorials/programming/websites/css/values-i-units/css_syntax.webp);
+  background-image: url(/programming/websites/css/values-i-units/css_syntax.webp);
   background-size: contain;
   height: 100px;
 }

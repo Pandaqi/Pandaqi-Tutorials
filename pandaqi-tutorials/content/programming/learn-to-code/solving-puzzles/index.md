@@ -33,7 +33,7 @@ The formal term for this is **"data transformation"**. It just means you get som
 
 As you read this course, you'll see that coding is just this loop over and over. And I'll give more tips about how to code _well_, now that you know about data transformations.
 
-In fact, I'll remind you about this every time. Whenever I introduce a new idea or syntax, I'll add a little icon (<span style="display:inline;"><img style="max-height: 1em; max-width: 1em;" src="/tutorials/icon/data_transformation.svg"></span>) and state the data transformation happening. On wide screens, these appear to the side (with the other side notes). On small screens, they appear within the text.
+In fact, I'll remind you about this every time. Whenever I introduce a new idea or syntax, I'll add a little icon (<span style="display:inline;"><img style="max-height: 1em; max-width: 1em;" src="/icon/data_transformation.svg"></span>) and state the data transformation happening. On wide screens, these appear to the side (with the other side notes). On small screens, they appear within the text.
 
 {{% data-trans from="Input" to="Output" %}}
 

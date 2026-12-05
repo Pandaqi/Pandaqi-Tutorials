@@ -1,0 +1,7 @@
+# This site lives at the root of tutorials.pandaqi.com, not under pandaqi.com/tutorials/.
+# The content is rewritten to root-relative links, and pandaqi.com/tutorials/* sends visitors here;
+# this is only the reverse safety net for a path that still arrives with the old prefix.
+# Remove it once the request logs show nothing asks for /tutorials/ any more.
+/tutorials      /  301
+/tutorials/     /  301
+/tutorials/*    /:splat  301

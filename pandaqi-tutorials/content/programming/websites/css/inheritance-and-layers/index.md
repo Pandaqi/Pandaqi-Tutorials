@@ -63,7 +63,7 @@ What does this mean in practice?
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
-<a href="https://pandaqi.com/tutorials"><h1>A clickable heading</h1></a>
+<a href="https://tutorials.pandaqi.com"><h1>A clickable heading</h1></a>
 <p>A paragraph underneath that heading, with <a href="https://tiamopastoor.com">a link</a>.</p>
 {{< /playful-code-tab >}}
 {{< playful-code-tab lang="css" >}}

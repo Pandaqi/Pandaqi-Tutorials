@@ -146,7 +146,7 @@ div {
   border-radius: 10px;
   background-color: yellowgreen;
   border-style: solid;
-  border-image-source: url(/tutorials/programming/websites/css/border/saga_of_life_border_image.webp);
+  border-image-source: url(/programming/websites/css/border/saga_of_life_border_image.webp);
   border-image-outset: 10px;
   border-image-slice: 32 32 32 32;
   border-image-width: 10px;
@@ -156,7 +156,7 @@ div {
 {{< /playful-code >}}
 
 {{% remark %}}
-Click [here](/tutorials/programming/websites/css/border/saga_of_life_border_image.webp) to download the original image used for the borders in the example above. The best border comes from really simple base images.
+Click [here](/programming/websites/css/border/saga_of_life_border_image.webp) to download the original image used for the borders in the example above. The best border comes from really simple base images.
 {{% /remark %}}
 
 Notice how I still have to set a `border-style`, even when I use an image. That remains the same: if not set, no border will display.
