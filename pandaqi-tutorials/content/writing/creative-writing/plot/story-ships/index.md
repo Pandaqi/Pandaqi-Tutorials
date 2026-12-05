@@ -63,7 +63,7 @@ Until, finally, both ships arrive at their destination and the story is over!
 
 This is quite a simple example. I devised this method expressly because I _mostly_ write fantasy and longer stories (with many characters). As long as you place each character in a ship with a clear destination, it is _much_ easier to keep the story going forward, and to track everything that happens. Imagine the example above scaled up to 5+ characters.
 
-![Illustration of story ships applied to the simple example above.](story_ships_plot.webp)
+![Illustration of story ships applied to the simple example above.](story-ships-plot.webp)
 
 ## Alternative: Tree Outline
 
@@ -77,7 +77,7 @@ First of all, this is another fun way of looking at story. Natural and organic.
 
 Secondly, this is great for improvisers (who just start with a seed and see where it leads). It reminds you that the story always needs one _main_ storyline. It forces you to make all the subplots directly _related_ to the main storyline, because they have to grow from it. It forces you to go simpler and simpler as you stray further away from the main story, as branches only get smaller the further they get from the main trunk.
 
-![Illustration of growing your outlines like a tree.](tree_outline_plot.webp)
+![Illustration of growing your outlines like a tree.](tree-outline-plot.webp)
 
 ## Now write!
 

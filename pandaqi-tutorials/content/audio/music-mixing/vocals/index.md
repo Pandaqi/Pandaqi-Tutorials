@@ -29,7 +29,7 @@ Use the equalizer to identify this frequency and tame it. Use automation to tame
 
 {{< daw duration="19" >}}
     {{< daw-track effects="equalizer" id="Vocal" >}}
-        {{< daw-track-part source="mighty_king_vocal_sibilance" >}}
+        {{< daw-track-part source="mighty-king-vocal-sibilance" >}}
     {{< /daw-track >}}
     {{< daw-track type="automation" out="Vocal/control/volume" >}}
         {{< daw-track-part start="0" source="1" >}}
@@ -68,10 +68,10 @@ Try it in the example below. My voice isn't that energetic or powerful here, whi
 
 {{< daw duration="25" >}}
     {{< daw-track effects="equalizer" id="Vocal" >}}
-        {{< daw-track-part source="around_the_world_vocal_isolated" >}}
+        {{< daw-track-part source="around-the-world-vocal-isolated" >}}
     {{< /daw-track >}}
     {{< daw-track effects="equalizer" id="Instruments" >}}
-        {{< daw-track-part source="around_the_world_backing_track" >}}
+        {{< daw-track-part source="around-the-world-backing-track" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -112,16 +112,16 @@ Below is an example. Toggle the voices on/off to hear each part. Also notice how
 
 {{< daw duration="11" >}}
     {{< daw-track id="Vocal" >}}
-        {{< daw-track-part source="trip_vocal_main" >}}
+        {{< daw-track-part source="trip-vocal-main" >}}
     {{< /daw-track >}}
     {{< daw-track id="Vocal Double" >}}
-        {{< daw-track-part source="trip_vocal_double" >}}
+        {{< daw-track-part source="trip-vocal-double" >}}
     {{< /daw-track >}}
     {{< daw-track id="Vocal High" >}}
-        {{< daw-track-part source="trip_vocal_high" >}}
+        {{< daw-track-part source="trip-vocal-high" >}}
     {{< /daw-track >}}
     {{< daw-track id="Vocal Low" >}}
-        {{< daw-track-part source="trip_vocal_low" >}}
+        {{< daw-track-part source="trip-vocal-low" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -157,16 +157,16 @@ Or use it on purpose as an artistic choice. That's always an option in creative 
 
 If you want to tune, use an **elastic tuner**. Reaper has a great one built-in: ReaTune. Logic Pro has this as its default tuner as well (if I remember correctly). In fact, I'd call this a _necessity_ if you do many mixes with vocals. Get a plugin, or _some_ way, to do this.
 
-![Visualization of how such an elastic tuner works.](elastic_voice_tuning.webp)
+![Visualization of how such an elastic tuner works.](elastic-voice-tuning.webp)
 
 Below is an example of a raw recording and the the tuned version. You hear I'm slightly above/below some notes in the raw version. If you listen _really_ closely, you'll hear some minor artifacts. But it sounds natural and those discrepancies fall away when other instruments are added.
 
 {{< daw duration="25" caption="As always, these are taken randomly from older recording sessions of mine." >}}
     {{< daw-track id="Vocal Raw" >}}
-        {{< daw-track-part source="feast_your_eyes_vocal_raw" >}}
+        {{< daw-track-part source="feast-your-eyes-vocal-raw" >}}
     {{< /daw-track >}}
     {{< daw-track id="Vocal Tuned" mute="true" >}}
-        {{< daw-track-part source="feast_your_eyes_vocal_tuned" >}}
+        {{< daw-track-part source="feast-your-eyes-vocal-tuned" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

@@ -37,7 +37,7 @@ Now divide the page in half again: a top side and a bottom side.
 * The top side represents what is _good_ about it (the advantages)
 * The bottom side represents what is _bad_ about it (the disadvantages)
 
-![An image showing how to apply the four-corner strategy, in general and with a specific example (with the belief of "honesty").](the_four_corners_of_society.webp)
+![An image showing how to apply the four-corner strategy, in general and with a specific example (with the belief of "honesty").](the-four-corners-of-society.webp)
 
 Now you have four corners! Four different areas, which all represent a different extreme in society.
 

@@ -24,7 +24,7 @@ As always, I want to generalize that in a simple theory you can remember and app
 
 > Whereas regular stories can be drawn as a straight line, interactive stories are a web of **nodes** with connections going multiple ways.
 
-![Visualization of the general idea of interactive stories (with decision points and story flow).](interactive_stories_general.webp)
+![Visualization of the general idea of interactive stories (with decision points and story flow).](interactive-stories-general.webp)
 
 Each node is an event. Each node with multiple arrows leaving it is a _decision point_ (or "point of interaction") for the reader.
 
@@ -36,7 +36,7 @@ There exist, however, three common types of interactive plot.
 
 The narrative is still linear: moving from left to right in a straight line. However, at each decision point, there's an arrow looping _back_. In other words, you can "fail" this event, which resets you to the previous decision.
 
-![Visualization of the nodal structure (for interactive stories).](interactive_stories_nodal.webp)
+![Visualization of the nodal structure (for interactive stories).](interactive-stories-nodal.webp)
 
 This is most similar to a linear story. It's the easiest to write and control.
 
@@ -46,7 +46,7 @@ This narrative has multiple storylines. Depending on the decisions taken, the re
 
 In other words, there are _multiple_ horizontal lines (similar to a linear story), but there are many arrows moving _between_ them.
 
-![Visualization of the modulated structure (for interactive stories).](interactive_stories_modulated.webp)
+![Visualization of the modulated structure (for interactive stories).](interactive-stories-modulated.webp)
 
 This is harder to write, but also more varied and interactive. This is more like what people expect when you say "interactive story". They expect they can pick their own way through the web, follow an entirely different set of events, and reach different endings.
 
@@ -54,7 +54,7 @@ This is harder to write, but also more varied and interactive. This is more like
 
 An open plot has no fixed storylines or direction. Every node can move to every other node. It gives (by far) the most freedom and interaction, but you lose control over the structure. 
 
-![Visualization of the open structure (for interactive stories).](interactive_stories_open.webp)
+![Visualization of the open structure (for interactive stories).](interactive-stories-open.webp)
 
 This makes it hard to write, as it's easy for readers to pick a path that simply doesn't lead to a logical (or satisfying) story. 
 

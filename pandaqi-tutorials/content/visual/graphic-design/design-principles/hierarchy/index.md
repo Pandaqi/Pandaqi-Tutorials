@@ -15,7 +15,7 @@ The keyword to making any good desgn is *hierarchy*. To reduce chaos, we need to
 * How do we make every headline important, and in doing so attract attention towards the piece of text below it?
 * Which elements are in the same group? (Meaning the express the same or releated information?)
 
-![Overview of the hierarchy principle in design.](DesignHierarchyOverview.webp)
+![Overview of the hierarchy principle in design.](design-hierarchy-overview.webp)
 
 This is **the only question** within design. Every decision comes down to hierarchy. Because remember, graphic design merely communicates information visually. Even if you merely want to make something look pretty, it has a _reason_ it should look pretty, so any graphical decision should not destroy that reason.
 
@@ -27,7 +27,7 @@ These principles are the result of a basic understanding about how people percei
 
 Remember that design isn't (necessarily) art. The first and foremost function of design is to communicate the same message to every user, its secondary function is to make it visually appealing or interesting. Usually, if you work on getting your hierarchy right, the visual elements will automatically fall into place.
 
-![The pyramid of hierarchy.](DesignHierarchyPyramids.webp)
+![The pyramid of hierarchy.](design-hierarchy-pyramids.webp)
 
 ## Tools of Hierarchy
 
@@ -51,4 +51,4 @@ Lastly, pay attention to **dimensional hierarchy**. When your design is three-di
 An unfortunate cast shadow in an exposition (in the real world, physical) might completely obscure a painting or an important visual element. Or text written on a cube might be cut off in an awkward way, unless you walk around the cube to continue reading.
 {{% /example %}}
 
-![Example of three dimensional hierarchy.](DesignHierarchyThreeDimensional.webp)
+![Example of three dimensional hierarchy.](design-hierarchy-three-dimensional.webp)

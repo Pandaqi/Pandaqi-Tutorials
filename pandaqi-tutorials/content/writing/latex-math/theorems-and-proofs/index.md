@@ -28,7 +28,7 @@ This way, for example, you can number your theorems starting from one _per secti
 
 Now you can create all those mathematical constructs I mentioned. Define your theorem and start a new environment of the same name. Additionally, every theorem environment can receive an optional argument that specifies the _title_ of your theorem.
 
-{{< double-view src="LatexMathTheoremsBasics" lang="Latex" split="none" >}}
+{{< double-view src="latex-math-theorems-basics" lang="Latex" split="none" >}}
 \newtheorem{theorem}{THEOREM}[section]
 \newtheorem{lemma}{LEMMA}[theorem]
 
@@ -72,7 +72,7 @@ To create non-numbered environments, use the star variation.
 \newtheorem*{name}{text}[reset]
 {{< /highlight >}}
 
-{{< double-view src="LatexMathUnnumberedTheorems" lang="Latex" split="none" >}}
+{{< double-view src="latex-math-unnumbered-theorems" lang="Latex" split="none" >}}
 \usepackage{amsthm}
 
 \newtheorem*{theorem}{THEOREM}
@@ -94,7 +94,7 @@ To give a theorem environment a certain style, use this command _before_ you def
 
 The AMS theorems package has predefined styles for every type. These are often exactly what you need and are in many ways the universal notation.
 
-{{< double-view src="LatexMathTheoremStyles" lang="Latex" split="none" >}}
+{{< double-view src="latex-math-theorem-styles" lang="Latex" split="none" >}}
 \usepackage{amsthm}
 
 \theoremstyle{theorem}
@@ -121,7 +121,7 @@ They are, however, automatically supported by the AMS package!
 
 This means you don't have to define them yourself and they already have the correct style. On top of that, a square is added at the end of every proof. This is the QED symbol that demonstrates a proof is complete. To change this, renew the `\qedsymbol` command.
 
-{{< double-view src="LatexMathProofs" lang="Latex" split="none" >}}
+{{< double-view src="latex-math-proofs" lang="Latex" split="none" >}}
 \renewcommand{\qedsymbol}{$\heartsuit$}
 \begin{proof}
 

@@ -22,7 +22,7 @@ Of course, in this case your body is blocking some of that. But usually not enou
 
 So soften the space behind you. I placed a spare mattress vertically against the wall behind me. You can hang blankets. If that's not possible, fill that space with a book shelf, or planets, or a myriad of other objects to _diffuse_ the sound.
 
-![Visual of how sound travels behind the source; why you should dampen it.](acoustics_1_behind_source.webp)
+![Visual of how sound travels behind the source; why you should dampen it.](acoustics-1-behind-source.webp)
 
 ## 2. Floor & Ceiling
 
@@ -34,7 +34,7 @@ This is why recording studios have _very high ceilings_. (Churches and cathedral
 
 So, if possible, record in a room with a high ceiling. A _slanted_ ceiling is the second-best thing, as it diffuses the sound. Otherwise, place your microphones lower to the ground on purpose.
 
-![Visual of how sound travels to floor and ceiling; why you should dampen it.](acoustics_2_floor_ceiling.webp)
+![Visual of how sound travels to floor and ceiling; why you should dampen it.](acoustics-2-floor-ceiling.webp)
 
 ## 3. Side walls
 
@@ -44,7 +44,7 @@ Fortunately, this is also easy to treat. It's quite easy to hang something on th
 
 Whatever you do, don't pick perfectly flat and reflective objects. For example, paintings or photo frames are very reflective. If your wall/desk is filled with them, you're making the problem worse instead of better.
 
-![Visual of how sound travels to the side walls; why you should dampen it.](acoustics_3_side_wall.webp)
+![Visual of how sound travels to the side walls; why you should dampen it.](acoustics-3-side-wall.webp)
 
 ## 4. Behind the mic
 
@@ -52,7 +52,7 @@ Not important. If you create a "recording booth", this is the side that you leav
 
 You can test this. Make a sound at a consistent volume into your mic, then turn it 360 degrees (slowly). You'll hear the sound disappearing at the back.
 
-![Visual of how sound travels behind the mic (in front of the source); why it doesn't matter.](acoustics_4_behind_mic.webp)
+![Visual of how sound travels behind the mic (in front of the source); why it doesn't matter.](acoustics-4-behind-mic.webp)
 
 ## Why bedrooms are especially awful
 
@@ -62,25 +62,25 @@ That's also why bedrooms are especially awful. They are usually shaped like a pe
 
 If possible, pick a room that's not so perfectly shaped. Otherwise, _design_ the interior of the room to break up any symmetry or patterns. With audio, randomness and diffusion is what we like.
 
-![Visual of why perfect rooms are bad. How slanted surfaces can already do a lot.](acoustics_5_perfect_room.webp)
+![Visual of why perfect rooms are bad. How slanted surfaces can already do a lot.](acoustics-5-perfect-room.webp)
 
 ## Hear it in practice
 
 First, I'll give you a picture of my own "improvised" recording booth.
 
-![My improvised recording booth. Mattress at the back, thick blankets on either side, but the space behind mics is completely open.](improvised_recording_booth_pandaqi.webp)
+![My improvised recording booth. Mattress at the back, thick blankets on either side, but the space behind mics is completely open.](improvised-recording-booth-pandaqi.webp)
 
 This was free to build. It took a few hours to arrange the boxes, find the space, _secure_ everything (so the top doesn't fall on my head at any time).
 
 Now let's hear the difference. The first recording was a demo (with improvised lyrics) I recorded spontaneously, using my phone or laptop mic.
 
-{{< audio src="hey_miss_laptop_recording.ogg" >}}
+{{< audio src="hey-miss-laptop-recording.ogg" >}}
 
 Then I got my good microphone. The guitar and voice now sound _much_ better. (It's exactly the same guitar, and voice, of course.)
 
-{{< audio src="hey_miss_bad_reverb_good_mic.ogg" >}}
+{{< audio src="hey-miss-bad-reverb-good-mic.ogg" >}}
 
-{{< audio src="hey_miss_vocal_reverb.ogg" >}}
+{{< audio src="hey-miss-vocal-reverb.ogg" >}}
 
 Notice how the recordings are very _washed out_. They sound fine, especially on their own, but there's a _ton_ of reverb and noise on them. Once you start adding multiple tracks, this problem amplifies into something unsurmountable.
 
@@ -88,7 +88,7 @@ This is what a good microphone but _no acoustic treatment_ gets you.
 
 Now listen to this recording after I built that booth. (Unfortunately, it's a different song. I could find no takes from a single song across such a large time span.) It's one take, with one mic, using a soft Spanish guitar that's notoriously hard to record.
 
-{{< audio src="as_the_banjo_plays_take_6.ogg" >}}
+{{< audio src="as-the-banjo-plays-take-6.ogg" >}}
 
 Hopefully, you hear how clean and smooth it sounds. There's no noise. No echo interfering with the vocals, breaking it down. It sounds _natural_. And the only difference is that booth. Otherwise, these things were recorded with the same instruments and at the same location. (The microphone wasn't even positioned with much care. As long as it was still inside the booth, I knew it would be fine.)
 

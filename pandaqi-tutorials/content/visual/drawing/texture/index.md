@@ -19,7 +19,7 @@ Unfortunately, there are no hard and fast rules for all textures. All I can do i
 
 First, find out the general shapes of your texture. Try to get those on paper as perfectly as you can. Then, to fill in the rest of the texture, find a type of stroke that *suggests* the texture. 
 
-![Example of suggesting texture](DrawingTextureSuggest.webp)
+![Example of suggesting texture](drawing-texture-suggest.webp)
 
 It shouldn't be perfect, just enough to give the viewer the feeling that a certain texture is in place. In fact, the most common issue is that people draw texture _too_ perfect and symmetrical. 
 
@@ -56,7 +56,7 @@ One thing that people often forget with textures, is that they also change at di
 
 If that's not possible or too much work, simply try to get a feel for how your texture would wrap around the object. And how it would change if you view it from a distance.
 
-![Example of drawing textures in perspective.](DrawingTexturePerspective.webp)
+![Example of drawing textures in perspective.](drawing-texture-perspective.webp)
 
 ## Texture Drawing in Practice
 

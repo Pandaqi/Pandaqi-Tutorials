@@ -97,7 +97,7 @@ To help find your unique selling point, check the intersection of four different
 * Favored tropes (recurring elements in stories or genres that people really enjoy)
 * Thematic Interests (themes that interest you)
 
-![Illustration for finding your Unique Selling Point (and why it matters).](unique_selling_point.webp)
+![Illustration for finding your Unique Selling Point (and why it matters).](unique-selling-point.webp)
 
 This mixes things that are unique to _you_, with things that people generally like in stories. It's a great way to at least get an _idea_ of possible USPs.
 

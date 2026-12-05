@@ -10,7 +10,7 @@ Essentially, singing is just "exhaling with purpose". You exhale. The air travel
 
 Below is a (very simplified) drawing of all the components
 
-![An overview of anatomy and the parts used for singing.](MouthAnatomySinging.webp)
+![An overview of anatomy and the parts used for singing.](mouth-anatomy-singing.webp)
 
 ## Vocal chords
 

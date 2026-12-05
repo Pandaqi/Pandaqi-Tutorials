@@ -10,7 +10,7 @@ Any scientific or documented piece requires footnotes, references, and citations
 
 Footnotes are small superscript letters within the text, that refer to a small phrase at the bottom of the page (the *note in the footer*). They are used for comments, links or references to the material you used. To create one, use `\footnote{text}`. Footnotes are also counters, which means they are automatically numbered correctly.
 
-{{< double-view src="LatexFootnotes.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-footnotes.webp" lang="Latex" split="even" >}}
 From the XYZ website\footnote{http://xyz.com} I gathered the following results...
 {{< /double-view >}}
 
@@ -24,7 +24,7 @@ To label a certain segment, call `\label{marker}` somewhere in it, preferably ne
 
 To place a reference to it somewhere else in the document, use `\ref{marker}`. If you want to display the page number that a certain marker is on, use `\pageref{marker}`.
 
-{{< double-view src="LatexReferences.webp" lang="Latex" >}}
+{{< double-view src="latex-references.webp" lang="Latex" >}}
 \section{Introduction}
 \label{sec:someMarker} Lorem ipsum...
 
@@ -52,7 +52,7 @@ An item is added with `\bibitem[label]{marker}`, followed by the actual source. 
 
 Within the document, use `\cite{marker}` to refer to the bibliography item.
 
-{{< double-view src="LatexBibliography.webp" lang="Latex" >}}
+{{< double-view src="latex-bibliography.webp" lang="Latex" >}}
 This beautiful paragraph I read in the beautiful \textit{Book 2} (\cite{marker2}). Isn't it wonderful?
 
 \begin{thebibliography}{2}

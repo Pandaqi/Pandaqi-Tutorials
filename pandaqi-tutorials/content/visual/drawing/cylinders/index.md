@@ -26,7 +26,7 @@ A cylinder is what happens when you add depth to a circle ( = extend a circle in
 * Use ellipses for the top/bottom
 * Use straight lines for the part in between
 
-![How to draw a basic cylinder.](DrawingBasicCylinders.webp)
+![How to draw a basic cylinder.](drawing-basic-cylinders.webp)
 
 {{% remark %}}
 Yes, this means that a cylinder is just a circle in "perfect top-down view", and just a rectangle in "perfect side view".
@@ -42,7 +42,7 @@ The side further away is smaller---we learned that from cubes and vanishing poin
 
 I hope the image clarifies this more.
 
-![How to draw cylinders in perspective, using ellipse foreshortening.](DrawingCylindersInPerspective.webp)
+![How to draw cylinders in perspective, using ellipse foreshortening.](drawing-cylinders-in-perspective.webp)
 
 {{< paint >}}
 
@@ -52,7 +52,7 @@ As usual, there's always the option of drawing a cube around it. Simply draw you
 
 Now turn the front and back face into the top/bottom of a cylinder. Just draw an ellipse inside.
 
-![An example of using a box to draw cylinders in perspective.](DrawingCylindersInBoxes.webp)
+![An example of using a box to draw cylinders in perspective.](drawing-cylinders-in-boxes.webp)
 
 You've probably noticed that some of my ellipses are rotated. That's good, because it is very important! 
 
@@ -71,7 +71,7 @@ Together, all these lines form a nice grid for you to see how the form of your c
 
 Like constructing spheres, it's important to change the degree of the ellipse when moving in three-dimensional space.
 
-![Example of contour lines on cylinders; creating two seperate grid-like shapes](DrawingContouredCylinders.webp)
+![Example of contour lines on cylinders; creating two seperate grid-like shapes](drawing-contoured-cylinders.webp)
 
 {{< paint >}}
 
@@ -83,7 +83,7 @@ Not surprisingly, these exercises should also be done as often as possible. My u
 
 Draw a cylinder in side view. (Not _perfect_ side view, but slightly angled or distorted.) This means that all you need is two ellipses parallel to each other, and two lines connecting them.
 
-{{% video src="DrawingSimpleCylindersExercise.webm" %}}
+{{% video src="drawing-simple-cylinders-exercise.webm" %}}
 A simple exercise to get comfortable drawing any cylinder.
 {{% /video %}}
 
@@ -91,7 +91,7 @@ A simple exercise to get comfortable drawing any cylinder.
 
 Draw a cube. Use one, two or three vanishing points (whatever you like). Now draw the cylinder inside it. (If possible, use erase/hide the cube afterwards. So you can see how nice the perspective of the cylinder is now.)
 
-{{% video src="DrawingCylindersPerspectiveExercise.webm" %}}
+{{% video src="drawing-cylinders-perspective-exercise.webm" %}}
 Advanced exercise, using cubes to create cylinders in perspective.
 {{% /video %}}
 

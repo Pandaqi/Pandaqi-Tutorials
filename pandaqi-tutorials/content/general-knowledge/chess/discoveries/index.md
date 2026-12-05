@@ -11,7 +11,7 @@ Unlike the fork, discoveries need **two** attacking pieces. In a discovery, you 
 
 The enemy can only protect one---you take the other. As you can see, it takes more work to set up this kind of attack, but it's therefore also easier for your opponent to miss.
 
-![Example of discovery double attack in chess.](ChessDiscovery.webp)
+![Example of discovery double attack in chess.](chess-discovery.webp)
 
 ## How do I do it?
 

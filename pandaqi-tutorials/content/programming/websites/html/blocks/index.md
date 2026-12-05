@@ -38,7 +38,7 @@ For example, a _paragraph_ (`<p>`) is a block element, while that _emphasis_ tag
 
 Below is the list of big, semantic block-level elements. The image displays the general skeleton of a webpage, with the code for it in the example below. After that, each element is named and explained in a little more detail.
 
-![Semantic page skeleton using HTML block-level elements.](html_semantic_page_skeleton.webp)
+![Semantic page skeleton using HTML block-level elements.](html-semantic-page-skeleton.webp)
 
 {{< playful-code lang="html" height="400" >}}
 <header>Some navigation buttons.</header>

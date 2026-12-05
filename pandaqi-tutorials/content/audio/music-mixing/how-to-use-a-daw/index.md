@@ -15,7 +15,7 @@ This course obviously isn't documentation for all DAWs in existence! But there i
 
 {{< daw duration="15" caption="Click the play button! Or add/remove tracks with the blue buttons." >}}
     {{< daw-track show="controls,name" id="Track (guitar)" >}}
-        {{< daw-track-part source="keeping_the_sunset_guitar" >}}
+        {{< daw-track-part source="keeping-the-sunset-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track show="controls,name" id="Track (empty)" >}}
         <!-- -->
@@ -70,7 +70,7 @@ These tracks require one extra (crucial) step. On their own, these notes are mea
 
 You must add some instrument to the track, maybe a built-in soundpack or a VST ( = virtual instrument) you like. When this track is played, it feeds the notes through this instrument to _produce_ the sound live. If you've added a Grand Piano, now the notes will sound like a piano. If you've added strings, now your MIDI data will sound like an orchestra.
 
-![What an audio track looks like vs what a MIDI track looks like](audio_vs_midi.webp)
+![What an audio track looks like vs what a MIDI track looks like](audio-vs-midi.webp)
 
 You can also see MIDI in action in my course on [Songwriting](../../songwriting/). It contains interactive examples that play (and visualize) simple MIDI sequences.
 
@@ -102,10 +102,10 @@ Try it in the example below! Play with the controls and see what happens. (The m
 
 {{< daw duration="15" caption="These are raw recordings from Keeping the Sunset." >}}
     {{< daw-track show="controls,mute,solo,phase,record,name" id="Track (guitar)" >}}
-        {{< daw-track-part source="keeping_the_sunset_guitar" >}}
+        {{< daw-track-part source="keeping-the-sunset-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track show="controls,mute,solo,phase,record,name" id="Track (guitar support)" >}}
-        {{< daw-track-part start="6.947" source="keeping_the_sunset_guitar_support" >}}
+        {{< daw-track-part start="6.947" source="keeping-the-sunset-guitar-support" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -117,7 +117,7 @@ The alternative is, obviously, worse. You delivered a great performance ... only
 
 ## Track Controls
 
-Besides that, every track has those three core controls I explained at [The 3D space](../the-3D-space).
+Besides that, every track has those three core controls I explained at [The 3D space](../the-3d-space).
 
 * **Timing**: you can place recordings anywhere you want within the track (by dragging). Usually, you can also drag the start/end to make the recording play longer/shorter.
 * **Volume**: each track has its own fader that controls volume. It's that `0` by default: it just reproduces whatever you put in. Lowering that number will make everything on the track less loud.
@@ -127,10 +127,10 @@ Try it in the example. Move the second guitar around to stay in time with the ot
 
 {{< daw duration="15" >}}
     {{< daw-track hide="effects" id="Track (guitar)" >}}
-        {{< daw-track-part source="keeping_the_sunset_guitar" >}}
+        {{< daw-track-part source="keeping-the-sunset-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track hide="effects" id="Track (guitar support)" >}}
-        {{< daw-track-part start="0" source="keeping_the_sunset_guitar_support" >}}
+        {{< daw-track-part start="0" source="keeping-the-sunset-guitar-support" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

@@ -64,7 +64,7 @@ The equalizer probably has the most knobs and sliders of all effects. Don't worr
 
 {{< daw duration="17" >}}
     {{< daw-track effects="equalizer" id="Guitar" >}}
-        {{< daw-track-part source="../automation/hey_miss_guitar" >}}
+        {{< daw-track-part source="../automation/hey-miss-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

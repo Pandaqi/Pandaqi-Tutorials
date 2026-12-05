@@ -30,7 +30,7 @@ Maybe you still don't think much of it. How often do I need to calculate triangl
 
 Triangles are _everywhere_. For example, think back to our example of a player inside a game. Their position is defined with X and Y coordinates. How do we get the _distance_ between the player and an enemy? You guessed it: triangles and exponentiation.
 
-![Visualization of how triangles, exponents and other "math rules" are everywhere in coding---especially games.](vectors_in_games.webp)
+![Visualization of how triangles, exponents and other "math rules" are everywhere in coding---especially games.](vectors-in-games.webp)
 
 A data transformation, again. Given two inputs (two positions), change it to become one number (the distance between them).
 

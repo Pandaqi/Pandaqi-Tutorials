@@ -8,7 +8,7 @@ Until now we've silently accepted the size of the margins LaTeX decides. Not any
 
 ## Page Layout
 
-![Schematic of all the different lengths and margins used for a default page](LatexPageLayout.webp)
+![Schematic of all the different lengths and margins used for a default page](latex-page-layout.webp)
 
 {{% remark %}}
 This is a right-hand page. The whole schematic is simply mirrored for left-hand pages.
@@ -55,7 +55,7 @@ The `marginnote` package solves this. The syntax becomes
 
 You can switch around the position of the margins with the `\reversemarginpar` command.
 
-{{< double-view src="LatexMarginNotes" lang="Latex" split="none" >}}
+{{< double-view src="latex-margin-notes" lang="Latex" split="none" >}}
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. \marginpar[This margin is not displayed, because article document type has only one side for margin notes]{This is a cool margin note on the big, odd side} 
 
 Proin porttitor justo quis dolor hendrerit, at ultricies nibh accumsan. Duis ut urna leo. Quisque in urna non odio suscipit faucibus quis at est. Proin in enim id leo vehicula ultricies nec at justo. Nam mattis, orci nec ullamcorper finibus, metus turpis laoreet leo, ac lacinia erat est quis risus.
@@ -81,7 +81,7 @@ Now you're ready to hear: you can set them to anything you like!
 | `\thechapter`   |  The number of the current chapter |
 | `\thesection`   |  The number of the current section. |
 
-{{< double-view src="LatexCustomHeadersFooters" lang="Latex" split="even" >}}
+{{< double-view src="latex-custom-headers-footers" lang="Latex" split="even" >}}
 \section{First Section}
 \pagestyle{headings}
 \markboth

@@ -16,7 +16,7 @@ Because there are light waves we _can't_ see, like UV-rays from the sun. The col
 
 At the top of that range, light is red. At the bottom, light is violet. Above that 700, is the part that we call **infrared** (*under red*). If you go lower than 400, you'll find **ultraviolet** (*above violet*).
 
-![The range of light that we can _see_.](VisibleLightSpectrum.webp)
+![The range of light that we can _see_.](visible-light-spectrum.webp)
 
 {{% remark %}}
 The names infrared and ultraviolet come from the fact that a higher wavelength means a lower frequency. So frequency-wise, infrared is "below red" and ultraviolet "above violet".
@@ -60,7 +60,7 @@ When styling websites, you can input color using all these methods. Sometimes I 
 
 I recommend learning all of them and picking your own favourite for your purpose.
 
-![Visual example of the different formats for displaying colors](ColourTheoryFormats.webp)
+![Visual example of the different formats for displaying colors](colour-theory-formats.webp)
 
 ### RGB
 Represents a colour by setting a value for the *red, green* and *blue* channels respectively. These values can range from 0 to 255.
@@ -114,7 +114,7 @@ I tended to _overuse_ this method when I was younger. Instead, prefer picking al
 * If you handpicked colors, you _know_ what they will look like. You have consistency and certainty.
 * Blending of colours automatically makes the end result more "muddled". So unless you very tightly control the colours and transparency, the result will look like a gray mess.
 
-![Example of enabling the alpha channel on your colours.](ColourTheoryAlphaChannel.webp)
+![Example of enabling the alpha channel on your colours.](colour-theory-alpha-channel.webp)
 
 All of this doesn't mean that you should throw **colour names** overboard. It is still useful to know at least the basic colour names (red, blue, pink, purple, orange, brown, etc.) and some of the advanced ones (maroon, olive, lime, navy, aqua, fuchsia, etc.).
 
@@ -140,6 +140,6 @@ The first parameter stands for **lightness**, which you can set to a value betwe
 
 The other two parameters, simply called **a** and **b**, represent all colours. The first is a slider ranging from green (*-a*) to magenta (*+a*), while the second is a slider ranging from blue (*-b*) to yellow (*+b*).
 
-![An example of the LAB model for colour](ColourTheoryLabModel.webp)
+![An example of the LAB model for colour](colour-theory-lab-model.webp)
 
 This model is often present in professional design software applications, such as Photoshop. More about that will be discussed later.

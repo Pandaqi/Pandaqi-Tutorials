@@ -36,7 +36,7 @@ In terms of coding, it means we **check if a bool is true**. That's it. That's t
 
 It's like those decision trees you'd find in kid's magazines, often disguised as "identity tests" or "find out your favorite X".
 
-![Visualization of if-statements (conditionals) for making decisions on where to go.](if_statements_decision_tree.webp)
+![Visualization of if-statements (conditionals) for making decisions on where to go.](if-statements-decision-tree.webp)
 
 It's a simple idea. Hidden within, though, is a very powerful tool. Blink and you miss it.
 

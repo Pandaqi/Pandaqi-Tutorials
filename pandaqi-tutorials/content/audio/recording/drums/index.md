@@ -24,7 +24,7 @@ Secondly, this means recording drums with a single microphone is somewhat imposs
 
 If you still want a single microphone capture, point one at the _center_. This mic can be very close: barely floating above the kick drum. Alternatively, hang one from the ceiling above the drum set. Above the player but slightly in front of them. (If the drummer is singing at the same time, as some drummers do during live performances, such a floating mic will be used for the voice instead.)
 
-![Visual of recording drums with one microphone, from the side.](record_drum_one_mic.webp)
+![Visual of recording drums with one microphone, from the side.](record-drum-one-mic.webp)
 
 Otherwise, use _many_ microphones to capture a drum. Preferably one for each unique part. If that's not possible, try to capture multiple pieces within the same range on one microphone.
 

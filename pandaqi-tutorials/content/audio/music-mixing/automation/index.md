@@ -29,7 +29,7 @@ Try it in the example below! Draw anything in the automation track. Play it, and
 
 {{< daw duration="17" >}}
     {{< daw-track hide="effects" id="Guitar" >}}
-        {{< daw-track-part source="hey_miss_guitar" >}}
+        {{< daw-track-part source="hey-miss-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track type="automation" out="Guitar/control/volume" >}}
         {{< daw-track-part start="0" source="1.0" >}}

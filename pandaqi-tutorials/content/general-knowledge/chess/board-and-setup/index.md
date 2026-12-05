@@ -6,7 +6,7 @@ type: "article"
 
 The chess board is a collection of squares: 8 columns and 8 rows. That means there are 8 x 8 = 64 fields on which to play. Do not mistake it for a checkers board---that is 10 by 10.
 
-![Chess board: definitions and overview](ChessBoard&Definitions.webp)
+![Chess board: definitions and overview](chess-board-and-definitions.webp)
 
 To clearly reference fields, we _label_ them.
 

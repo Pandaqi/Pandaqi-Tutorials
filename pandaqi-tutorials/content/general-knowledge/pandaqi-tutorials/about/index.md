@@ -6,7 +6,7 @@ type: "article"
 
 Hi! I'm **Pandaqi**. My real name is _Tiamo Pastoor_. I'm a guy passionate about games, music, being creative, and trying to get the most out of life.
 
-{{% image src="mijn_gezicht.webp" class="float-right" alt="A picture of my face!" %}}
+{{% image src="mijn-gezicht.webp" class="float-right" alt="A picture of my face!" %}}
 
 I live in the Netherlands, in a small town called Waalre where I spent _most_ of my youth. English is, therefore, my second language. About 50% of my work is only available in Dutch. (Keep that in mind when looking up other projects of mine.)
 

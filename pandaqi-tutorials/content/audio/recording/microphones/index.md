@@ -17,7 +17,7 @@ There are four common "pickup patterns" for microphones. These are formally call
 * **Bidirectional** (or "figure-eight"): front and back, but absolutely nothing from the sides
 * **Omni**: records equally from _all_ directions
 
-![The four most common polar patterns explained, visually.](mic_polar_patterns.webp)
+![The four most common polar patterns explained, visually.](mic-polar-patterns.webp)
 
 None of them are better or worse than another. You just need to use the right one for the job.
 

@@ -33,7 +33,7 @@ The formal term for this is **"data transformation"**. It just means you get som
 
 As you read this course, you'll see that coding is just this loop over and over. And I'll give more tips about how to code _well_, now that you know about data transformations.
 
-In fact, I'll remind you about this every time. Whenever I introduce a new idea or syntax, I'll add a little icon (<span style="display:inline;"><img style="max-height: 1em; max-width: 1em;" src="/icon/data_transformation.svg"></span>) and state the data transformation happening. On wide screens, these appear to the side (with the other side notes). On small screens, they appear within the text.
+In fact, I'll remind you about this every time. Whenever I introduce a new idea or syntax, I'll add a little icon (<span style="display:inline;"><img style="max-height: 1em; max-width: 1em;" src="/icon/data-transformation.svg"></span>) and state the data transformation happening. On wide screens, these appear to the side (with the other side notes). On small screens, they appear within the text.
 
 {{% data-trans from="Input" to="Output" %}}
 
@@ -47,7 +47,7 @@ What do we do?
 * We transform it: divide the pie by that amount of people
 * We output it: print what percentage everyone gets (on our screen)
 
-![Data transformation for solving the problem "how much pie does everyone get?"](problem_solving_pie.webp)
+![Data transformation for solving the problem "how much pie does everyone get?"](problem-solving-pie.webp)
 
 {{< bamboo caption="You'll learn more about the code soon. These are just quick examples to build intuition." >}}
 now pie means 100
@@ -78,7 +78,7 @@ What do we do?
 * We transform it: we add them together
 * We output it: we print this list to the user
 
-![Data transformation for solving the problem "could I see all my tasks in one place?"](problem_solving_tasks.webp)
+![Data transformation for solving the problem "could I see all my tasks in one place?"](problem-solving-tasks.webp)
 
 {{< bamboo >}}
 now task1 means " - Do the dishes"
@@ -114,7 +114,7 @@ Any "game engine" will have a simple function to check whether a key is pressed.
 
 Our wanted _output_ is this new position of the player. What is this? It's their _old_ position plus the _change_.
 
-![Data transformation for solving the problem "make the player jump when spacebar pressed"](problem_solving_platformer.webp)
+![Data transformation for solving the problem "make the player jump when spacebar pressed"](problem-solving-platformer.webp)
 
 Bringing it together, the code might look like this.
 

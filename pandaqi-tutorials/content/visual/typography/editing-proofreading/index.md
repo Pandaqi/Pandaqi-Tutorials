@@ -43,4 +43,4 @@ When it comes to changes in the text itself, though, the editor needs to communi
 
 The image below explains easy (and common) ways to show what's wrong within the text, as well as marks to add in the margin to clarify what exactly should be done.
 
-![Overview of all symbols and notation to use when editing hard copy.](TypographyEditingHardCopy.webp)
+![Overview of all symbols and notation to use when editing hard copy.](typography-editing-hard-copy.webp)

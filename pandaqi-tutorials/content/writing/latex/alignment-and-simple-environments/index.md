@@ -17,7 +17,7 @@ If you don't want LaTeX to justify a certain part of the text, you can override 
 | `flushright`   | `\raggedleft`     | Right aligned text |
 | `center`       | `centering`       | Centred text |
 
-{{< double-view src="LatexAlignment.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-alignment.webp" lang="Latex" split="even" >}}
 \begin{flushleft}
     This text is aligned to the left, which is seen by the uneven right margin (in contrast with justified text). If this paragraph gets much, much longer than this, it makes an even bigger difference. But, it's usually preferred to have most of your text justified.\
     \raggedleft
@@ -31,7 +31,7 @@ If you're trying to typeset computer code, you don't want LaTeX commands interfe
 
 The starred variation does the same, but replaces all spaces with a special character to emphasize them.
 
-{{< double-view src="LatexVerbatim.webp" lang="Latex" >}}
+{{< double-view src="latex-verbatim.webp" lang="Latex" >}}
 \begin{verbatim}
     p {
         color:red;
@@ -47,7 +47,7 @@ The starred variation does the same, but replaces all spaces with a special char
 
 If you don't want a whole environment, but inline code, you can use the `\verb+text+` command. The `+` here is the delimiter, which signals the start and end of the command. This can be any character, except for letters, \* or space. This too has a starred variation that emphasises whitespace.
 
-{{< double-view src="LatexInlineVerbatim.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-inline-verbatim.webp" lang="Latex" split="even" >}}
 An accented a is made with \'a. Whoops, sorry, I mean \verb+\'a+
 {{< /double-view >}}
 
@@ -57,7 +57,7 @@ The `quote` environment is used for quotes, examples or important phrases.
 
 The `quotation` environment is especially useful for long quotes, consisting of several paragraphs, because it indents the first line of each paragraph.
 
-{{< double-view src="LatexQuoteQuotations.webp" lang="Latex" >}}
+{{< double-view src="latex-quote-quotations.webp" lang="Latex" >}}
 \begin{quote}
     To be, or not to be.
 \end{quote}

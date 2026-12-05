@@ -6,7 +6,7 @@ type: "article"
 
 Individual colours are said to be three-dimensional. When you take a colour, like red, you can modify it in three different directions---to get bright red, dark red, soft red, red-pink, etcetera. Therefore, the best way to display this spectrum of a single colour is to use a triangle.
 
-![Example of a colour triangle](ColourTriangle.webp)
+![Example of a colour triangle](colour-triangle.webp)
 
 ## Hue
 

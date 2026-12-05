@@ -157,7 +157,7 @@ The timing property changes this. For example, you can speed up the animation at
 
 This is often perceived as more natural and organic. A linear, uniform animation feels too stiff, artificial and boring.
 
-![How the different timing ( = "easing") functions modify the time steps](css_easing_functions.webp)
+![How the different timing ( = "easing") functions modify the time steps](css-easing-functions.webp)
 
 In the example below, try the different easing functions and see what happens. (Whenever you change the code, it refreshes, so the animation wil play again.)
 

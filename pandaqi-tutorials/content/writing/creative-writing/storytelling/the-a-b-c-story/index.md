@@ -60,7 +60,7 @@ How do they get back up? Usually, it's something from the **B-plot**! The hero i
 
 The same is true for mysteries or revelations. The best way to give your reader all the information, but ensure they don't guess the solution immediately, is by giving that information _across different storylines_. One storyline gives piece of evidence A, another gives B, and the revelation only comes when you combine it with the third storyline.
 
-![Visualization of how different storylines might interact (diverge and converge).](multiple_plotlines_example.webp)
+![Visualization of how different storylines might interact (diverge and converge).](multiple-plotlines-example.webp)
 
 Once you know this, you'll recognize it in many stories, especially animated movies (from Disney and the like). They usually have 2 or 3 storylines. The first one is the premise of the movie and has the most plot/action. The second one usually blatantly states what the hero SHOULD be doing at the start of the movie, then keeps trying to convince the hero, until it finally happens at the climax :p
 

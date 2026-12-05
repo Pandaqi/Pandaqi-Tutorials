@@ -15,7 +15,7 @@ Attributes are also necessary for those "void elements" I explained at the start
 
 An attribute is always added to the _opening tag_. It follows the pattern `attribute="value"`.
 
-![Syntax for adding attributes to HTML tags.](HTMLAttributes.webp)
+![Syntax for adding attributes to HTML tags.](html-attributes.webp)
 
 Attributes must be lowercase and can't contain spaces. (To replace a space, a dash `-` is often added.)
 
@@ -27,7 +27,7 @@ Semantics, and naming things properly, are maybe the hardest things about progra
 
 {{< playful-code lang="html" >}}
 <p>An image is a void element. The link to the image file is, therefore, set as an attribute:</p>
-<img src="panda_image.png">
+<img src="panda-image.png">
 {{< /playful-code >}}
 
 ## Minimized Attributes

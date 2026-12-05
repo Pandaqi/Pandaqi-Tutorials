@@ -37,7 +37,7 @@ Most of the times, this works fine and everything looks great. But you can defin
 | `\mathbin{…}`  |  Spacing as with binary *operations* (such as plus, or minus) |
 | `\mathop{…}`   |  Less spacing on the right than on the left. Asymmetric, unlike the other two commands. |
 
-{{< double-view src="LatexMathSpacing" lang="Latex" >}}
+{{< double-view src="latex-math-spacing" lang="Latex" >}}
 $x \mathop{=} y$\
 $x \mathbin{=} y$\
 $x \mathrel{=} y$
@@ -55,6 +55,6 @@ It won't happen too often, but sometimes you need to emphasize or format text in
 | `\mathsf{…}`   | Sans-serif |
 | `\mathtt{…}`   | Teletype |
 
-{{< double-view src="LatexMathSpecialText" lang="Latex" >}}
+{{< double-view src="latex-math-special-text" lang="Latex" >}}
 $x = x \; \mathbf{Wowza}, that \; was \; \mathrm{so \ unexpected!}$
 {{< /double-view >}}

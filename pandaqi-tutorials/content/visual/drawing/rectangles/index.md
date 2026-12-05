@@ -21,7 +21,7 @@ The obvious first basic shape: the rectangle. I will use this name to refer to a
 
 Drawing a regular rectangle is simple. Draw two vertical lines next to each other, and two horizontal lines underneath each other, and voila. Again, the overshooting technique I taught you is useful to get smooth lines.
 
-![Example of drawing a basic rectagle.](DrawingRegularRectangles.webp)
+![Example of drawing a basic rectagle.](drawing-regular-rectangles.webp)
 
 ## Rectangles in Perspective
 
@@ -39,7 +39,7 @@ When foreshortened, **(at least) one pair of parallel lines converges**. Converg
 
 And that's how you get a rectangle in perspective, with a 2D drawing.
 
-![Examples of how to draw foreshortened rectangles.](DrawingForeshortenedRectangles.webp)
+![Examples of how to draw foreshortened rectangles.](drawing-foreshortened-rectangles.webp)
 
 ## Contour Lines
 
@@ -55,7 +55,7 @@ Draw the two main diagonals. (Top left to bottom right, top right to bottom left
 
 Repeat this process as many times as you want to subdivide the rectangle into smaller ones. This way, you get an exact location for where everything is on the rectangle, even in perspective. It works for any shape.
 
-{{% video src="DrawingDividingRectangles.webm" %}}
+{{% video src="drawing-dividing-rectangles.webm" %}}
 Animation showing how to divide rectangles to find contour lines
 {{% /video %}}
 
@@ -69,7 +69,7 @@ The exercises for this are simple ones I recommend you try to do every day as a 
 
 Draw rectangles at different sizes. Try to create a square once in a while. If you feel adventurous, try to draw rotated rectangles as well.
 
-{{% video src="DrawingAnyRectangleExercise.webm" %}}
+{{% video src="drawing-any-rectangle-exercise.webm" %}}
 Exercise to get get comfortable with drawing any rectangle.
 {{% /video %}}
 
@@ -77,7 +77,7 @@ Exercise to get get comfortable with drawing any rectangle.
 
 Draw a random foreshortened rectangle and subdivide it once.
 
-{{% video src="DrawingForeshortenedRectangleExercise.webm" %}}
+{{% video src="drawing-foreshortened-rectangle-exercise.webm" %}}
 Exercise to foreshorten rectangles and subdivide to find contour lines in perspective.
 {{% /video %}}
 
@@ -86,6 +86,6 @@ Exercise to foreshorten rectangles and subdivide to find contour lines in perspe
 Draw houses or churches, just like you used to do when you were young
 (probably). Try to use subdivision and foreshortening to add windows or other details.
 
-{{% video src="DrawingRectangleHousesExercise.webm" %}}
+{{% video src="drawing-rectangle-houses-exercise.webm" %}}
 Advanced exercise for rectangles, drawing a house and adding details.
 {{% /video %}}

@@ -12,7 +12,7 @@ Sound is a longitudinal wave. That means alternates between areas where air mole
 
 But that's hard to visualize. So the standard visualization is that of a (sine) wave. But it means the same: imagine the peaks are "compressed" and the valleys are "stretched".
 
-![Visualization of a sound wave.](sound_waves.webp)
+![Visualization of a sound wave.](sound-waves.webp)
 
 **Amplitude** determines volume. Greater amplitude = louder. This is simply the highest peak (the point with the largest distance to that center line).
 
@@ -47,7 +47,7 @@ If you try to go over this maximum, it's called **clipping**. And it's bad. It d
 
 As such, don't be afraid to mix at lower volumes. Do be afraid to clip.
 
-![What a regular volume meter looks like, with negative decibels and clipping indication.](volumes_in_digital.webp)
+![What a regular volume meter looks like, with negative decibels and clipping indication.](volumes-in-digital.webp)
 
 {{% remark %}}
 Don't take this to an extreme. When mixing, don't make tiny tiny changes in volume. Use big ones to really hear if it makes a difference. On the other hand, _never_ throw a track or recording over that 0 line. Yes, you can technically do that, the software won't stop you. But it might destroy your speakers or your ears if you're not careful.
@@ -85,7 +85,7 @@ Why? It's the same note, right? Because of those overtones. The instruments (and
 
 Once you look at those _equalizer_ plugins, you'll see this in action. The root note has a low frequency and is loudest. But looking from left to right, more frequencies keep appearing, higher and softer.
 
-![Visualization of frequency spectrum. And how a single note from an instrument would usually display.](frequency_overtones.webp)
+![Visualization of frequency spectrum. And how a single note from an instrument would usually display.](frequency-overtones.webp)
 
 Remember that frequency is a log scale. That's why many plugins that show this are somewhat misleading. In the lower frequencies, a slight change can mean a different of a whole _octave_. In the higher frequencies, even big changes have little effect. This also causes the level of detail to be lower in the lower frequencies.
 

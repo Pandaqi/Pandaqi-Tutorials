@@ -45,7 +45,7 @@ If special characters or symbols show up the wrong way in your document, this is
 
 Instead of playing with character sets, you can also use these codes to ensure everything will always look the same:
 
-![Table containing all codes for creating accents in LaTeX; using "o" as the example](LatexAccents.webp)
+![Table containing all codes for creating accents in LaTeX; using "o" as the example](latex-accents.webp)
 
 We took the **o** as example here. Of course this works for all vowels.
 
@@ -57,7 +57,7 @@ A few characters deserve some special attention within LaTeX.
 
 People are used to typing their quotes straight or vertical (`" "`) at both ends of a quoted phrase. LaTeX, however, uses back-ticks ( `` ` `` ) for an opening quote, and verticals ( `'` ) for the closing quote. You can simply double them up if you want double quotes.
 
-{{< double-view src="LatexQuotes.webp" lang="Latex" >}}
+{{< double-view src="latex-quotes.webp" lang="Latex" >}}
 'Vertical Quotes' 
 \ \ versus \ \ 
 `Latex Quotes'
@@ -69,7 +69,7 @@ _Why?_ Typographically, curly or matching quotes look much nicer, so it's what L
 
 LaTeX recognizes the ordinary (forward) slash ( `/` ), but treats words that contain it as one. For example, **read/write** isn't split nor hyphenated. To overcome this problem, use `\slash` instead.
 
-{{< double-view src="LatexForwardSlashes.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-forward-slashes.webp" lang="Latex" split="even" >}}
 Before you can start this job, you need to learn all about the famous read/write access to our file system. 
 
 Before you can start this job, you need to learn all about the famous read\slash write access to our file system.
@@ -79,7 +79,7 @@ Before you can start this job, you need to learn all about the famous read\slash
 
 The tilde symbol can be generated with `\~{}`. But that is a high tilde, and doesn't always look good. A better alternative is often to use `$\sim$`.
 
-{{< double-view src="LatexTildeSymbol.webp" lang="Latex" >}}
+{{< double-view src="latex-tilde-symbol.webp" lang="Latex" >}}
 That is \~{}2 dollars.
 
 That is $\sim$2 dollars.
@@ -91,7 +91,7 @@ To be able to use the degree symbol freely, you need to include the `textcomp` p
 
 The degree symbol is then simply `\textdegree{}`.
 
-{{< double-view src="LatexDegreeSymbol.webp" lang="Latex" >}}
+{{< double-view src="latex-degree-symbol.webp" lang="Latex" >}}
 \usepackage{textcomp}
 
 \begin{document} 
@@ -109,7 +109,7 @@ Nevertheless, this means it doesn't have automatic support. To use it, include t
 
 Then, you can use it as a standalone symbol with `\euro`, or with value attached as `\EUR{value}`.
 
-{{< double-view src="LatexEuroSymbol.webp" lang="Latex" >}}
+{{< double-view src="latex-euro-symbol.webp" lang="Latex" >}}
 \usepackage{eurosym}
 
 \begin{document} 
@@ -123,7 +123,7 @@ Then, you can use it as a standalone symbol with `\euro`, or with value attached
 
 An ellipsis is a sequence of three dots. But, just typing three dots results in too little space between them and an ugly ellipsis, which is why you can use the `\ldots` (low dots) command.
 
-{{< double-view src="LatexEllipsis.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-ellipsis.webp" lang="Latex" split="even" >}}
 He waited ... and even longer \ldots until he found the answer!
 {{< /double-view >}}
 
@@ -133,7 +133,7 @@ Ligatures are special characters used for clashing letter combinations. For exam
 
 LaTeX automatically inserts ligatures that solve these particular combinations elegantly. But if you don't want them, you can place empty braces `{}` between the two letters.
 
-{{< double-view src="LatexLigatures.webp" lang="Latex" >}}
+{{< double-view src="latex-ligatures.webp" lang="Latex" >}}
 The fiery thief shot the sheriff!
 
 The f{}iery thief shot the sherif{}f!

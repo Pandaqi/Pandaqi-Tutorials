@@ -14,7 +14,7 @@ In the case of design, however, lines have more flexible definitions.
 
 > **Line** = a series of points, creating something with length but no breadth, implying strong motion
 
-![Example of lines.](DesignLinesOverview.webp)
+![Example of lines.](design-lines-overview.webp)
 
 ## Individual Lines
 
@@ -24,7 +24,7 @@ Lines, on their own, can fulfil many functions. The most important are:
 -   **Separate**: On the other hand, when a line is rough and irregular, it impedes movement. By adding rough lines (or lines that go against the general direction) between elements, we can show there is no connection. This way, lines create boundaries and edges between multiple shapes.
 -   **Direct**: Because lines are automatically followed by viewers, they are the easiest way to direct attention to something. Or to establish an order in which a design should be observed.
 
-![Example of the different uses of lines.](DesignLinesFunctionality.webp)
+![Example of the different uses of lines.](design-lines-functionality.webp)
 
 Additionally, each line brings energy and emotion with it, whether you want it or not. What feeling is that? It mostly depends on *direction*, *thickness* and *path*.
 
@@ -38,7 +38,7 @@ Additionally, each line brings energy and emotion with it, whether you want it o
 
 As you can see, as opposed to static points, lines are inherently dynamic gestures.
 
-![How direction influences what a line conveys.](DesignLinesDirection.webp)
+![How direction influences what a line conveys.](design-lines-direction.webp)
 
 ## Thickness
 
@@ -48,7 +48,7 @@ As you can see, as opposed to static points, lines are inherently dynamic gestur
 
 Lines with **varying thickness** (such as drawn with a brush) convey more fluid and undisciplined messages. Something more organic, informal, free flowing. As opposed to perfect or mechanical lines that convey precision and disciplined messages.
 
-![How thickness influences what a line conveys.](DesignLinesThickness.webp)
+![How thickness influences what a line conveys.](design-lines-thickness.webp)
 
 ## Path
 
@@ -58,7 +58,7 @@ Lines with **varying thickness** (such as drawn with a brush) convey more fluid 
 
 Path is the most important factor in determining the quality and character of a line.
 
-![How path influences what a line conveys.](DesignLinesPath.webp)
+![How path influences what a line conveys.](design-lines-path.webp)
 
 ## Combining Lines
 
@@ -70,7 +70,7 @@ Because of this quality, lines also serve as the edges of objects. They mark the
 
 All of this might sound obvious. But it's good to realize this consciously. When you draw a triangle in a design, you are also drawing three straight lines. And now you know what message / feeling that automatically conveys.
 
-![What happens when you combine lines.](DesignMultiplyingLines.webp)
+![What happens when you combine lines.](design-multiplying-lines.webp)
 
 ## Implying Lines
 
@@ -84,6 +84,6 @@ Because things line up, it's easier to find relationships between elements and u
 In typography, characters group into lines of text. The lines are grouped into columns, because they all start from the same horizontal position. You can clearly see the lines, even though they aren't explicitly drawn.
 {{% /example %}}
 
-![The importance and use of implied lines.](DesignLinesImplied.webp)
+![The importance and use of implied lines.](design-lines-implied.webp)
 
 This is a very important topic and will be discussed further in later chapters.

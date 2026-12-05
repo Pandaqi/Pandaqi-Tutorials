@@ -18,7 +18,7 @@ Most of these principles have their own chapter later in the course. As I said: 
 
 Elements close to each other are perceived as related and grouped. Elements far apart are perceived as dissimilar and unrelated.
 
-![The proximity principle (of perception).](DesignGestaltProximity.webp)
+![The proximity principle (of perception).](design-gestalt-proximity.webp)
 
 ## Similarity
 
@@ -31,7 +31,7 @@ Two strategies for applying similarity in a design, which are also related to pr
 -   **Common Regions:** Formed when edges come together and bound a visual area, grouping the elements within it. Useful for grouping text elements and clusters of control elements.
 -   **Connecting Lines:** When an explicit line joins elements, grouping the connected elements. Useful for grouping individual elements and implying sequence.
 
-![The similarity principle (of perception).](DesignGestaltSimilarity.webp)
+![The similarity principle (of perception).](design-gestalt-similarity.webp)
 
 ## Closure
 
@@ -41,10 +41,10 @@ For this to work, of course, the object can't be destroyed too much. Our mind st
 
 Closure is strongest when elements approach simple and recognizable patterns, such as geometric forms, and are located near one another. This principle enables designers to reduce complexity and the number of elements needed. Not completing some of your lines also increases interest---viewers subconsciously participate with the design.
 
-![The closure principle (of perception).](DesignGestaltClosure.webp)
+![The closure principle (of perception).](design-gestalt-closure.webp)
 
 {{% remark %}}
-This is closely related to what I state in my [Drawing](../../drawing/) course. Don't try to draw something 100% realistic, but use simple texture and symbols to _suggest_ texture and form. Our eyes will automatically complete it.
+This is closely related to what I state in my [Drawing](../../../drawing/) course. Don't try to draw something 100% realistic, but use simple texture and symbols to _suggest_ texture and form. Our eyes will automatically complete it.
 {{% /remark %}}
 
 ## Symmetry
@@ -53,7 +53,7 @@ The mind automatically perceives objects as symmetrical and forming around a cen
 
 This is related to what I explained about mass and gravity, of course, in the chapter on [Mass](../../design-properties/mass/). The more mass something has, the more it attracts everything around it to its own center, grouping those elements.
 
-![The symmetry principle (of perception).](DesignGestaltSymmetry.webp)
+![The symmetry principle (of perception).](design-gestalt-symmetry.webp)
 
 ## Common Fate
 
@@ -63,7 +63,7 @@ This refers to elements that *imply* motion, as well as elements that actually m
 
 The effect is strongest when motion occurs identically: same timing, same velocity, same direction. Moving objects will be perceived as foreground, and stationary objects as background.
 
-![The common fate principle (of perception).](DesignGestaltCommonFate.webp)
+![The common fate principle (of perception).](design-gestalt-common-fate.webp)
 
 ## Continuity
 
@@ -76,7 +76,7 @@ This means multiple elements can be close and mixed ... while _still_ being perc
 
 Of course, this only works if you have multiple elements within the same group. Otherwise there is no "pattern" to establish, nothing to automatically "contiue" in the viewer's mind.
 
-![The continuity principle (of perception).](DesignGestaltContinuity.webp)
+![The continuity principle (of perception).](design-gestalt-continuity.webp)
 
 ## Good Gestalt
 
@@ -84,7 +84,7 @@ Elements are grouped together if they form a pattern that is regular, simple, an
 
 Minimize the number of elements in a design to reduce extra cognitive effort needed from viewer. Favour symmetrical composition when efficiency is priority, and asymmetrical compositions when interestingness is priority.
 
-![The good gestalt principle (of perception).](DesignGestaltGoodFigure.webp)
+![The good gestalt principle (of perception).](design-gestalt-good-figure.webp)
 
 ## Past Experience
 
@@ -96,4 +96,4 @@ This means you can use _common knowledge_ to make a design simpler and more intu
 
 But it also means you can _override_ all the rules above, all the default heuristics humans use. Give them a certain experience at the start---prime them---so they will understand something else later on.
 
-![The past experience principle (of perception).](DesignGestaltPastExperience.webp)
+![The past experience principle (of perception).](design-gestalt-past-experience.webp)

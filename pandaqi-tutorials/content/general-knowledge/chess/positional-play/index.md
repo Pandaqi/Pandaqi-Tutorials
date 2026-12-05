@@ -10,7 +10,7 @@ That's when this concept of "positional play" steps in. It is based on only one 
 
 ## The Positional Principle
 
-![Example of positional play in chess.](ChessPositionalPlay.webp)
+![Example of positional play in chess.](chess-positional-play.webp)
 
 Remember this:
 
@@ -71,7 +71,7 @@ Below I'll explain some more ways to activate pieces.
 
 ## Controlling the Center
 
-![Example of controlling the center in chess.](ChessControlTheCentre.webp)
+![Example of controlling the center in chess.](chess-control-the-centre.webp)
 
 This is a recurring theme throughout this chess course. And for a good reason! 
 
@@ -83,7 +83,7 @@ If you can move a piece into the center, or such that it _points_ to the center,
 
 ## Strong & Weak Squares
 
-![Example of strong, weak and neutral squares in chess.](ChessStrongWeakNeutralSquares.webp)
+![Example of strong, weak and neutral squares in chess.](chess-strong-weak-neutral-squares.webp)
 
 Every square on the board has a value for you: *weak, neutral* or *strong*.
 
@@ -108,7 +108,7 @@ Moving a piece should always upgrade a weak or neutral square, to a neutral or s
 
 ## Open & Closed Lines
 
-![Example of open and closed lines in chess.](ChessOpenClosedLines.webp)
+![Example of open and closed lines in chess.](chess-open-closed-lines.webp)
 
 The three most valuable pieces---Bishop, Rook and Queen---all move in a straight line, as many squares as they want. 
 

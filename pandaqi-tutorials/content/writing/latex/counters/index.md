@@ -20,7 +20,7 @@ To *get* the current value of a certain counter, as text, use
 \thecounter
 {{< /highlight >}}
 
-{{< double-view src="LatexSettingGettingCounters.webp" lang="Latex" >}}
+{{< double-view src="latex-setting-getting-counters.webp" lang="Latex" >}}
 \setcounter{section}{4} 
 
 The value is: \thesection
@@ -59,7 +59,7 @@ It's possible to display your counters using a different system than the regular
 | `\roman{counter}`  |  Prints counter using lowercase roman numbers          | i, ii, iii, ... |
 | `\Roman{counter}`  |  Prints counter using uppercase roman numbers          | I, II, III, ... |
 
-{{< double-view src="LatexNumberingSystems.webp" lang="Latex" >}}
+{{< double-view src="latex-numbering-systems.webp" lang="Latex" >}}
 \newcounter{mysections}
 \addtocounter{mysections}{2}
 
@@ -74,7 +74,7 @@ By default, the table of contents only registers sections to a maximum of three 
 
 By default, all sections are numbered to a depth of 2---so, for example, sections and subsections are numbered, but subsubsections aren't. To change this, use the counter `secnumdepth`.
 
-{{< double-view src="LatexCountersDepth.webp" lang="Latex" >}}
+{{< double-view src="latex-counters-depth.webp" lang="Latex" >}}
 \setcounter{secnumdepth}{4}
 
 \section{La}

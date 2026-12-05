@@ -15,7 +15,7 @@ The number of times it goes up/down per second is the _frequency_. This determin
 
 How high its peaks and valleys are is the _amplitude_. This determines the **volume**.
 
-![Terminology for sound waves; amplitude and frequency.](phase_terminology.webp)
+![Terminology for sound waves; amplitude and frequency.](phase-terminology.webp)
 
 ## What is phase?
 
@@ -27,7 +27,7 @@ What happens if we add those two sounds together? They _cancel each other_. Beca
 
 Similarly, if the sounds _did_ start in the same direction, they'd have the **same phase**. When you combine them, the sound just becomes twice as loud. Because now _two_ waves go up at the same time.
 
-![What happens when you sum waves with same or opposite phase.](phase_cancellation.webp)
+![What happens when you sum waves with same or opposite phase.](phase-cancellation.webp)
 
 ## An interactive example
 
@@ -35,10 +35,10 @@ I'll give you an example. Below, the same recording is copied to a second track 
 
 {{< daw duration="12" >}}
     {{< daw-track show="mute,phase,controls" id="Guitar 1" >}}
-        {{< daw-track-part source="happy_here_guitarL" >}}
+        {{< daw-track-part source="happy-here-guitarL" >}}
     {{< /daw-track >}}
     {{< daw-track show="mute,phase,controls" mute="true" id="Guitar 2" >}}
-        {{< daw-track-part source="happy_here_guitarL" >}}
+        {{< daw-track-part source="happy-here-guitarL" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -101,10 +101,10 @@ Again, I can show you this. Below is the same track doubled, but the lower one s
 
 {{< daw duration="17" >}}
     {{< daw-track hide="effects" id="Track (guitarL)" pan="-100" >}}
-        {{< daw-track-part source="set_sail_guitar_full" >}}
+        {{< daw-track-part source="set-sail-guitar-full" >}}
     {{< /daw-track >}}
     {{< daw-track hide="effects" id="Track (guitarR)" pan="100" >}}
-        {{< daw-track-part source="set_sail_guitar_full" start="0.02" >}}
+        {{< daw-track-part source="set-sail-guitar-full" start="0.02" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -134,7 +134,7 @@ It simply shows the phase correlation of whatever sound you're playing.
 * If it's below 0, the sounds are cancelling each other. They are negatively correlated: when one goes up, the other usually goes down.
 * If it's above 0, the sounds are adding to each other. They are positively correlated: when one goes up, the other usually also goes up, simply increasing the volume of that sound.
 
-![Visual of what such a phase meter might look like and how to check it.](phase_meter.webp)
+![Visual of what such a phase meter might look like and how to check it.](phase-meter.webp)
 
 Ideally, you want to hover around the 0-0.5 range. This means the sounds do not cancel each other, but they're similar enough to register as "one sound" to us. Not just completely different things put into our left and right ears.
 

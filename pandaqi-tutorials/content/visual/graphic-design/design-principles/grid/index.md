@@ -10,7 +10,7 @@ Grids are everywhere. Behind almost every great design is a grid. They are, howe
 
 This chapter explains what they are and how you can create and utilize these yourself.
 
-![Overview of grids in design.](DesignGridsOverview.webp)
+![Overview of grids in design.](design-grids-overview.webp)
 
 ## Why Grids?
 
@@ -38,7 +38,7 @@ These five types are:
 -   **Organic**: Instead of straight horizontal and vertical lines, the lines are curvilinear. Tricky to get right.
 -   **Irregular:** Instead of placing lines or curves at regular intervals, they are placed irregularly. Very tricky to get right.
 
-![Examples of different grid types.](DesignGridsTypes.webp)
+![Examples of different grid types.](design-grids-types.webp)
 
 It's generally recommended to keep _one consistent grid_ for _one layer_.
 
@@ -48,7 +48,7 @@ Of course, you can use multiple grids inside the big one, hich are called *local
 If you used a regular (rectangular) grid for the whole composition, and an irregular local grid on every element, things would still look like they were arbitrarily placed. But using a big spherical grid and a few organic local grids already matches better. Local grids are awesome, but watch out you don't take it too far.
 {{% /example %}}
 
-![Examples of local grids (within grids).](DesignGridsLocal.webp)
+![Examples of local grids (within grids).](design-grids-local.webp)
 
 ## Visibility
 
@@ -68,7 +68,7 @@ If your design has to communicate a lot of data, hard numbers and facts people s
 
 Neither way is better than the other---it's a choice that depends on your purpose.
 
-![Example of visibility of grids.](DesignGridsVisibility.webp)
+![Example of visibility of grids.](design-grids-visibility.webp)
 
 ## Using Grids
 
@@ -80,7 +80,7 @@ The lines can be used for the edges of shapes, actually visible lines within the
 
 On top of that, grids help you create active and asymmetric compositions. You can visually balance the elements by counting how much space they take up in the grid, or how many spaces they are apart. In doing so, grids also provide an opportunity for you to leave more areas open or empty, rather than filling up the whole page.
 
-![Example of actually _using_ a grid.](DesignGridsUsageExample.webp)
+![Example of actually _using_ a grid.](design-grids-usage-example.webp)
 
 Either way, a designer uses a grid actively and not passively. It's often helpful to let the grid suggest the shapes and placements, instead of doing what's fixed inside your head. Design a good grid---a good blueprint, so to speak---and a beautiful house should naturally follow.
 

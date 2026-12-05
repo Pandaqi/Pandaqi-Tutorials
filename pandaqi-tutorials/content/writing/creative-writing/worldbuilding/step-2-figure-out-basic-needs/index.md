@@ -26,7 +26,7 @@ How does it work?
 * Humans only move to the next layer (upward) once these needs are met.
 * This continues until the top layer is the need that is most abstract and has the least "priority"
 
-![Visualization of Maslow's Hierarchy of Needs](maslow_hierarchy_of_needs.webp)
+![Visualization of Maslow's Hierarchy of Needs](maslow-hierarchy-of-needs.webp)
 
 {{% remark %}}
 In practice, this is obviously more vague. It's not like somebody can't feel the need for safety or love if they're hungry right now. The lines are a bit more blurred and needs do not need to be met 100%. But that's not so relevant here.

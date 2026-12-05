@@ -10,7 +10,7 @@ quiz:
     - "img://monospaced.webp"
     - "img://bitmap.webp"
     - "img://transitional.webp"
-    - "img://slab_serif.webp"
+    - "img://slab-serif.webp"
     options:
     - a humanist typeface
     - a geometrical typeface
@@ -21,9 +21,9 @@ quiz:
   - type: images
     images:
     - "img://serif.webp"
-    - "img://sans_serif.webp"
-    - "img://graphic_textured.webp"
-    - "img://graphic_script.webp"
+    - "img://sans-serif.webp"
+    - "img://graphic-textured.webp"
+    - "img://graphic-script.webp"
     options:
     - a serif typeface
     - a sans-serif typeface
@@ -51,7 +51,7 @@ The first two groups are the largest and most common. They can be further catego
 
 ## Serif
 
-![Example of serif type using the word "Handgloves".](TypographySerifTypefaces.webp)
+![Example of serif type using the word "Handgloves".](typography-serif-typefaces.webp)
 
 Not surprisingly, serif typefaces have serifs on their letters. Those are nothing more than any sort of decoration at the end of a stroke. Instead of just ending a stroke or chopping it off with a straight line, a serif adds some subtle ornamentation to every letter. This also increases legibility.
 
@@ -59,7 +59,7 @@ This makes them **the best choice** for when things are printed, displayed at a 
 
 ### Slab Serif
 
-![Example of slab serif type using the word "Handgloves".](TypographySlabSerif.webp)
+![Example of slab serif type using the word "Handgloves".](typography-slab-serif.webp)
 
 Also called *Egyptian*. Where the serif is all about modulation, decoration, and subtle curves ... the slab serif is about being thick and boxy.
 
@@ -69,7 +69,7 @@ I love these for headlines, readability and numbers. For longer pieces of text t
 
 ## Sans-Serif
 
-![Example of sans-serif type using the word "Handgloves".](TypographySansSerifTypefaces.webp)
+![Example of sans-serif type using the word "Handgloves".](typography-sans-serif-typefaces.webp)
 
 "Sans" is French for "without".
 
@@ -85,7 +85,7 @@ When I say low-resolution, I actually mean almost all digital screens. Printers 
 
 ## Graphic
 
-![Example of graphic type using the word "Handgloves".](TypographyGraphicTypefaces.webp)
+![Example of graphic type using the word "Handgloves".](typography-graphic-typefaces.webp)
 
 Graphic typefaces can come from many different backgrounds or themes. In essence, though, we distinguish three categories:
 
@@ -98,7 +98,7 @@ In general, graphic typefaces are more goofy, creative, unique, comical and bett
 
 ## Humanist
 
-![Example of humanist type using the word "Handgloves".](TypographyHumanist.webp)
+![Example of humanist type using the word "Handgloves".](typography-humanist.webp)
 
 Often called *old style*, it has rounded features and _very slightly_ modulated strokes. The vertical axis for all letters is slightly slanted. Terminals are pear shaped. Lowercase counters are relatively small. Sometimes the crossbar is angled, especially noticeable at the "e".
 
@@ -106,7 +106,7 @@ These typefaces are among the earliest created and based on *efficiency*. The fo
 
 ## Geometrical
 
-![Example of geometrical type using the word "Handgloves".](TypographyGeometrical.webp)
+![Example of geometrical type using the word "Handgloves".](typography-geometrical.webp)
 
 Also called *modern*. These create their letters out of basic geometrical shapes (such as triangle, square, circle). As such,they have perfectly round counters. The vertical axis is upright, and extra features (such as serifs) are hair thin. They have no modulation *or* extreme (precise) modulation. Nearly every part of every letter is geometrically rationalized.
 
@@ -114,7 +114,7 @@ Geometrical typefaces led to the creation of two subtypes: *monospaced fonts* an
 
 ### Monospaced
 
-![Example of monospaced type using the word "Handgloves".](TypographyMonospaced.webp)
+![Example of monospaced type using the word "Handgloves".](typography-monospaced.webp)
 
 Monospaced fonts use the exact same width and height for all characters. This way, the content does not change how much space it takes up. This is useful when the space needs to stay constant or within certain limits, regardless of the content.
 
@@ -126,7 +126,7 @@ Three common uses are:
 
 ### Bitmap
 
-![Example of bitmap type using the word "Handgloves".](TypographyBitmap.webp)
+![Example of bitmap type using the word "Handgloves".](typography-bitmap.webp)
 
 All fonts are made using "vectors". If you go inside a font file, you see each symbol is defined by _points_ and _lines_ connecting them.
 
@@ -138,7 +138,7 @@ _Why would you use an inferior system?_ Less-capable screens (such as that of ch
 
 ## Transitional
 
-![Example of traditional type using the word "Handgloves".](TypographyTransitional.webp)
+![Example of traditional type using the word "Handgloves".](typography-transitional.webp)
 
 Also called *realist* or *neo-classical*. It tries to find a balance between humanist and geometrical typefaces. The vertical axis is upright (or nearly so), the strokes heavily modulated, the serifs sharp and (relatively) visible. While not always the case, transitional typefaces often have a larger natural x-height.
 

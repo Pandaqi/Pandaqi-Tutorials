@@ -16,7 +16,7 @@ There's something you need to understand about dimensions in LaTeX. Each block/e
 
 The **baseline** is the imaginary line on which all letters sit. The image explains this better, I think.
 
-![Explanation of how LaTeX sees dimensions: width, height (above baseline), depth (below baseline)](LatexDimensions.webp)
+![Explanation of how LaTeX sees dimensions: width, height (above baseline), depth (below baseline)](latex-dimensions.webp)
 
 ## Getting Lengths
 
@@ -43,7 +43,7 @@ Often, you want everything to line up correctly, and similar things to be of sim
 | `\leftskip`          |  Extra left margin for a single complete paragraph (0pt by default) |
 | `\rightskip`         |  Extra right margin for a single complete paragraph (0pt by default) |
 
-{{< double-view src="LatexStandardLengthsExample" lang="Latex" split="even" >}}
+{{< double-view src="latex-standard-lengths-example" lang="Latex" split="even" >}}
 A regular paragraph here, with regular built-in lengths set and not changed.
 
 \setlength{\leftskip}{20pt} \setlength{\rightskip}{20pt} A not-so-regular paragraph here, with space being skipped on the left and right side, leading to a smaller width.
@@ -53,7 +53,7 @@ The `\baselinestretch` command is mostly semantical. By default, the multiplicat
 
 You can multiply numbers by these lengths, simply by using it in place of a unit.
 
-{{< double-view src="LatexLengthArithmetic" lang="Latex" split="even" >}}
+{{< double-view src="latex-length-arithmetic" lang="Latex" split="even" >}}
 A regular paragraph here, with regular built-in lengths set and not changed.
 
 \setlength{\parskip}{0.25\textwidth} A not-so-regular paragraph here, with lots of skipped vertical space between itself and the previous paragraph.
@@ -61,7 +61,7 @@ A regular paragraph here, with regular built-in lengths set and not changed.
 
 If you want to only print the value, use `\the` in front of it. (Just like with counters, remember?)
 
-{{< double-view src="LatexPrintingLengths" lang="Latex" >}}
+{{< double-view src="latex-printing-lengths" lang="Latex" >}}
 The width of the text in this document is: \the\textwidth
 {{< /double-view >}}
 
@@ -96,7 +96,7 @@ Another way of setting a length, is by using those *dimensions* I just introduce
 \settowidth{command}{text} \settoheight{command}{text} \settodepth{command}{text}
 {{< /highlight >}}
 
-{{< double-view src="LatexSetToHeight" lang="Latex" >}}
+{{< double-view src="latex-set-to-height" lang="Latex" >}}
 \settoheight{\parskip}{\Huge M} First paragraph
 
 Second Paragraph
@@ -114,7 +114,7 @@ You can change this value any time you like, and everything will automatically b
 
 This will set *command* to a zero length (more specifically, `0in`). This means you still need a `\setlength` right after it, to set it to the value you want.
 
-{{< double-view src="LatexCreatingLengths" lang="Latex" >}}
+{{< double-view src="latex-creating-lengths" lang="Latex" >}}
 \newlength{\myLength}
 \setlength{\myLength}{5pt}
 
@@ -131,7 +131,7 @@ That's when so-called *rubber lengths* come into play.
 
 A rubber length is created with the `\stretch{factor}` command. If there's no other rubber length in the line, it will just fill up all leftover white space. If there are other commands competing for the space, it will scale in accordance with its *factor*.
 
-{{< double-view src="LatexRubberLengths" lang="Latex" >}}
+{{< double-view src="latex-rubber-lengths" lang="Latex" >}}
 Some text \hspace{\stretch{3}} More text \hspace{\stretch{1}} End of line!
 {{< /double-view >}}
 
@@ -143,7 +143,7 @@ This section on spacing and lengths started with the question: "is there an easy
 
 Now we can answer it. Find the name of the length LaTeX uses by default: it's `\itemsep`. Simply change that length!
 
-{{< double-view src="LatexListSpacing" lang="Latex" >}}
+{{< double-view src="latex-list-spacing" lang="Latex" >}}
 \begin{itemize}
     \setlength{\itemsep}{20pt}
     \item Uno

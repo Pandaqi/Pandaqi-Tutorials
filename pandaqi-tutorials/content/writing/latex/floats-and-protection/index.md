@@ -18,7 +18,7 @@ If LaTeX can't immediately place a figure, it places it into a *queue*. Then, th
 
 Because LaTeX keeps track of all tables and figures, you can use a single command to display a list of all of them. The command is `\listoftables` for tables, and `\listoffigures` for figures.
 
-{{< double-view src="LatexListOfTables" lang="Latex" >}}
+{{< double-view src="latex-list-of-tables" lang="Latex" >}}
 % This repeated 3 times, with different captions
 \begin{table}[h]
     \centering
@@ -48,7 +48,7 @@ But, because LaTeX is just trying its best without certainty, floating bodies mi
 * Include the `float` package
 * Use the `H` position specifier. Yes, _capital letter_.
 
-{{< double-view src="LatexFloatPackage" lang="Latex" split="none" >}}
+{{< double-view src="latex-float-package" lang="Latex" split="none" >}}
 \usepackage{float}
 
 \begin{document} A first paragraph.
@@ -75,7 +75,7 @@ If you use a special command within that text, it's possible that this process f
 
 To protect fragile commands in these cases, use `\protect` in front of them. This only affects the command right after it---not even its arguments.
 
-{{< double-view src="LatexProtection" lang="Latex" split="even" >}}
+{{< double-view src="latex-protection" lang="Latex" split="even" >}}
 \section{I am considerate \protect\footnote{and protect my footnotes}} 
 Lorem Ipsum...
 {{< /double-view >}}

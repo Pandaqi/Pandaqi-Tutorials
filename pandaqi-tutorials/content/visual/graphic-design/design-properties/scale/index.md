@@ -12,9 +12,9 @@ Yes, elements will always have some exact _size_---but that's not what's importa
 
 Another distinction has to be made between scale and *proportions*. While this chapter looks only at the size of one design element, proportions look at the ratios between the scale of *all* the elements on the page. Including negative space or white space. Including patterns between three, four, or even more different elements.
 
-The two concepts are tightly linked, though. You'll see many more principles applied in the [Proportions](../proportions/) chapter. I wanted to mention some key concepts here to get you started.
+The two concepts are tightly linked, though. You'll see many more principles applied in the [Proportions](../../design-principles/proportions/) chapter. I wanted to mention some key concepts here to get you started.
 
-![Example of scale versus size.](DesignScaleVersusSize.webp)
+![Example of scale versus size.](design-scale-versus-size.webp)
 
 ## The Meaning of Scale
 
@@ -22,11 +22,11 @@ If all elements have the same size, a design feels dull and static, lacking in c
 
 Large elements seem to pop off the page. Smaller elements tend to recede and seem further away. This creates a sense of depth, but bigger elements don't always have to draw attention. A small element surrounded by a vast amount of space is equally effective.
 
-![Example of emphasizing through scale.](DesignScaleEmphasizing.webp)
+![Example of emphasizing through scale.](design-scale-emphasizing.webp)
 
 Besides creating depth, scales inherently create a hierarchy and rank among elements. When other variables are kept constant, the largest elements will seem first in rank and most important, and the smallest last and least important.
 
-![Example of how scale automatically creates hierarchy.](DesignScaleHierarchy.webp)
+![Example of how scale automatically creates hierarchy.](design-scale-hierarchy.webp)
 
 Scale is also a property of elements you can change over time. By gradually making an element bigger and bigger, you can make it seem like its moving towards you. Conversely, by making it smaller and smaller, it seems to move out of sight. Even when applied subtly, this is a very effective way for making designs more dynamic.
 
@@ -36,7 +36,7 @@ I've made many games in many game engines. In all of them, one of the first thin
 
 Because scale is so dynamic, it can be used to direct the viewer's eye towards certain elements. By gradually changing the scale of elements, you imply a line running through the elements, pointing towards something else. If similar enough, the viewer even considers those elements as _one_ element changing size over time.
 
-![Example showing progression or movement through scale.](DesignScaleProgression.webp)
+![Example showing progression or movement through scale.](design-scale-progression.webp)
 
 ## Objective versus Subjective Scale
 
@@ -49,7 +49,7 @@ We differentiate two types of scale:
 -   **Objective:** The actual, literal size of an element expressed in some globally accepted unit. When relation to an object's size in real life is important---such as with maps or architectural plans---objective scaling is necessary. One needs to measure the lengths of lines in the real world, and use a fixed ratio to convert that to a line within the design.
 -   **Subjective:** Refers to a person's impression of the object. For humans, a house may seem incredibly large. For ants, humans themselves are huge. When working with objects viewers might be familiar with, keep into account how they may feel about the relationship in scale. Depicting a woman and a house next to each other as if they were equally big may work in abstract cases (such as icons), but not when you're trying to be more realistic or concrete.
 
-![Example of subjective scale in designs.](DesignScaleObjectiveSubjective.webp)
+![Example of subjective scale in designs.](design-scale-objective-subjective.webp)
 
 What's a direct consequence of this? Scaling something disproportionately leaves the viewer confused and uncomfortable. Humans have this really innate sense of "which proportions work" and "which proportions are not natural", even for objects you imagined and they've never seen before!
 
@@ -57,4 +57,4 @@ This is often what people mean when someone has a "good eye" or "talent for desi
 
 Within objects in the real world, there's a relationship between their width, height, and depth. On the paper, this is a fixed relationship between width and height. A guitar viewed from the front, for example, is far wider than it is high. Depicting it differently looks odd and unnatural.
 
-![Example of how distorting proportions makes people uncomfortable.](DesignScaleKeepProportions.webp)
+![Example of how distorting proportions makes people uncomfortable.](design-scale-keep-proportions.webp)

@@ -28,7 +28,7 @@ It supports three types: **linear**, **radial** and **conic**.
 
 This gradient interpolates between the color stops in a **straight line**. (Left to Right, Top to Bottom, however you define them.)
 
-![Example of a Linear Gradient.](css_linear_gradients.webp)
+![Example of a Linear Gradient.](css-linear-gradients.webp)
 
 The simplest way to define a color stop is by simply typing a **color**. For example, `red`. 
 
@@ -75,7 +75,7 @@ This gradient **radiates outward**.
 
 It starts at the _center_, then moves _outward_ in all directions. (So a color stop at position `0%` would be in the center, while one at position `100%` would be at the outer edge of the circle.)
 
-![Example of a Radial Gradient.](css_radial_gradients.webp)
+![Example of a Radial Gradient.](css-radial-gradients.webp)
 
 Its color stops work the same as the linear gradient. 
 
@@ -166,7 +166,7 @@ Try removing the gradient and see how readable it is without.
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
 <section>
-  <img src="/programming/websites/css/gradients/foldigami_header.webp">
+  <img src="/programming/websites/css/gradients/foldigami-header.webp">
   <div class="text-over-img">Here's some text about this game.</div>
 </section>
 {{< /playful-code-tab >}}

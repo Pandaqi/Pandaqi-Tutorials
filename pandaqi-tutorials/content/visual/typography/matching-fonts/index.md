@@ -12,7 +12,7 @@ Matching fonts is about this balance. The balance of the _technical_ side (legib
 
 I recommend you use a so-called *workhorse* as your first typeface. A real workhorse is a neutral and "invisible" font that brings focus to the content. In most designs, the content are large chunks of "body text".
 
-![Example of a workhorse font. And fonts that miss one of the key qualities.](TypographyWorkhorses.webp)
+![Example of a workhorse font. And fonts that miss one of the key qualities.](typography-workhorses.webp)
 
 A workhorse typically has the following properties:
 
@@ -42,7 +42,7 @@ Similar fonts are great for signalling a subtle change in the hierarchy. For exa
 
 Contrasting fonts are great huge differences in hierarchy. For example, a heading versus regular body text, or even a logo versus headings.
 
-![Examples of creating similarity and contrast between fonts.](TypographyTypefacesSimilarityContrast.webp)
+![Examples of creating similarity and contrast between fonts.](typography-typefaces-similarity-contrast.webp)
 
 Strong similarities among fonts are ...
 

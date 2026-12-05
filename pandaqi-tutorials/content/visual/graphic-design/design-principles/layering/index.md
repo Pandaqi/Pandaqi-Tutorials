@@ -26,7 +26,7 @@ Layers can be obvious and serve as a graphical element within your design. For e
 
 Most of the time, though, they are simply a tool for you---the designer. To create hierarchy and a clean process, from start to finish.
 
-![Overview of layering in design.](DesignLayeringOverview.webp)
+![Overview of layering in design.](design-layering-overview.webp)
 
 ## Types of Layers
 
@@ -53,7 +53,7 @@ Within the realm of non-linear layers, four more specific types exist:
 -   **Data**: When conveying data or information, multiple overlays are often used. By putting these on different layers you allow users to read levels independently, as well as perceive the connections between the levels. Make sure, though, that those layers are distinct yet follow the same general design style.
 -   **Web**: When information is a network with many different kinds of relationships with itself, revealed by associative linkages to other layers.
 
-![Examples of layering types.](DesignLayeringTypes.webp)
+![Examples of layering types.](design-layering-types.webp)
 
 Sometimes, it's also helpful to make a different distinction; between *two-dimensional* and *three-dimensional* layers. 
 
@@ -62,4 +62,4 @@ Sometimes, it's also helpful to make a different distinction; between *two-dimen
 
 Three-dimensional layers are the most common, and the previous examples already showed what they look like.
 
-![Examples of dimensional layers.](DesignLayeringTwoDimensional.webp)
+![Examples of dimensional layers.](design-layering-two-dimensional.webp)

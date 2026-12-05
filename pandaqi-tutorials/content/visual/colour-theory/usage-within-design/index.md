@@ -22,14 +22,14 @@ Using colours with contrasting values tends to bring shapes into sharp focus. Co
 
 In other words, use warm colours for foreground elements, and cooler colours for background elements. Create contrast between them.
 
-![How colour can attract attention](ColourTheoryAttractAttention.webp)
+![How colour can attract attention](colour-theory-attract-attention.webp)
 
 ### Grouping
 Secondly, colour groups elements. Elements with the same colour are perceived as related, while elements with drastically different colours are perceived as distinct. Light grey is always a safe colour to use for grouping elements without competing with other colours.
 
 One of the strongest methods of grouping is associating like shapes with like shapes. If a bunch of squares stands close to each other, we assume they form a single group. Similarly, we immediately associate shapes by colour. But _shape_ is stronger than _colour_.
 
-![How to group things using colour](ColourTheoryGrouping.webp)
+![How to group things using colour](colour-theory-grouping.webp)
 
 ### Convey a Mood or Message
 Thirdly, colour conveys a mood, attitude or message. It creates an emotional, psychological and even physical response to a lifeless design. It sets the mood and reinforces the message. 

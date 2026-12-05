@@ -27,7 +27,7 @@ These commands exist for typesetting different font styles:
 | `\textsuperscript{…}`   |                       |  Superscript |
 | `\emph{…}`              | `{ \em … }`           | Emphasis, typically italics, but differs based on document style. |
 
-{{< double-view src="LatexFontsEmphasis.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-fonts-emphasis.webp" lang="Latex" split="even" >}}
 This is \textit{italic} and \textbf{bold} text, and even one with \textsuperscript{super}script. For some reason, we want \uppercase{uppercase letters} here.
 {{< /double-view >}}
 
@@ -50,7 +50,7 @@ A bunch of *switch* commands exist to change the text size. Ordered from smalles
 | `\huge`           | Use these last two sparingly---only for big chapter headings or title page. |
 | `\Huge`           |  |
 
-{{< double-view src="LatexFontSizes.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-font-sizes.webp" lang="Latex" split="even" >}}
 \tiny Tiny text
 
 \scriptsize Slightly bigger
@@ -84,7 +84,7 @@ There are, generally speaking, three different types of fonts. It's always recom
 | `\textsf{…}`   | `{ \sffamily … }`   | Sans-serif font |
 | `\texttt{…}`   | `{ \ttfamily … }`   | Monospace (fixed-width) font |
 
-{{< double-view src="LatexFontFamilies.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-font-families.webp" lang="Latex" split="even" >}}
 Serif looks more sophisticated than \textsf{sans-serif} in print. For computer formatted code, use \texttt{teletype text}.
 {{< /double-view >}}
 
@@ -115,7 +115,7 @@ These commands are available:
 | `\sout{…}`    | Strikethrough (or strike-out) |
 | `\xout{…}`    | Forward slash through every individual character |
 
-{{< double-view src="LatexUnderlines.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-underlines.webp" lang="Latex" split="even" >}}
 A \uline{regular underline} is great, but \uwave{wavy ones are even cooler}!
 
 \sout{This part of the text has been edited out.}

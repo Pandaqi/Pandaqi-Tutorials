@@ -16,7 +16,7 @@ In a field of text, every letter may be considered a point. Or the center of a c
 
 Even though a point is the smallest *possible* element, it doesn't necessarily have to be tiniest thing in a design. Usually, points take form as dots or small circles. 
 
-![Example of a point.](DesignPoint.webp)
+![Example of a point.](design-point.webp)
 
 Because of these characteristics, points are the best way to 
 
@@ -25,7 +25,7 @@ Because of these characteristics, points are the best way to
 
 The real power of points, however, appears when you use a group of them to create something bigger. A series of points creates a line. A mass of points can create shape, form, texture, tone, and pattern.
 
-![Example of using groups of points to achieve something bigger.](DesignMultiplyingPoints.webp)
+![Example of using groups of points to achieve something bigger.](design-multiplying-points.webp)
 
 Points don't have a direction. They simultaneously radiate inward and outward. Points are therefore, by themselves, perceived as static and balanced. 
 

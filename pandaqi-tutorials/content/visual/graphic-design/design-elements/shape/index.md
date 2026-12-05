@@ -14,7 +14,7 @@ And if we allow more variation, we can get a general definition for shapes.
 
 A square is the result of four lines closing off an area. Circles are the result of one large, sweeping curve closing itself. Again, these lines don't necessarily need to be drawn, but can also be implied.
 
-![Showing the definition of shapes.](DesignShapesDefinition.webp)
+![Showing the definition of shapes.](design-shapes-definition.webp)
 
 Whereas a point had zero dimensions, and a line had one (*length*), shapes have two: *width* and *height*. 
 
@@ -37,7 +37,7 @@ This means that shapes are more complex and attention-grabbing than lines or poi
 
 In general, the line and fill should _match_ well, to achieve a good-looking design.
 
-![Examples of changing the two properties of shape: line and fill.](DesignShapesFillStroke.webp)
+![Examples of changing the two properties of shape: line and fill.](design-shapes-fill-stroke.webp)
 
 While our definition of shape is already quite broad, you should try to understand it in an even broader sense. 
 
@@ -53,7 +53,7 @@ That's why we only look in-depth at the properties of the basic shapes. Because 
 
 Another advantage of this viewpoint, is that you learn to simplify complex shapes. And simpler is always better in the world of design. There is no point adding visual marks to a design if the same message could be conveyed without it.
 
-![Examples of basic shapes and how they make everything.](DesignShapesBasic.webp)
+![Examples of basic shapes and how they make everything.](design-shapes-basic.webp)
 
 ## Three Types of Shapes
 
@@ -67,7 +67,7 @@ Straight lines and angular corners create rectilinear, geometric shapes. Circles
 
 As you can see, circles and ellipses are also geometric shapes, because they are symmetric and defined by a formula. (But we do call them *soft* geometric shapes.)
 
-![Example of geometric shapes.](DesignShapesGeometric.webp)
+![Example of geometric shapes.](design-shapes-geometric.webp)
 
 ### Organic
 
@@ -81,7 +81,7 @@ Even though every petal of a flower will not be defined by an identical precise 
 
 Curvilinear lines typically create these amorphous, organic shapes.
 
-![Example of organic shapes.](DesignShapesOrganic.webp)
+![Example of organic shapes.](design-shapes-organic.webp)
 
 {{% remark %}}
 You might have noticed that the three "basic shapes" are all part of the geometric group. So shouldn't every possible shape be in that group? Well, once you combine shapes, they don't stay in the same group. Take pixel art, for example. Everything is built from rectangles---pixels. At the same time, games with pixel art can have lots of beautiful, organic shapes and nature environments.
@@ -91,7 +91,7 @@ You might have noticed that the three "basic shapes" are all part of the geometr
 
 Created from invention or imagination. There is no sense of order, resemblance, or relationship to the other categories of shape. They will borrow subtle characteristics from both categories. But whether these random shapes work out and what feeling they convey is up to you to determine. Random shapes are often heavily abstracted shapes, used for icons, branding or stylizations.
 
-![Example of random shapes.](DesignShapesRandom.webp)
+![Example of random shapes.](design-shapes-random.webp)
 
 ## Positive & Negative Shapes
 
@@ -108,7 +108,7 @@ Every time you add something to the composition, you create more and more comple
 
 Naturally, many humans feel like only positive shapes matter. But I think negative shapes are actually _more important_. Most designs have more white space, more parts that are background or without content. It follows that their shape determines more about your design, than that of positive shapes.
 
-![Example of positive shapes automatically creating negative shapes.](DesignPositiveNegativeShapes.webp)
+![Example of positive shapes automatically creating negative shapes.](design-positive-negative-shapes.webp)
 
 A better word for negative shape is simply **space**. The very definition of that word is: "that which has nothing in it". 
 
@@ -118,4 +118,4 @@ How then, do we shape the negative space as well? To some extent, this is accomp
 
 If you're still stuck, you can turn it around. Design the _negative_ space, simply by placing completely white/transparent shapes. It might even be interesting to start there: first block out all the parts of the design you're _not allowed to use_, and then try to add the positive shapes inside whatever remains.
 
-![Example of using negative space well.](DesignShapesNegativeSpace.webp)
+![Example of using negative space well.](design-shapes-negative-space.webp)

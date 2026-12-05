@@ -29,7 +29,7 @@ But if you look at (good) stories, the cycle is really only broken once a charac
 
 How does this relate to prose? Well, the different steps of the cycle tell you what _type_ of prose to use. What _type_ of language or ideas to consider at this point in the scene.
 
-![Visualization of the action/reaction cycle. (Including prose type and general purpose.)](action_reaction_cycle.webp)
+![Visualization of the action/reaction cycle. (Including prose type and general purpose.)](action-reaction-cycle.webp)
 
 Notice how the right side (first half of the scene) has a quick setup and then immediately dives into story and action, while the right side (latter half of the scene) is about reflection and formulating the reaction. Which allows the scene to _end_ on action or a cliffhanger, if you want.
 

@@ -12,7 +12,7 @@ Typographic elements can be aligned *horizontally* or *vertically*. The most imp
 
 ## Flush Left
 
-![Example of flush left alignment.](TypographyAlignmentFlushLeft.webp)
+![Example of flush left alignment.](typography-alignment-flush-left.webp)
 
 Flush left has a hard edge on the left and a soft one on the right. 
 
@@ -22,7 +22,7 @@ The good thing is that it respects organic flow of the language and avoids uneve
 
 ## Flush Right
 
-![Example of flush right alignment.](TypographyAlignmentFlushRight.webp)
+![Example of flush right alignment.](typography-alignment-flush-right.webp)
 
 Flush right has a hard edge on the right, and a soft one on the left. It, thus, is also called *ragged left*. 
 
@@ -34,7 +34,7 @@ One solution to this problem is to let any punctuation hang in the margin. (You 
 
 ## Centred
 
-![Example of centered alignment.](TypographyAlignmentCentred.webp)
+![Example of centered alignment.](typography-alignment-centred.webp)
 
 Instead of pushing the start or end of lines to the left or right, one can align lines of text along the same main axis. Centred alignment means that all lines share the same center. Most pieces of text aren't identical in length, so the uneven lines cause a rag on both sides.
 
@@ -44,7 +44,7 @@ So use it only on text that needs to stand out. For example, the opening lines o
 
 ## Justified
 
-![Example of justified alignment.](TypographyAlignmentJustified.webp)
+![Example of justified alignment.](typography-alignment-justified.webp)
 
 In justified alignment, both the left and right edges are hard. This creates a very clean, even and uniform shape. It's also extremely efficient, which is why it's the norm for newspapers and books.
 
@@ -72,7 +72,7 @@ There might be times, though, when you want to align a phrase to a _vertical_ ba
 
 There are two ways to do this.
 
-![Example of vertical alignment.](TypographyVerticalAlignment.webp)
+![Example of vertical alignment.](typography-vertical-alignment.webp)
 
 *Stacked Capitals*: Use capital, roman letters on top of each other. Centering this column helps even out the differences in width. Because capitals should all have an identical height, this can look fine. Do pick a font where the capital letter **I** isn't too narrow.
 

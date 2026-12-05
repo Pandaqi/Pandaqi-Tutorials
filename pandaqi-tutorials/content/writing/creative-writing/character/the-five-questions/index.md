@@ -44,7 +44,7 @@ Needs at the bottom are most important and must be regularly fulfilled to even s
 
 The image below gives specific examples of each which you can directly use.
 
-![Visualization of Maslow's Hierarchy of Needs](maslow_hierarchy_of_needs.webp)
+![Visualization of Maslow's Hierarchy of Needs](maslow-hierarchy-of-needs.webp)
 
 Also realize the following two take-aways.
 

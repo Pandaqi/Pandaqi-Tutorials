@@ -20,7 +20,7 @@ Here are all function commands in a nice table:
 
 Some of these functions practically always have subscripts. For example, limits (`\lim_`) have one that tell us which variable is nearing what value. That's what the underscore ( `_` ) indicates in the table. You'll see much more of it next chapter.
 
-{{< double-view src="LatexMathFunctions" lang="Latex" split="none" >}}
+{{< double-view src="latex-math-functions" lang="Latex" split="none" >}}
 $cos(x)^2 + sin(x)^2 = 1$ is wrong, instead use $\cos^2 x + \sin^2 x = 1$
 
 $lim_{x \rightarrow 2}$ is ugly, instead use $\displaystyle \lim_{x \to 2}$
@@ -34,7 +34,7 @@ If your favourite function isn't listed, you can get the same result with
 
 If you want your custom operator to use those typical subscripts, use the star variation.
 
-{{< double-view src="LatexMathCustomOperators" lang="Latex" >}}
+{{< double-view src="latex-math-custom-operators" lang="Latex" >}}
 $\operatorname*{pandaFunction}{x+y} = 2x + 2y$
 {{< /double-view >}}
 
@@ -45,6 +45,6 @@ Modulo operators work the same, but they have two variations.
 * `\bmod expression` simply prints *mod expression*
 * `\pmod expression` adds space and parentheses around it
 
-{{< double-view src="LatexMathModulo" lang="Latex" >}}
+{{< double-view src="latex-math-modulo" lang="Latex" >}}
 $4 = 9 \bmod 5$ is true, but also $4 = 9 \pmod 5$
 {{< /double-view >}}

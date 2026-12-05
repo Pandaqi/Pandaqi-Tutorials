@@ -18,7 +18,7 @@ There are, however, no specific rules for how a colour will behave. Most of it i
 
 ## Shifts in Brightness
 
-![How context influences brightness.](ColourContextBrightness.webp)
+![How context influences brightness.](colour-context-brightness.webp)
 
 Light colours surrounded by dark ones appear lighter. Dark colours surrounded by light ones appear darker.
 
@@ -38,7 +38,7 @@ Say you create a row of squares with decreasing brightness from white to black, 
 
 ## Shifts in Saturation
 
-![How context changes saturation.](ColourContextChroma.webp)
+![How context changes saturation.](colour-context-chroma.webp)
 
 Say we have a moderately saturated colour. If we place it on an almost unsaturated background it will appear to have a higher saturation. If we place it on a highly saturated background, it will appear dull.
 

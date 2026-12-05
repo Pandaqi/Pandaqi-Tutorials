@@ -61,7 +61,7 @@ Place a quadratic Bezier curve using the three data points you provide. Mostly u
 \qbezier(x1, y1) (x2, y2) (x3, y3)
 {{< /highlight >}}
 
-{{< double-view src="LatexMathPicturePutting" lang="Latex" >}}
+{{< double-view src="latex-math-picture-putting" lang="Latex" >}}
 \setlength{\unitlength}{4pt}
 \begin{picture}(20,20)(0,0)
     \put(0,0){\line(1,0){5}}
@@ -93,7 +93,7 @@ As promised, here's a list of all the math objects that can be placed within the
 | `\frame{…}`                       |  Creates a rectangular frame around the object that's inside, with no padding space. |
 | *Text or math*                     | You can put any of the LaTeX you learned inside a picture---regular text and fancy math. This, however, only works for single lines. |
 
-{{< double-view src="LatexMathPictureObjects" lang="Latex" >}}
+{{< double-view src="latex-math-picture-objects" lang="Latex" >}}
 \setlength{\unitlength}{4pt}
 \begin{picture}(20,20)(0,0)
     \put(0,0){The formula is $x^2 + y^2 = 4$}
@@ -127,7 +127,7 @@ Put it in your picture wherever you want, and as many times as you like, using
 \usebox{name}
 {{< /highlight >}}
 
-{{< double-view src="LatexMathSaveBoxes" lang="Latex" >}}
+{{< double-view src="latex-math-save-boxes" lang="Latex" >}}
 \setlength{\unitlength}{4pt}
 \begin{picture}(20,20)(0,0)
     \newsavebox{MYBOX}

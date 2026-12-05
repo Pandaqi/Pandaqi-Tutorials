@@ -15,13 +15,13 @@ In order to style anything, you need to answer three questions.
 
 What a coincidence! Those are exactly the three parts of the CSS syntax!
 
-![How to style something with CSS.](css_selectors_declarations.webp)
+![How to style something with CSS.](css-selectors-declarations.webp)
 
 First, you use a **selector** to grab the HTML element you want to style. Then you type brackets (`{}`).
 
 Within those, you can write **declarations**. The property to change, a `:`, then the new value, and finish with a `;`
 
-![The two parts of a declaration (property and value).](css_properties_values.webp)
+![The two parts of a declaration (property and value).](css-properties-values.webp)
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}

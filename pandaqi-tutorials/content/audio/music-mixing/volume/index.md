@@ -23,7 +23,7 @@ Instead, give yourself a blueprint with ...
 
 Mixes that sound great usually follow "pink noise". Lowest volumes are the loudest and they gradually become softer as you get to the higher frequencies. How _fast_ this happens ( = "how much volume you lose per frequency") determines the type of noise. 
 
-![Visualization of different noise types. Especially remember Pink Noise.](noise_types.webp)
+![Visualization of different noise types. Especially remember Pink Noise.](noise-types.webp)
 
 For mixes, you want pink noise. How do we target that?
 
@@ -42,13 +42,13 @@ But in general, this technique is a _sure_ way to quickly get your volumes in th
 
 {{< daw duration="20" >}}
     {{< daw-track hide="effects" id="Guitar" >}}
-        {{< daw-track-part source="this_year_guitar" >}}
+        {{< daw-track-part source="this-year-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track hide="effects" id="Drums" >}}
-        {{< daw-track-part source="this_year_drums" >}}
+        {{< daw-track-part source="this-year-drums" >}}
     {{< /daw-track >}}
     {{< daw-track hide="effects" id="Vocal" >}}
-        {{< daw-track-part source="this_year_vocals" >}}
+        {{< daw-track-part source="this-year-vocals" >}}
     {{< /daw-track >}}
     {{< daw-track effects="noise" id="Noise" >}}
     {{< /daw-track >}}

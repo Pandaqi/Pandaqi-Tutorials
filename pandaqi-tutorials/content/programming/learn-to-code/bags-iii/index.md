@@ -27,7 +27,7 @@ Well, say you have a bag in real life. You throw something new in there. Where w
 
 The new element will always be the _last one_, at the highest index.
 
-![Visualization of adding something to a bag and why it's often called a "stack".](stack_push.webp)
+![Visualization of adding something to a bag and why it's often called a "stack".](stack-push.webp)
 
 {{< bamboo >}}
 bag cart holds
@@ -61,7 +61,7 @@ This is often called `pop`: you pop the last element out of the bag. My language
 
 Often, you're not just interested in _removing_ it, you also want to know _what you removed_. As such, this action will usually give you the removed item.
 
-![Visualization of removing something from a bag.](stack_pop.webp)
+![Visualization of removing something from a bag.](stack-pop.webp)
 
 {{< bamboo >}}
 bag cart holds

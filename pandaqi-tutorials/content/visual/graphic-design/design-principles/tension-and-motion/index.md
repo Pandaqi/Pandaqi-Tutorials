@@ -38,7 +38,7 @@ Let me give you some more specific guidelines on how tension can be realized. (T
 -   Elements **extremely far apart** or **extremely close** cause similar levels of tension. The only difference is that elements in close proximity are seen as related or even grouped as a single unit, while elements far apart are naturally regarded as distinct.
 -   **Varying the space** between elements creates a dynamic interest, but also tension. Viewers expected a pattern or consistency, but instead get something different each time. Equal and regular spacing creates visual static and uniformity.
 
-![Examples of tension in design.](DesignTensionExamples.webp)
+![Examples of tension in design.](design-tension-examples.webp)
 
 Our lives are filled with opposites, and therefore tension. Making those opposites come together and have a conversation with each other, so to speak, makes design more engaging and meaningful.
 
@@ -76,6 +76,6 @@ If you see a line of rectangles with progressively larger amounts of space betwe
 
 Lines are critical to implying motion. Multiple diagonal lines going in the same direction show motion and direct the viewer's eye towards their target. The same is true for a pointed, triangular shape. Rectilinear lines appear static, while sinuous lines appear to flow.
 
-![Examples of motion in design.](DesignMotionExamples.webp)
+![Examples of motion in design.](design-motion-examples.webp)
 
 All in all, structured variety is the keyword. Let properties and elements flow on a fixed scale to give a feeling of rhythm and constant motion, but make sure you don't overdo it and make the design piece too energetic and chaotic. Variety in a single beat can come from making things progressively larger or smaller. But irregular, asymmetric, or exaggerated beats can be applied just as well.

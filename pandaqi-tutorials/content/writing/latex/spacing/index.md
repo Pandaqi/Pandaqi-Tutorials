@@ -39,13 +39,13 @@ White space can be added either *horizontally* or *vertically*.
 
 The `\hfill` command fills the rest of the current *line* with white space. Alternatively, the `\dotfill` command fills it with dots, and `\hrulefill` with a rule.
 
-{{< double-view src="LatexHorizontalFilling.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-horizontal-filling.webp" lang="Latex" split="even" >}}
 Fill this line with whitespace! \hfill This is what happens.
 {{< /double-view >}}
 
 The `\hspace*{length}` command adds *length* amount of white space in the current line. By default, LaTeX removes white spaces after a line break. The optional parameter `*` overrides this behaviour, and makes LaTeX keep inserting space over a line break.
 
-{{< double-view src="LatexHorizontalSpacing.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-horizontal-spacing.webp" lang="Latex" split="even" >}}
 This is a very interesting paragraph. Now fill this line with whitespace! \hspace{10mm} And the paragraph continues.
 
 This is a very interesting paragraph. Now fill this line with whitespace! \hspace*{10mm} And the paragraph continues.
@@ -57,7 +57,7 @@ The commands `\enskip`, `\quad` and `\qquad` are shortcuts for adding half an em
 
 The `\vfill` command fills the rest of the current *page* with white space. The `\vspace*{length}` adds *length* amount of white space to the current page.
 
-{{< double-view src="LatexVerticalSpacing.webp" lang="Latex" >}}
+{{< double-view src="latex-vertical-spacing.webp" lang="Latex" >}}
 Lorem ipsum... \par
 \vspace*{15mm} Lorem ipsum...
 \vfill Lorem ipsum...
@@ -69,7 +69,7 @@ This is useful, for example, if you want to distribute a fixed amount of whitesp
 
 Lastly, the `\smallskip`, `\medskip` and `\bigskip` commands are shortcuts for adding small, medium and big amounts of vertical white space.
 
-{{< double-view src="LatexVerticalSkips" lang="Latex" >}}
+{{< double-view src="latex-vertical-skips" lang="Latex" >}}
 Lorem ipsum... \par
 \smallskip Lorem ipsum... \par
 \bigskip Lorem ipsum...
@@ -83,7 +83,7 @@ Indenting a paragraph means adding some horizontal space to the left of the firs
 
 To indent a paragraph, use `\indent`. To prevent indentation, use `\noindent`.
 
-{{< double-view src="LatexIndentation" lang="Latex" >}}
+{{< double-view src="latex-indentation" lang="Latex" >}}
 A standard paragraph \par
 \noindent A paragraph that doesn't want to be indented
 {{< /double-view >}}
@@ -94,7 +94,7 @@ Line spacing refers to the white space between two lines underneath each other.
 
 To change this for the whole document, use `\linespread{factor}`. Here, a factor of 1 means regular line spacing, while 1.3 means one-and-a-half line spacing, and 1.6 double spacing. Confusing, I know.
 
-{{< double-view src="LatexLineSpread" lang="Latex" >}}
+{{< double-view src="latex-line-spread" lang="Latex" >}}
 \linespread{1.6}
 
 \begin{document}
@@ -118,7 +118,7 @@ Furthermore, the following environments are available to change line spacing on 
 doublespace onehalfspace singlespace spacing{stretchFactor}
 {{< /highlight >}}
 
-{{< double-view src="LatexSetSpacePackage.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-set-space-package.webp" lang="Latex" split="even" >}}
 \usepackage{setspace}
 
 \begin{document}
@@ -136,12 +136,12 @@ You can't change line spacing halfway a paragraph. If you don't start a new para
 
 We've already seen the `\\` command to force a line break. We can use it with an optional parameter, `\\[extra space]`, to set a custom line spacing between the current and next line.
 
-{{< double-view src="LatexForcedLineBreaks" lang="Latex" >}}
+{{< double-view src="latex-forced-line-breaks" lang="Latex" >}}
 A regular line break is\\like this.  But a longer one is\\[10mm]like this.
 {{< /double-view >}}
 
 Another way to force a line break is with the `\break` command. But, it doesn't fill the rest of the line with white space, which means words will have large spaces between them to keep the text justified.
 
-{{< double-view src="LatexBreakCommand" lang="Latex" >}}
+{{< double-view src="latex-break-command" lang="Latex" >}}
 This is a very short paragraph \break Oh noes, we didn't go to a new line properly. \hfill\break That was a proper linebreak!
 {{< /double-view >}}

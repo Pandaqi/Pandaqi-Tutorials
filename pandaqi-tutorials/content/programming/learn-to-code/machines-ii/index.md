@@ -83,7 +83,7 @@ In dynamic languages (like mine), you can be loose with it. You can give too few
 
 So far, a machine will run its whole process ( = all its code) and output the end result. You might not want that. 
 
-Remember the `stop` and `skip` keywords I introduced in [Loops](../loops/)? I explained how you can use them for "guard clauses": to exit early if you don't want code to execute.
+Remember the `stop` and `skip` keywords I introduced in [Loops](../loops-i/)? I explained how you can use them for "guard clauses": to exit early if you don't want code to execute.
 
 Yes, a similar thing exists for machines! You can tell a machine to immediately stop working at any point.
 

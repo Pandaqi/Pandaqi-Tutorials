@@ -52,7 +52,7 @@ That's why typefaces are often called **font families**.
 Garamond is a typeface. Garamond Bold, or Garamond Condensed, or ITC Garamond are fonts that belong to it.
 {{% /example %}}
 
-![Showing the distinction between typeface (type family) and font](TypographyTypefaceFont.webp)
+![Showing the distinction between typeface (type family) and font](typography-typeface-font.webp)
 
 The easiest way to match fonts, obviously, is by picking different fonts from the same _family_. It's encouraged to explore all the different font styles of the same typeface, before reaching out and looking for another to add to your project. 
 
@@ -68,7 +68,7 @@ These are common concepts. But, to be sure, let's recap.
 *  *Uppercase* or *capital* letters are used to start sentences. (ABCDEF ...) They are bigger than lowercase. They usually have an altered form to make it look more distinct.
 *  A compromise exists: *small caps* or *small capitals*. They have a similar _design_ as capital letters, yet a similar _size_ as lowercase letters. This helps fit capital letters within lowercase text without breaking the flow.
 
-![Letter cases: uppercase, lowercase and small caps](TypographyUpperLowercase.webp)
+![Letter cases: uppercase, lowercase and small caps](typography-upper-lowercase.webp)
 
 Most fonts support these three types of symbols. If not, a font usually has "CAPS" in their name, and can only type in capital  letters.
 
@@ -80,7 +80,7 @@ I said I'd start small. And what's smaller than the parts of a single letter?
 
 Any letter, however different, will share the same few building blocks. Even when varying characteristics, most fonts fall into a handful of similar styles. I mean, an "o" still has to be recognizable as an "o"---you can't go too crazy. 
 
-![Names for common parts in letterforms.](TypographyAdvancedTerminology.webp)
+![Names for common parts in letterforms.](typography-advanced-terminology.webp)
 
 *Modulation* and *counters* are most important here. They help classify typefaces and identify weak spots within a typographic design.
 
@@ -92,7 +92,7 @@ _Why are they better?_ The visual weight is more evenly spread across a letter, 
 
 Now let's look at the size and placement of letters. How do designers make type look so clean and connected, instead of just a bunch of symbols beautiful on their own?
 
-![The basic elements of every letter.](TypographyBasicTerminology.webp)
+![The basic elements of every letter.](typography-basic-terminology.webp)
 
 The **baseline** is the line on which all letters "sit". There might be parts sticking out at the top and bottom, but you'll always be able to notice an overall baseline in a line of text.
 

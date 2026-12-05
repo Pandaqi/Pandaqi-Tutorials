@@ -16,7 +16,7 @@ There are, however, some general steps to be taken, which are are commonly pursu
 
 These steps are: *brainstorm*, *create hierarchy*, *formstorm*, *prototype, apply principles*, *finish*.
 
-![Overview of the design process.](DesignProcess.webp)
+![Overview of the design process.](design-process.webp)
 
 ## Brainstorm
 

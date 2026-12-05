@@ -15,7 +15,7 @@ Usually, when writers want to publish a book, they send the manuscript to the pu
 
 LaTeX takes over the role of the book designer. As you write something, you can place (markup) commands around certain pieces that determine how it will be marked up when the piece is compiled. Only after you've compiled it, are you able to see how it looks.
 
-![Comparing traditional word editing software and markup languages like LaTeX](LATEXvsWYSIWYG.webp)
+![Comparing traditional word editing software and markup languages like LaTeX](late-xvs-wysiwyg.webp)
 
 LaTeX is therefore called a markup language---a language that specifies how text must be "marked up".
 

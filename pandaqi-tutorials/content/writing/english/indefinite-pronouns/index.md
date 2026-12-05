@@ -59,7 +59,7 @@ Which one to use depends on the type of sentence: **affirmative** or **negative*
 
 Usually, this replaces a _countable_ noun by an _uncountable_ one. But not always. A phrase like "we were two nobodies" is accepted as meaning "we were worth almost nothing". But a phrase like "I have two everythings" means nothing.
 
-![Using the indefinite pronouns on a group of persons](indefinite_pronouns.webp)
+![Using the indefinite pronouns on a group of persons](indefinite-pronouns.webp)
 
 ### Affirmative
 

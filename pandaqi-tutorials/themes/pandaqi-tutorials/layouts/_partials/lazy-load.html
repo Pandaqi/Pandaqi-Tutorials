@@ -29,5 +29,5 @@
 {{- $randomData := resources.FromString "js/random-pages.json" ($list | jsonify) | fingerprint -}}
 <span style="display:none;" id="hidden-hugo-metadata" data-pages-url="{{ $randomData.RelPermalink }}"></span>
 
-{{ $res := resources.Get "js/pq_tutorials/main.ts" | js.Build "js/lib-pqTutorials.js" | minify | fingerprint }}
+{{ $res := resources.Get "js/pq-tutorials/main.ts" | js.Build "js/lib-pqTutorials.js" | minify | fingerprint }}
 <script defer src="{{ $res.RelPermalink }}"></script>

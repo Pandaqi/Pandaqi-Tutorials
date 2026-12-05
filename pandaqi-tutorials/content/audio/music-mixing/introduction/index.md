@@ -34,13 +34,13 @@ Press some buttons, pull at the volume and panning sliders, drag the audio aroun
 
 {{< daw >}}
     {{< daw-track id="Guitar" >}}
-        {{< daw-track-part source="../volume/this_year_guitar" >}}
+        {{< daw-track-part source="../volume/this-year-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track id="Drums" >}}
-        {{< daw-track-part source="../volume/this_year_drums" >}}
+        {{< daw-track-part source="../volume/this-year-drums" >}}
     {{< /daw-track >}}
     {{< daw-track id="Vocal" >}}
-        {{< daw-track-part source="../volume/this_year_vocals" >}}
+        {{< daw-track-part source="../volume/this-year-vocals" >}}
     {{< /daw-track >}}
     {{< daw-track out="Vocal/control/volume" type="automation" >}}
         <!-- -->

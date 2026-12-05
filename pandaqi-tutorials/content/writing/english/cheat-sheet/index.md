@@ -121,6 +121,6 @@ That is how you will master English.
 
 And now I present: the English Grammar Cheat Sheet!
 
-![A cheat sheet with all the essential rules for English grammar](EnglishGrammarCheatSheet.webp)
+![A cheat sheet with all the essential rules for English grammar](english-grammar-cheat-sheet.webp)
 
 This course continues for a few more chapters. Those explain some concepts that aren't crucial to know or that were too specific to explain earlier. (For example, I never taught how to read a clock or write dates/time.)

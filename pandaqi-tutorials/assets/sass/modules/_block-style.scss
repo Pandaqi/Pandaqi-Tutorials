@@ -1,7 +1,7 @@
 @use "sass:color";
 @use "sass:map";
 @use "sass:list";
-@use "critical_modules/globals" as g;
+@use "critical-modules/globals" as g;
 
 @function get-darkest($col1, $col2)
 {

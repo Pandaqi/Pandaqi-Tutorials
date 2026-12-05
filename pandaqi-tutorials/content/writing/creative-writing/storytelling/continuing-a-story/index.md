@@ -92,8 +92,8 @@ I think good habits towards _productivity_ and _learning_ are crucial. How the e
 
 That's why I wrote two separate courses about these topics. I think they're required reading for anyone, but then again, I wrote them :p
 
-* [Productivity](../../../life-skills/productivity/)
-* [How to Learn (Anything)](../../../life-skills/how-to-learn-anything/)
+* [Productivity](../../../../life-skills/productivity/)
+* [How to Learn (Anything)](../../../../life-skills/how-to-learn-anything/)
 
 ## Progress as a story tool
 

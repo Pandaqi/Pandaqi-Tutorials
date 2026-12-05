@@ -35,7 +35,7 @@ Always remember: *if the opponent captures your king, you've lost the game*. So,
 
 ## King ('Infinite points')
 
-{{% image src="ChessMovementKing.webp" alt="Chess rules for moving the king." class="float-left" %}}
+{{% image src="chess-movement-king.webp" alt="Chess rules for moving the king." class="float-left" %}}
 
 Your most important piece. Protect it at all costs. Allowed to move **one square** in **any direction**.
 
@@ -45,7 +45,7 @@ The king should always be safe. It has little offensive use. You should therefor
 
 ## Pawn (1 point)
 
-{{% image src="ChessMovementPawn.webp" alt="Chess rules for moving and capturing with pawns." class="float-left" %}}
+{{% image src="chess-movement-pawn.webp" alt="Chess rules for moving and capturing with pawns." class="float-left" %}}
 
 Allowed to move **one square** horizontally, but only forwards. But pawns are a bit special. They have _two_ exceptions to the general rules:
 
@@ -60,7 +60,7 @@ Because pawns capture diagonally, you can create intricate "pawn structures": a 
 
 ## Bishop (3 points)
 
-{{% image src="ChessMovementBishop.webp" alt="Chess rules for moving the bishop." class="float-left" %}}
+{{% image src="chess-movement-bishop.webp" alt="Chess rules for moving the bishop." class="float-left" %}}
 
 Allowed to move in a single direction **diagonally**, as far as you want. You can move it one square, or two squares, or as many squares as possible. Your choice.
 
@@ -72,7 +72,7 @@ Together with the knights, you want to get this piece away from the backline and
 
 ## Knight (3 points)
 
-{{% image src="ChessMovementKnight.webp" alt="Chess rules for moving the knight." class="float-left" %}}
+{{% image src="chess-movement-knight.webp" alt="Chess rules for moving the knight." class="float-left" %}}
 
 This one confuses people at first, but is actually very simple. 
 
@@ -94,7 +94,7 @@ Working together, knight and bishop are the life of your army, and should be the
 
 ## Rook (5 points)
 
-{{% image src="ChessMovementRook.webp" alt="Chess rules for moving the rook." class="float-left" %}}
+{{% image src="chess-movement-rook.webp" alt="Chess rules for moving the rook." class="float-left" %}}
 
 Allowed to move in a single direction **horizontally** or **vertically**.
 
@@ -106,7 +106,7 @@ But, don't think that you should leave them alone until then. When you find the 
 
 ## Queen (9 points)
 
-{{% image src="ChessMovementQueen.webp" alt="Chess rules for moving the queen." class="float-left" %}}
+{{% image src="chess-movement-queen.webp" alt="Chess rules for moving the queen." class="float-left" %}}
 
 By far the most powerful piece. Allowed to move in **any** single direction.
 
@@ -136,4 +136,4 @@ Do note though, that these "rules" can be ignored in favour of a greater plan. I
 
 Now that you know the pieces and what they do, I can explain the concept of check and checkmate again. This time with an image!
 
-![Visual example of checking and checkmate!](ChessExampleCheckMate.webp)
+![Visual example of checking and checkmate!](chess-example-check-mate.webp)

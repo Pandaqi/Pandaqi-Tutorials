@@ -22,7 +22,7 @@ Two important notes:
 * *Chapters* are only available in books and reports.
 * *Letters* don't have any sectioning commands, and using them in such a document will result in an error.
 
-{{< double-view src="LatexSectioningCommands.webp" lang="Latex" >}}
+{{< double-view src="latex-sectioning-commands.webp" lang="Latex" >}}
 \documentclass{book}
 
 \begin{document}
@@ -60,7 +60,7 @@ But, sectioning also simplifies your life in other ways:
 
 If you don't want a section to be numbered, use its star variation.
 
-{{< double-view src="LatexBasicSyntax5.webp" lang="Latex" >}}
+{{< double-view src="latex-basic-syntax5.webp" lang="Latex" >}}
 \section{I am a section}
 \section*{Me too!}
 \section{And three make a crowd.}
@@ -76,7 +76,7 @@ This only takes into account numbered sections, however. Any non-numbered sectio
 \addcontentsline{toc}{sectionType}{name}
 {{< /highlight >}}
 
-{{< double-view src="LatexTableOfContents.webp" lang="Latex" >}}
+{{< double-view src="latex-table-of-contents.webp" lang="Latex" >}}
 \tableofcontents
 
 \section{First One} Lorem ipsum...
@@ -93,7 +93,7 @@ Authors need to be separated by the `\and` command---most other commands and sym
 
 You don't need to define all of them, and if you leave out the date, LaTeX will just use today's date. Even when defined, you need to tell the processor when you're done with your title page and it can be created. Use the `\maketitle` command.
 
-{{< double-view src="LatexTitlePage.webp" lang="Latex" >}}
+{{< double-view src="latex-title-page.webp" lang="Latex" >}}
 \title{This Is A Title!}
 \author{Made by Me \and Myself \and I}
 \date{\today}
@@ -105,7 +105,7 @@ You don't need to define all of them, and if you leave out the date, LaTeX will 
 
 Most (scientific) papers start by providing an abstract or summary of what's inside. LaTeX has the `abstract` environment for that. It automatically adds the text **Abstract** above it, but you'll learn later on how to customize that.
 
-{{< double-view src="LatexAbstract.webp" lang="Latex" >}}
+{{< double-view src="latex-abstract.webp" lang="Latex" >}}
 \begin{abstract} 
 This documents is about something very interesting that you can't really understand without reading it, but this will give you the summary anyway.
 \end{abstract}

@@ -12,7 +12,7 @@ A pattern, just as a texture, is achieved when points, lines, and shapes combine
 
 What's different about patterns, is that they are *perfect*. Instead of adding subtle variations or changing the colours here and there, a pattern is a consistent, undisrupted collection of repeated elements. Because of this, a pattern---even though it may consist of maybe hundreds of smaller elements---can be seen as one individual design element within a composition.
 
-![Overview of using patterns to create textures.](DesignPatternOverview.webp)
+![Overview of using patterns to create textures.](design-pattern-overview.webp)
 
 ## Repetition
 
@@ -37,7 +37,7 @@ _What things should I change per layer?_ Anything! But these are the five common
 
 The last two are a bit trickier. You need to make sure you don't change too much, or the contrast within one fundamental piece of the pattern is too big and makes it fall apart.
 
-![Example of creating patterns through repetition.](DesignPatternFundamentalElement.webp)
+![Example of creating patterns through repetition.](design-pattern-fundamental-element.webp)
 
 Obviously, you shouldn't just randomly repeat everything. Every pattern follows some repetitive principle, be it a *grid*, (computer-generated) *algorithm*, or *physical rhythm* found in nature.
 
@@ -45,7 +45,7 @@ Obviously, you shouldn't just randomly repeat everything. Every pattern follows 
 In real-life flora we can find lots of *fractals*. The idea behind them is simple: every step, you copy an existing element two times, place them at the end of the previous element, and reduce their size by a fixed ratio. The results are often pretty pictures.
 {{% /example %}}
 
-![Example of fractal patterns, found in nature.](DesignPatternFractals.webp)
+![Example of fractal patterns, found in nature.](design-pattern-fractals.webp)
 
 _Are the rules really so strict? Can't I create texture/patterns from anything?_ Of course. These aren't rules, they are guidelines.
 
@@ -65,11 +65,11 @@ Due to this underlying structure, patterns are **always** synthetic, man-made, a
 
 To make them less cold and abstract, it's therefore recommended to *draw ideas* from organic textures. Some common patterns to explore are: arabesques, branching, circulation, helixes, lattices, meanders, nests, spheres, spirals, symmetry, volutes and waves.
 
-![Examples of organic patterns to explore.](DesignPatternOrganic.webp)
+![Examples of organic patterns to explore.](design-pattern-organic.webp)
 
 Patterns are best when they are as simple as possible. When patterns become too complex, they create the illusion of complete randomness. If you really want your pattern to be complex, structure can be recovered by tiling the pattern using seamless tiles.
 
-![Example of tiling seamless patterns.](DesignPatternSeamless.webp)
+![Example of tiling seamless patterns.](design-pattern-seamless.webp)
 
 In the rest of this course, patterns will be referred to as **motifs**. A motif is a recurring element or object in books, stories, music, and basically every art form. It's more standardized language. 
 

@@ -32,7 +32,7 @@ It's a very simple element. Use `<figure>` to create on, use `<figcaption>` insi
 
 {{< playful-code lang="html" >}}
 <figure>
-    <img src="panda_image.png">
+    <img src="panda-image.png">
     <figcaption>An icon of a panda, the old Pandaqi logo.</figcaption>
 </figure>
 {{< /playful-code >}}

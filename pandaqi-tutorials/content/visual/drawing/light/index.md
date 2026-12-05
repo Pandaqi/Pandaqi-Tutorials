@@ -56,7 +56,7 @@ Every light source has four properties that are of interest to us:
 
 It helps to mark the position of each light source on your paper with a large dot. Additionally, write down the properties of each light, in case you forget.
 
-![Example of different light sources](DrawingLightSources.webp)
+![Example of different light sources](drawing-light-sources.webp)
 
 ## The Four Types of Shading
 
@@ -69,7 +69,7 @@ I will group both shadows and lights under the term **shading**. Shadows and hig
 -   **Crest Shadow** (or *form shadow*): Shadow on an object itself that marks its shape(s) or form. These are gradual, such as the shadow on the sphere that marks its roundness.
 -   **Cast Shadow**: Shadow cast by an object on other objects. When you place something between an object and the light source, that something blocks the light and therefore casts a shadow on the object. The most obvious example is the shadow people leave on the ground on a sunny day. But, these can also be smaller, such as when used to make strands of hair stand out in a ball of fur.
 
-![Examples of the four types of shading.](DrawingFourShadingTypes.webp)
+![Examples of the four types of shading.](drawing-four-shading-types.webp)
 
 The fact that light is reflected is actually the only reason we can see things. 
 
@@ -87,6 +87,6 @@ Shading the basic shapes!
 
 Draw any of the basic shapes (cube, sphere, cylinder, pyramid, cone), and go through all four shading types to add them. Just as basic shapes were the first step to creating complex forms, shading basic shapes is the first step to shading complex forms. You can start with rough shading and later try adding colour or more subtlety/complexity.
 
-![Exercise for simple shading using the basic shapes you already know.](DrawingLightShadingExercise.webp)
+![Exercise for simple shading using the basic shapes you already know.](drawing-light-shading-exercise.webp)
 
 {{< paint >}}

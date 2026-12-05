@@ -101,7 +101,7 @@ The only requirement I'd say is always true, is that the final syllable of the l
 
 ### A visual example
 
-![Visualization of different meters and how to apply them to form rhythmic dialogue](dialogue_metrum.webp)
+![Visualization of different meters and how to apply them to form rhythmic dialogue](dialogue-metrum.webp)
 
 ## Keep the momentum
 
@@ -118,7 +118,7 @@ In the [Plot](../../plot/) course, I introduce a technique called "improv plotti
 
 A dialogue with momentum will see characters respond in meaningful ways to what came before, but then adding something new to keep going. (A new question, surprising information, a twist.)
 
-![Visualization of what it means to apply the "yes, and" rule to keep momentum within dialogue.](dialogue_momentum.webp)
+![Visualization of what it means to apply the "yes, and" rule to keep momentum within dialogue.](dialogue-momentum.webp)
 
 Or, if you want a more concrete example, check the two conversations below.
 

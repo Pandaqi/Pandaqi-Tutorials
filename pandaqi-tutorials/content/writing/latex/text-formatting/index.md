@@ -26,7 +26,7 @@ The star variation, `\*`, prohibits a page break after the line break.
 
 To start a new page ("hard return"), use `\newpage`.
 
-{{< double-view src="LatexNewLines.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-new-lines.webp" lang="Latex" split="even" >}}
 This is the start of a paragraph. It's a very interesting paragraph full of wonderful details and facts.
 \par Here another one starts
 \ Here we just start a new line within the same paragraph.
@@ -40,7 +40,7 @@ Instead of forcing breaks, you can also *suggest* LaTeX use them. The compiler t
 
 Here, the argument *n* can be a number between 0 and 4. The latter (4) forces LaTeX to follow your suggestion, and the first (0) leaves it completely optional.
 
-{{< double-view src="LatexNewLineSuggestions.webp" lang="Latex" split="even">}}
+{{< double-view src="latex-new-line-suggestions.webp" lang="Latex" split="even">}}
 This is the start of a paragraph. It's a very interesting paragraph full of wonderful details and facts. 
 \linebreak[2] It just ignored our linebreak, oh noes! But, \LaTeX{} has a point, it would have looked awful. Well, then I'll just use the force. 
 \linebreak[4] Another line, yeah!
@@ -58,7 +58,7 @@ To do so for every occurrence of the word in the document, use
 
 The word list contains your words, separated by spaces, with hyphens between all syllables. Or all points where you allow the word to be broken apart.
 
-{{< double-view src="LatexHyphenation.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-hyphenation.webp" lang="Latex" split="even" >}}
 % Eekhoorntjes is Dutch for small squirrels. 
 
 % Latex does a best guess 
@@ -73,7 +73,7 @@ If you only need to perform this on a single word, you can use `\-`. It inserts 
 
 If you desperately want to keep several words together, use `\mbox{text}` or `\fbox{text}`. They do the same, but the latter draws a box around the content.
 
-{{< double-view src="LatexMboxFbox.webp" lang="Latex" split="even">}}
+{{< double-view src="latex-mbox-fbox.webp" lang="Latex" split="even">}}
 \hyphenation{eek-hoorn-tjes} 
 
 This is the start of a paragraph. It's an interesting paragraph full of \mbox{eekhoorntjes}.
@@ -92,7 +92,7 @@ Four types of dashes are known to LateX.
 | `---`       | ---      | punctuation dash   | em-dash |
 | `$-$`       | −        | minus sign         | subtraction operator |
 
-{{< double-view src="LatexAllHyphens.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-all-hyphens.webp" lang="Latex" split="even" >}}
 I, super-man, with rank $-1$ --- which seems bad, but is the highest rank --- will tell you my story on pages 5--10.
 {{< /double-view >}}
 
@@ -108,7 +108,7 @@ If you want to insert a space that can't be enlarged or shrunk, use `~` (tilde c
 
 If you want to signal that a period ends a sentence, whatever is in front, use `\@` in front of it.
 
-{{< double-view src="LatexWordSpacings.webp" lang="Latex" split="even" >}}
+{{< double-view src="latex-word-spacings.webp" lang="Latex" split="even" >}}
 To be, or not to be. That is the question. \par To be, or not to be.~That is the question. \ \par
 
 There's a good \LaTeX{} tutorial on the WWW. Don't you think? \par There's a good \LaTeX{} tutorial on the WWW\@. Don't you think? \par

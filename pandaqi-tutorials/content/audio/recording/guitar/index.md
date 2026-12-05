@@ -41,7 +41,7 @@ Too much high end instead? You miss a sense of weight or fullness? Try the oppos
 
 Personally, after _many_ experiments, I settled on pointing the microphone at the lower corner of the guitar. The piece of body _below_ where the neck starts. I place the microphone 10-30 centimeters away. This has a balanced sound _and_ retains that percussive nature of guitar.
 
-![Visual of the "single mic" guitar recording technique I---and many others---prefer.](record_guitar_one_mic.webp)
+![Visual of the "single mic" guitar recording technique I---and many others---prefer.](record-guitar-one-mic.webp)
 
 **Tip**: place your microphone a bit higher, so you can point it _down_ towards your desired spot. This prevents your breathing (or singing) from getting into the mic. (Because now the mic points away from that.)
 
@@ -71,7 +71,7 @@ Otherwise, try a more unconventional setup. I know two popular ones that have wo
 
 **Horizontal Mic**: you need a bidirectional microphone for this. Place it parallel with the string (so it's horizontal), halfway the guitar. This means that the front records the lower three strings, and the back the other three strings. This creates a very nice and wide stereo image. But because the microphone is horizontal, there's no "leaning" of the stereo image---both front and back get an equal amount of the powerful soundboard. Any other mic is fine, but usually you simply place one next to it.
 
-![Visual of the two best "double mic" guitar recording techniques: Over the shoulder, and Horizontal Bidirectional.](record_guitar_two_mics.webp)
+![Visual of the two best "double mic" guitar recording techniques: Over the shoulder, and Horizontal Bidirectional.](record-guitar-two-mics.webp)
 
 ## Singing with Guitar
 

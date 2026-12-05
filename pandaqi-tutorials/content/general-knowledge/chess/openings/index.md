@@ -43,7 +43,7 @@ While not vital to *playing* chess, it is useful to learn about how notation for
 
 ### Queen's Gambit
 
-{{% image src="ChessOpeningQueensGambit.webp" alt="Example of opening Queen's gambit." class="float-left" %}}
+{{% image src="chess-opening-queens-gambit.webp" alt="Example of opening Queen's gambit." class="float-left" %}}
 
 1. d4 d5 
 2. c4 ...
@@ -54,7 +54,7 @@ Black can now either accept (capture your pawn) or decline. If he accepts, you'l
 
 ### English Opening
 
-{{% image src="ChessOpeningEnglishDefence.webp" alt="Example of opening English Defence." class="float-left" %}}
+{{% image src="chess-opening-english-defence.webp" alt="Example of opening English Defence." class="float-left" %}}
 
 1. c4
 
@@ -64,7 +64,7 @@ A highly successful opening. It still puts pressure on the centre, but also allo
 
 ### King's Indian Attack
 
-{{% image src="ChessOpeningKingsIndianAttack.webp" alt="Example of opening King's Indian Attack." class="float-left" %}}
+{{% image src="chess-opening-kings-indian-attack.webp" alt="Example of opening King's Indian Attack." class="float-left" %}}
 
 1. e4 ... 
 2. d3 ... 
@@ -79,7 +79,7 @@ It mostly controls the centre, but also allows for quick castling and a very str
 
 ### Ruy Lopez
 
-{{% image src="ChessOpeningRuyLopez.webp" alt="Example of opening Ruy Lopez." class="float-left" %}}
+{{% image src="chess-opening-ruy-lopez.webp" alt="Example of opening Ruy Lopez." class="float-left" %}}
 
 1. e4 e5 
 2. Nf3 Nc6 
@@ -91,7 +91,7 @@ Very popular. It immediately puts pressure on black, while still creating room t
 
 ### Four Knights Defence
 
-{{% image src="ChessOpeningFourKnightsDefence.webp" alt="Example of opening Four Knights defence." class="float-left" %}}
+{{% image src="chess-opening-four-knights-defence.webp" alt="Example of opening Four Knights defence." class="float-left" %}}
 
 1. e4 e5 
 2. Nf3 Nc6 
@@ -103,7 +103,7 @@ A symmetrical opening, which usually creates a defensive and positional game. Bo
 
 ### Giuoco Piano
 
-{{% image src="ChessOpeningGiuocoPiano.webp" alt="Example of opening Giuoco Piano." class="float-left" %}}
+{{% image src="chess-opening-giuoco-piano.webp" alt="Example of opening Giuoco Piano." class="float-left" %}}
 
 1. e4 e5 
 2. Nf3 Nc6 
@@ -115,7 +115,7 @@ Translated from Italian it means "quiet game". White dominates the centre by pre
 
 ### Ponziani Opening
 
-{{% image src="ChessOpeningPonziani.webp" alt="Example of opening Ponziani." class="float-left" %}}
+{{% image src="chess-opening-ponziani.webp" alt="Example of opening Ponziani." class="float-left" %}}
 
 1. e4 e5 
 2. Nf3 Nc6
@@ -128,7 +128,7 @@ The main purpose is to create a strong pawn structure, but it also opens up diag
 
 ### Bishop's Opening
 
-{{% image src="ChessOpeningBishops.webp" alt="Example of bishop's opening." class="float-left" %}}
+{{% image src="chess-opening-bishops.webp" alt="Example of bishop's opening." class="float-left" %}}
 
 1. e4 e5 
 2. Bc4 ...
@@ -139,7 +139,7 @@ Prevents black from marching into the centre, while leaving the f-pawn unblocked
 
 ### Benko's Opening
 
-{{% image src="ChessOpeningBenkos.webp" alt="Example of Benko's opening." class="float-left" %}}
+{{% image src="chess-opening-benkos.webp" alt="Example of Benko's opening." class="float-left" %}}
 
 1. g3
 
@@ -149,7 +149,7 @@ Usually followed up by *Bg2* and/or *Nf3*. Creates a very strong kingside defenc
 
 ### Blackmar-Diemer Gambit
 
-{{% image src="ChessOpeningBlackmarDiemerGambit.webp" alt="Example of opening Blackmar-Diemer Gambit." class="float-left" %}}
+{{% image src="chess-opening-blackmar-diemer-gambit.webp" alt="Example of opening Blackmar-Diemer Gambit." class="float-left" %}}
 
 1. d4 d5 
 2. e4 dxe4 
@@ -164,7 +164,7 @@ Just as with the Queen's gambit, white lets black take a pawn to rapidly develop
 
 ### Nimzo-Indian Defence
 
-{{% image src="ChessOpeningNimzoIndianDefence.webp" alt="Example of opening Nimzo-Indian Defence." class="float-left" %}}
+{{% image src="chess-opening-nimzo-indian-defence.webp" alt="Example of opening Nimzo-Indian Defence." class="float-left" %}}
 
 1. d4 Nf6 
 2. c4 e6 
@@ -176,7 +176,7 @@ A flexible defence that wants to force double pawns on White's side early in the
 
 ### Pirc Defence
 
-{{% image src="ChessOpeningPircDefence.webp" alt="Example of opening Pirc defence." class="float-left" %}}
+{{% image src="chess-opening-pirc-defence.webp" alt="Example of opening Pirc defence." class="float-left" %}}
 
 1. e4 d6 
 2. ... Nf6 
@@ -189,7 +189,7 @@ Black allows white the centre and plays via the flanks. With good support, it ca
 
 ### Sicilian Defence
 
-{{% image src="ChessOpeningSicilianDefence.webp" alt="Example of opening Sicilian defence." class="float-left" %}}
+{{% image src="chess-opening-sicilian-defence.webp" alt="Example of opening Sicilian defence." class="float-left" %}}
 
 1. e4 c5
 
@@ -199,7 +199,7 @@ Black plays for the advantage, but has to watch out that it doesn't fall victim 
 
 ### French Defence
 
-{{% image src="ChessOpeningFrenchDefence.webp" alt="Example of opening French Defence." class="float-left" %}}
+{{% image src="chess-opening-french-defence.webp" alt="Example of opening French Defence." class="float-left" %}}
 
 1. e4 e6
 
@@ -209,7 +209,7 @@ Creates a cramped and restricted game for black in the early stages, but black g
 
 ### Alekhine Defence
 
-{{% image src="ChessOpeningAlekhineDefence.webp" alt="Example of opening Alekhine Defence." class="float-left" %}}
+{{% image src="chess-opening-alekhine-defence.webp" alt="Example of opening Alekhine Defence." class="float-left" %}}
 
 1. e4 Nf6
 
@@ -219,7 +219,7 @@ A very attacking and aggressive move. It temps White's pawn(s) forward, trying t
 
 ### Robatsch Defence
 
-{{% image src="ChessOpeningRobatschDefence.webp" alt="Example of opening Robatsch Defence." class="float-left" %}}
+{{% image src="chess-opening-robatsch-defence.webp" alt="Example of opening Robatsch Defence." class="float-left" %}}
 
 1. e4 g6
 
@@ -229,7 +229,7 @@ Black allows white to occupy the centre at first, but will later seriously threa
 
 ### Nimzowitsch Defence
 
-{{% image src="ChessOpeningNimzowitschDefence.webp" alt="Example of opening Nimzowitsch Defence." class="float-left" %}}
+{{% image src="chess-opening-nimzowitsch-defence.webp" alt="Example of opening Nimzowitsch Defence." class="float-left" %}}
 
 1. e4 Nc6
 
@@ -239,7 +239,7 @@ Same idea as the Robatsch defence---white is allowed to play freely in the centr
 
 ### Caro-Kann Defence
 
-{{% image src="ChessOpeningCaroKannDefence.webp" alt="Example of opening Caro-Kann Defence." class="float-left" %}}
+{{% image src="chess-opening-caro-kann-defence.webp" alt="Example of opening Caro-Kann Defence." class="float-left" %}}
 
 1. e4 c6
 
@@ -249,7 +249,7 @@ A relatively surprising way for black to open. It sets up a good pawn structure 
 
 ### Dutch Defence
 
-{{% image src="ChessOpeningDutchDefence.webp" alt="Example of opening Dutch Defence." class="float-left" %}}
+{{% image src="chess-opening-dutch-defence.webp" alt="Example of opening Dutch Defence." class="float-left" %}}
 
 1. d4 f6
 
@@ -259,7 +259,7 @@ If the opponent can't handle it, it is very good and leads to beautiful games. I
 
 ### Slav Defence
 
-{{% image src="ChessOpeningSlavDefence.webp" alt="Example of opening Slav Defence." class="float-left" %}}
+{{% image src="chess-opening-slav-defence.webp" alt="Example of opening Slav Defence." class="float-left" %}}
 
 1. d4 d5 
 2. c4 c6

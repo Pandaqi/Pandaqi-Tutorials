@@ -150,7 +150,7 @@ Warm and cuddly products work well with a soft serif, while grainy whole foods a
 
 ## Digital Typography
 
-![](TypographyDigitalHinting.webp)
+![](typography-digital-hinting.webp)
 
 Let me remind you that the typographic principles I've discussed, and that have governed print for the last decennia, work across all types of media---including screen. 
 

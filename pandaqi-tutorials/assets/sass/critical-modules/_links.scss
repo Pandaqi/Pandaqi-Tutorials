@@ -1,0 +1,54 @@
+@use "../critical-modules/globals" as g;
+
+button {
+	cursor: pointer;
+	border: none;
+}
+
+#gotoBottomBtn {
+    display: none;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+:focus-visible {
+	outline: 3px solid currentColor;
+	outline-offset: 3px;
+	border-radius: 0.15em;
+
+	@include g.themed() {
+		outline-color: g.t("strong-color");
+	}
+}
+
+.masked:focus-visible {
+	text-decoration: underline 3px currentColor;
+	text-underline-offset: 0.25em;
+}
+
+// Exception: this is the only block with regular, markdown-created links
+.style-article {
+    .right-block {
+        a {
+            text-decoration-color: currentcolor;
+        }
+    }
+}
+
+.style-article .right-block, .overview-text {
+	a {
+		text-decoration: underline 2px currentcolor;
+		transition: text-decoration g.$def-trans, color g.$def-trans;
+
+		&:hover {
+			text-decoration-color: currentcolor;
+			@include g.themed() {
+				color: g.t("def-black");
+			}
+		}
+	}
+}

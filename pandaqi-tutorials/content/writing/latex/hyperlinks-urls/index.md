@@ -16,7 +16,7 @@ It also automatically creates PDF bookmarks for all your sections and makes the 
 
 Turning a string into a clickable URL is now easy: use `\url{theURL}`
 
-{{< double-view src="LatexHyperrefBasics" lang="Latex" >}}
+{{< double-view src="latex-hyperref-basics" lang="Latex" >}}
 \usepackage{hyperref}
 
 \begin{document}
@@ -43,7 +43,7 @@ If you want to create a clickable URL with a different name, use
 \href{theURL}{linkText}
 {{< /highlight >}}
 
-{{< double-view src="LatexHyperrefCustomNames" lang="Latex" >}}
+{{< double-view src="latex-hyperref-custom-names" lang="Latex" >}}
 Fancy, dynamic url: \href{http://www.google.com}{Go to Google!}
 {{< /double-view >}}
 
@@ -65,7 +65,7 @@ To link to the anchor you just placed, use
 
 The text *caption* is displayed. This time it can't be empty, otherwise there'd be nothing to click!
 
-{{< double-view src="LatexHyperrefCustomAnchor" lang="Latex" >}}
+{{< double-view src="latex-hyperref-custom-anchor" lang="Latex" >}}
 \hypertarget{target1}{I'm a target!} \par
 \vspace{20mm}
 

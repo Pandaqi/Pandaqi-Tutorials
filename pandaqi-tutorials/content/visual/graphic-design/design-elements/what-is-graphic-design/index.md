@@ -34,7 +34,7 @@ I'm talking about these three components.
 -   **Properties:** The properties of those visual marks. We can alter these to change their meaning and effect. Examples are colour, texture, and line thickness.
 -   **Principles:** Principles, rules and guidelines about how best to combine everything. Examples are alignment, proximity, and balance.
 
-![The three basic components of design.](DesignThreeComponents.webp)
+![The three basic components of design.](design-three-components.webp)
 
 This course follows the order in which I presented these components, as every new component builds on the previous one(s). 
 

@@ -14,7 +14,7 @@ That's also the reason why it's a **circle**. After the story is over, you've co
 
 This one is simple enough to explain with an image.
 
-![Visualization of the story circle, a pie with 8 simple parts.](the_story_circle.webp)
+![Visualization of the story circle, a pie with 8 simple parts.](the-story-circle.webp)
 
 1. **A character is in a zone of comfort.** They're living their ordinary life. It does not challenge them.
 2. **But they want something.** The reason for wanting it can be quite stupid or simple. Maybe someone just has this enormous inner desire to get something. But they should want it _so bad_ that it compels them to action.

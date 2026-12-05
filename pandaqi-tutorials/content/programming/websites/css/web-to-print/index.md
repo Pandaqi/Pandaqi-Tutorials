@@ -64,7 +64,7 @@ Imagine the page being cut into pieces with straight horizontal and vertical lin
 
 This gives you the center part with the actual content, and then many different margin blocks around it.
 
-![All the different margin sections you can target (visualized on a page).](page_margin_sections.webp)
+![All the different margin sections you can target (visualized on a page).](page-margin-sections.webp)
 
 Now you can target each of these directly! The example below adds some text at the top of every page, in the center;
 

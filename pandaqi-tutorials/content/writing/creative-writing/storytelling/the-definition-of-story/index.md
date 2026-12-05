@@ -111,7 +111,7 @@ I've just explained to you the importance of Character, Plot (created by the cha
 
 Unsurprisingly, those are seen as the Three Core Elements of Story. They cannot exist without each other, and influence each other all the time.
 
-![Visualization of the three elements of storytelling: Plot, Character and Setting](three_elements_of_story.webp)
+![Visualization of the three elements of storytelling: Plot, Character and Setting](three-elements-of-story.webp)
 
 Notice that this is different from my Three Elements of Storywhy. Those are about _why_ we tell stories and _why_ we'd be entertained by them. The elements above, from the triangle, are the practical tools we have for _how_ to tell those stories.
 

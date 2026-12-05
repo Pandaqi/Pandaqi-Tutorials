@@ -26,7 +26,7 @@ By placing a single tiny black square on a white page, for example, we immediate
 
 But without contrast, different groups ... aren't actually different groups in your design.
 
-![Overview of using contrast in design.](DesignContrastOverview.webp)
+![Overview of using contrast in design.](design-contrast-overview.webp)
 
 ## How to Create Contrast
 
@@ -36,7 +36,7 @@ I call this **no near misses**. Either something is identical, or it's very cont
 
 This is achieved by exaggerating one or multiple properties. These properties can be anything we've already discussed: size, colour, shape, texture, typeface, orientation, and so on.
 
-![Example of creating contrast in different ways.](DesignContrastTypes.webp)
+![Example of creating contrast in different ways.](design-contrast-types.webp)
 
 The juxtapositions between elements, however, can also be expressed in a more general way:
 
@@ -51,7 +51,7 @@ Contrast will always make two elements distinct. But that doesn't mean they can'
 
 Use the other Gestalt principles to show the positive relationship. Keep some properties identical to show grouping. And then use contrast to show these elements are not exactly the same, even if they're within the same group.
 
-![Example of contrasting while also grouping.](DesignContrastWithGestalt.webp)
+![Example of contrasting while also grouping.](design-contrast-with-gestalt.webp)
 
 ## Pitfalls to Avoid
 
@@ -61,7 +61,7 @@ Contrast can be too light, which seems more like a mistake than a choice. Contra
 
 If you're going to contrast, do it with strength. Avoid contrasting a sort-of-heavy line with a sort-of-heavier line. Avoid contrasting black text with brown headlines. Don't be afraid to make words very large or very small---to speak loudly or speak in a whisper. Don't be afraid to make your graphics very bold or very minimal, as long as the result complements or reinforces your design or message. If the items are not exactly the same, make them *very* different.
 
-![Example of bold and brave, no near misses.](DesignContrastBoldBrave.webp)
+![Example of bold and brave, no near misses.](design-contrast-bold-brave.webp)
 
 The human eye can simultaneously detect contrasts in scale, value, shape, direction, and surface---as long as they're large enough.
 

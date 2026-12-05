@@ -26,7 +26,7 @@ The acts thus become,
 * **Act 3**: rising conflict, but significantly different because of the midpoint
 * **Act 4**: climax and resolution
 
-![Visualization of the (simple) 4 Act Structure for storytelling.](four_act_structure.webp)
+![Visualization of the (simple) 4 Act Structure for storytelling.](four-act-structure.webp)
 
 This is, of course, almost identical to the 3 Act Structure from last chapter. And still a little vague. So let's take a step further.
 
@@ -50,7 +50,7 @@ What does this mean?
 * The **warrior** has decided what they should do and are going for it at full force. Wandering is over, it's time for fighting and executing on the big plan.
 * The **martyr** executes the big plan and saves the day ... but at a sacrifice. They've lost something. Like before, this could be literally (they lose a body part, their life, a friend) or figuratively (they lose their innocence, or their old self)
 
-![Visualization of the 4 Act Structure using archetypes to describe how the character changes.](four_act_structure_advanced.webp)
+![Visualization of the 4 Act Structure using archetypes to describe how the character changes.](four-act-structure-advanced.webp)
 
 In a sense, our main character is mostly "reactive" until the midpoint twist. Obstacles happen to them, which causes them to take other routes towards their goal. They still make decisions, but only as a reaction to bad things happening to them.
 

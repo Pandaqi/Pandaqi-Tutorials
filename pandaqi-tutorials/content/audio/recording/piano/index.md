@@ -24,7 +24,7 @@ Now you can get a microphone in there. Using a strong (long) microphone stand, m
 
 Point it at the center. Point it away from the one playing, otherwise you'll record a lot of breaths, sniffles or creaky chairs :p
 
-![Where to place a single microphone. It's the center, as usual, but quite close to the strings.](record_piano_one_mic.webp)
+![Where to place a single microphone. It's the center, as usual, but quite close to the strings.](record-piano-one-mic.webp)
 
 A grand piano has a similar idea. Prop up the lid and point a microphone somewhere near the center of the strings.
 
@@ -42,7 +42,7 @@ You can do this from above, directly at the strings. Or you can pull the mics ba
 
 The same is true for grand piano. But it obviously has no _upright_ part. So both microphones will be angled _downward_ and _inward_, in the pulled-back position.
 
-![Where to place a double microphones. Further apart = more stereo image.](record_piano_two_mics.webp)
+![Where to place a double microphones. Further apart = more stereo image.](record-piano-two-mics.webp)
 
 Now remember the principle of "opposites attract" (from the [Microphone Placement](../microphone-placement/) chapter).
 

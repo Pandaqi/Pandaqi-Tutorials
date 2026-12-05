@@ -14,7 +14,7 @@ The purpose of repetition is, again, to bring order to chaos. It unifies and str
 
 On top of that, it can create visual interest. If a viewer sees---at a glance---the same odd shape appear once or twice, he will probably look for more instances and see what connects them or what they mean.
 
-![Overview of repetition within design.](DesignRepetitionOverview.webp)
+![Overview of repetition within design.](design-repetition-overview.webp)
 
 Repetition gives people a sense of security and reduces confusion. It also makes a piece come to life. That's why it's also often called *rhythm*. 
 
@@ -48,7 +48,7 @@ So be lazy. Find what already repeats, find your basic blocks, and repeat them _
 * Then, check with the elements whose sole purpose is repetition: lists, tables, and so on. 
 * When you're done finding *existing* and necessary repetitions, and strengthened them, start *creating* new repetitions.
 
-![Example of using repetition in design.](DesignRepetitionExample.webp)
+![Example of using repetition in design.](design-repetition-example.webp)
 
 Again, we learn why _grids_ are so useful. Repetition comes naturally when you use it. Because a grid is a _repeating pattern_ of lines and points that fills your design. If you place the same element at the corner of the grid on each page, boom, you have repetition. If you place elements exactly three grid spaces apart, always, boom, you have repetition.
 
@@ -58,7 +58,7 @@ Avoid repeating elements so much that it becomes annoying or overwhelming. Be aw
 
 Also, "perfect" regularity---continual, relentless, formulaic, superficial repetition---is even more horrifying than confusion. Life needs a balance between regularity and chaos, between pattern and variation.
 
-![Example of repetition and variation](DesignRepetitionVariation.webp)
+![Example of repetition and variation](design-repetition-variation.webp)
 
 {{% remark %}}
 When it comes to repetition, just remember: "Less is more, but less is usually at least three" If that makes sense to you.

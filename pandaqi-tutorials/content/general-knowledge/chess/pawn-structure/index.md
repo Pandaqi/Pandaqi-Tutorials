@@ -18,7 +18,7 @@ That's why you should always strengthen your **pawn structure**. And break the e
 
 I'll first introduce the concept of *pawn islands*. Then I'll discuss three types of pawns you **do** want to have, and two types you **don't** want to have.
 
-![Overview of pawn structure in chess.](ChessPawnStructure.webp)
+![Overview of pawn structure in chess.](chess-pawn-structure.webp)
 
 ## Pawn Islands
 

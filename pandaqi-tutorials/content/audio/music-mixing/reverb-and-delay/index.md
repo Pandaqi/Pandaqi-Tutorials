@@ -35,7 +35,7 @@ Try it in the example below. Crank up the "feedback" or "wet" to hear more of th
 
 {{< daw duration="17" >}}
     {{< daw-track effects="delay" id="Guitar" >}}
-        {{< daw-track-part source="../how-to-use-a-daw/keeping_the_sunset_guitar" >}}
+        {{< daw-track-part source="../how-to-use-a-daw/keeping-the-sunset-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -86,7 +86,7 @@ Try it in the example below. Play around with all the different impulses and how
 
 {{< daw duration="17" >}}
     {{< daw-track effects="reverb" id="Guitar" >}}
-        {{< daw-track-part source="../how-to-use-a-daw/keeping_the_sunset_guitar" >}}
+        {{< daw-track-part source="../how-to-use-a-daw/keeping-the-sunset-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

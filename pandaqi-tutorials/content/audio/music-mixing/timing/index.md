@@ -77,7 +77,7 @@ Now you can select both tracks and apply a "fade" or "cross fade". (This depends
 For the same reason, apply fades to the start/end of _all audio files_. Some DAWs do this automatically. Otherwise, it should be a quick shortcut. Having audio start or stop out of nowhere often creates nasty side effects.
 {{% /remark %}}
 
-![Visualization of smooth transitions and (cross) fading](crossfade_transitions.webp)
+![Visualization of smooth transitions and (cross) fading](crossfade-transitions.webp)
 
 When you play it back, you'll notice how the transition is smooth. It sounds like _one_ continuous take or performance. 
 
@@ -85,9 +85,9 @@ My interactive examples apply tiny fades to everything. Below, I've turned them 
 
 {{< daw duration="12" >}}
     {{< daw-track hide="effects" id="Track (guitar)" >}}
-        {{< daw-track-part source="set_sail_guitar" fadestart="0" fadeend="0" duration="2" >}}
-        {{< daw-track-part source="set_sail_guitar" fadestart="0" fadeend="0" start="3" offset="2" duration="2.75" >}}
-        {{< daw-track-part source="set_sail_guitar" fadestart="0" fadeend="0" start="7" offset="7.35" duration="2.66" >}}
+        {{< daw-track-part source="set-sail-guitar" fadestart="0" fadeend="0" duration="2" >}}
+        {{< daw-track-part source="set-sail-guitar" fadestart="0" fadeend="0" start="3" offset="2" duration="2.75" >}}
+        {{< daw-track-part source="set-sail-guitar" fadestart="0" fadeend="0" start="7" offset="7.35" duration="2.66" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -113,7 +113,7 @@ Here's the _original_ (full, raw, unedited) recording of that guitar. Notice the
 
 {{< daw duration="17" >}}
     {{< daw-track hide="effects" id="Track (guitar)" >}}
-        {{< daw-track-part source="set_sail_guitar_full" >}}
+        {{< daw-track-part source="set-sail-guitar-full" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -167,10 +167,10 @@ Try it. First, listen to the stereo sound. Quite nice, right? Then move the pan 
 
 {{< daw duration="17" >}}
     {{< daw-track hide="effects" id="Track (guitarL)" pan="-100" >}}
-        {{< daw-track-part source="set_sail_guitar_full" >}}
+        {{< daw-track-part source="set-sail-guitar-full" >}}
     {{< /daw-track >}}
     {{< daw-track hide="effects" id="Track (guitarR)" pan="100" >}}
-        {{< daw-track-part source="set_sail_guitar_full" start="0.02" >}}
+        {{< daw-track-part source="set-sail-guitar-full" start="0.02" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -184,7 +184,7 @@ The Haas effect works slightly better if you sufficiently "change" both tracks. 
 
 ### Surprise
 
-In my course on songwriting, I talked about strong and weak beats (see [Rhythm](../../songwriting/rhythm-i)). Mixing has quite some overlap with songwriting in general. In both cases, you try to arrange the parts of a song to work together as well as possible. (So I highly recommend checking out that course as well.)
+In my course on songwriting, I talked about strong and weak beats (see [Rhythm](../../songwriting/rhyhtm-i)). Mixing has quite some overlap with songwriting in general. In both cases, you try to arrange the parts of a song to work together as well as possible. (So I highly recommend checking out that course as well.)
 
 The summary? The beats at the start and middle of each measure are "strong". The others are "weak". 
 

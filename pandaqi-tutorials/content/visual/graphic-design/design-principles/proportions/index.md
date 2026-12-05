@@ -16,7 +16,7 @@ Proportions are therefore usually expressed in a mathematical sense: as a ratio 
 
 This chapter discusses the most well-known proportions. And why they are visually pleasing, or help your design some other way.
 
-![Overview of proportions in design.](DesignProportionsOverview.webp)
+![Overview of proportions in design.](design-proportions-overview.webp)
 
 ## The Golden Ratio
 
@@ -28,7 +28,7 @@ So, what is this Golden Ratio? It's the ratio between two segments such that the
 
 In mathematical terms that becomes a proportion of **1:1.618**.
 
-![Proportions using the golden ratio.](DesignProportionsGoldenRatio.webp)
+![Proportions using the golden ratio.](design-proportions-golden-ratio.webp)
 
 The golden ratio pops up everywhere in nature. Not only in the length of lines, but also the size of curves, number of leafs, seed patterns in the center of sunflowers, and so on. That's why we often perceive it as natural and comfortable. 
 
@@ -40,7 +40,7 @@ We all know a square has two sides of equal length. When you draw a diagonal lin
 
 In mathematical terms, the proportion is **1:1.414**.
 
-![Proportions using Root 2](DesignProportionsRoot2.webp)
+![Proportions using Root 2](design-proportions-root2.webp)
 
 What's special? Well, this means the ratio is maintained when the elements are divided in half. Forever. 
 
@@ -52,7 +52,7 @@ The `2:3` proportion is a result of the human fascination with things that come 
 
 In mathematical terms, the proportion is **1:1.667**.
 
-![Proportions using 2:3.](DesignProportionsTwoThirds.webp)
+![Proportions using 2:3.](design-proportions-two-thirds.webp)
 
 What's special? Anytime you have three of something and divide/scale it, the proportion stays 2:3. For example, if you have 3 cubes and want to divide them, all you can create is _one group of 1 element_ and _one group of 2 elements_. Hence, 2:3.
 
@@ -64,7 +64,7 @@ Lastly, the `3:4` proportion is a more workable alternative to the 2:3. It still
 
 In mathematical terms, the proportion is **1:1.334**.
 
-![Proportions using 3:4.](DesignProportionsThreeFourth.webp)
+![Proportions using 3:4.](design-proportions-three-fourth.webp)
 
 What's special? It's easily divisible into multiple combinations, making it flexible to work with when constructing grids. Otherwise, this proportion is less balanced and seems less visually appealing than the others.
 
@@ -74,7 +74,7 @@ There is no single best proportion. Pick the proportional scale you think is bes
 
 You also don't have to follow the scale exactly. By skipping multiple steps, you create a **varied scale**, which adds to the contrast and dynamics of your design.
 
-![Creating proportions using a varied scale.](DesignProportionsVariedScale.webp)
+![Creating proportions using a varied scale.](design-proportions-varied-scale.webp)
 
 Applying proportions is a simple matter of performing these quick calculations, every time. When you place a new element on the page ... 
 

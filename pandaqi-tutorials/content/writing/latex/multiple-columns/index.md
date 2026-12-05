@@ -20,7 +20,7 @@ It does exactly what you expect. It groups whatever is inside into *colNum* amou
 
 If you don't want this, use the star variation `multicols*`.
 
-{{< double-view src="LatexMultiColumns" lang="Latex" split="none" >}}
+{{< double-view src="latex-multi-columns" lang="Latex" split="none" >}}
 \usepackage{multicol}
 
 \begin{document}
@@ -43,7 +43,7 @@ To insert vertical rules between the columns, modify the `\columnseprule` length
 
 The `\columnbreak` command forces LaTeX to start a new column right after it. This means that all paragraphs in the current column are distributed evenly to fill all space.
 
-{{< double-view src="LatexSpacingColumns" lang="Latex" >}}
+{{< double-view src="latex-spacing-columns" lang="Latex" >}}
 \setlength{\columnsep}{30pt}
 \setlength{\columnseprule}{1pt}
 \begin{multicols}{3}

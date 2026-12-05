@@ -67,7 +67,7 @@ We distinguish three cases:
 * **2<sup>nd</sup> person:** when referring to the person _to whom_ you're speaking
 * **3<sup>rd</sup> person:** when referring to someone (or something) else not in the conversation
 
-![Visual of what 1st, 2nd and 3rd person means, both singular and plural](first_second_third_person.webp)
+![Visual of what 1st, 2nd and 3rd person means, both singular and plural](first-second-third-person.webp)
 
 This system is present in every language. Though many languages have some overlap. In this case, the 2<sup>nd</sup> person _singular_ and _plural_ are almost identical. 
 

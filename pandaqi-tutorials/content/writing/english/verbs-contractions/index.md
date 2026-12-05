@@ -210,7 +210,7 @@ And finally, another interesting bit from the English language. They have a very
 
 I call this a cross question. You can remember it that way. If the statement is affirmative, they repeat it negated. If the statement is negative, they repeat it affirmative.
 
-![The image my English teacher drew when she explained this in high school.](cross_questions.webp)
+![The image my English teacher drew when she explained this in high school.](cross-questions.webp)
 
 {{% example %}}
 You've eaten all the cookies, **haven't you**?! (Sentence is positive, so repeat with a negative.)

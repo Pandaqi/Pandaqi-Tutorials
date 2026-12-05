@@ -8,7 +8,7 @@ I present to you: the most overused graphic for teaching colour theory! Understa
 
 It's a tool, not a definition. It neatly shows you different _principles_ and _guidelines_ you can use to match colours. But it's not required to use the wheel or the principles, like a law of nature.
 
-![A colour wheel in all its glory.](ColourWheel.webp)
+![A colour wheel in all its glory.](colour-wheel.webp)
 
 ## Primary, Secondary and Tertiary colours
 
@@ -37,7 +37,7 @@ There is some debate as to whether green and purple/pink belong to warm or cool 
 
 ## Neutral Colours
 
-![Examples of the neutral colors](NeutralColours.webp)
+![Examples of the neutral colors](neutral-colours.webp)
 
 Besides these colours with temperature, there's a group that isn't clearly warm nor cool. They can be added to any colour combination and will usually look good and provide enough contrast. 
 

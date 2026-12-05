@@ -14,7 +14,7 @@ In such cases, the Fichtean curve can come in handy.
 
 It's _basically_ a 3 Act Structure, _but_ the rising tension is not a straight line trending upwards. It's a cycle of peaks, which you can repeat as many times as you need.
 
-![Visualization of the Fichtean curve structure for (longer form) storytelling.](fichtean_curve.webp)
+![Visualization of the Fichtean curve structure for (longer form) storytelling.](fichtean-curve.webp)
 
 In other words, this structure constantly repeats the cycle of ...
 

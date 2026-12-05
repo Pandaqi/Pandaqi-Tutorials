@@ -16,7 +16,7 @@ Yes, start your story as close as possible to the moment it gets interesting. Th
 
 What the concept really means, is that you start _after_ the inciting incident. Your story starts somewhere along your narrative structure, instead of at the start. You can even start at the end. (We all know a few stories that start with a climactic fight scene, and then the narrator is like "wondering how we got here? let me tell ya")
 
-![Visualization of a typical 3 Act Structure, but our story starts somewhere halfway ("in media res")](in_media_res_examples.webp)
+![Visualization of a typical 3 Act Structure, but our story starts somewhere halfway ("in media res")](in-media-res-examples.webp)
 
 It's just a different _order_ in which you tell a story. You start at some other interesting point along your storyline, usually way after the inciting incident. Then, as the story progresses, you slip in information about what came before. (Through conversations, memories, flashbacks, reading diaries, however you want to do it.)
 

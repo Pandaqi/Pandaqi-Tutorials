@@ -59,10 +59,10 @@ Also play with the pan sliders. Perhaps set both tracks to the center. As oppose
 
 {{< daw duration="12" >}}
     {{< daw-track hide="effects" id="Guitar L" pan="-100" >}}
-        {{< daw-track-part source="happy_here_guitarL" >}}
+        {{< daw-track-part source="happy-here-guitarL" >}}
     {{< /daw-track >}}
     {{< daw-track hide="effects" id="Guitar R" pan="100" >}}
-        {{< daw-track-part source="happy_here_guitarR" >}}
+        {{< daw-track-part source="happy-here-guitarR" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

@@ -43,7 +43,7 @@ There are four supported image types: `.png`, `.jpg`, `.pdf`, `.eps`. The *param
 | `clip`                            | Needs to be set to *true* for the `trim` option to work             |
 | `page`                            | If your graphic is a pdf file, you can specify which page to display.                          |
 
-{{< double-view src="LatexIncludeGraphics" lang="Latex" >}}
+{{< double-view src="latex-include-graphics" lang="Latex" >}}
 \usepackage{graphicx}
 
 \begin{document} Lorem ipsum Uno
@@ -85,7 +85,7 @@ The uppercase versions allow LaTeX to float the figure to the best place---they 
 
 The optional *lineHeight* argument accepts any positive integer. It will set the figure's height relative to your font size. For example, lineHeight 2 means it's the same length as the height of two lines of text.
 
-{{< double-view src="LatexWrapFigures" lang="Latex" split="none" >}}
+{{< double-view src="latex-wrap-figures" lang="Latex" split="none" >}}
 \usepackage{graphicx}
 \usepackage{wrapfig}
 
@@ -104,7 +104,7 @@ Maecenas accumsan tellus eu erat molestie, eget sollicitudin sem volutpat. Morbi
 
 So far, captions could be placed either above or below the figure. If you want them to the side of the graphic, include the `sidecap` package and the `SCfigure` environment.
 
-{{< double-view src="LatexSideCaptionFigures" lang="Latex" split="none" >}}
+{{< double-view src="latex-side-caption-figures" lang="Latex" split="none" >}}
 \usepackage{graphicx}
 \usepackage{sidecap}
 
@@ -134,7 +134,7 @@ To create one, use
 \end{minipage}
 {{< /highlight >}}
 
-{{< double-view src="LatexMinipage" lang="Latex" >}}
+{{< double-view src="latex-minipage" lang="Latex" >}}
 \begin{minipage}[t]{0.5\textwidth}
     \centering
     \includegraphics[width=0.5\textwidth]{ProfPanda.png}\

@@ -8,18 +8,18 @@ quiz:
     sentence_reverse: "Which image shows this typographic issue the most?"
     class: "full-width"
     images:
-    - "img://indent_and_newline.webp"
-    - "img://no_paragraphs.webp"
-    - "img://bad_kerning.webp"
-    - "img://no_ligatures.webp"
-    - "img://bad_leading.webp"
-    - "img://center_aligned.webp"
-    - "img://lowercase_stacking.webp"
+    - "img://indent-and-newline.webp"
+    - "img://no-paragraphs.webp"
+    - "img://bad-kerning.webp"
+    - "img://no-ligatures.webp"
+    - "img://bad-leading.webp"
+    - "img://center-aligned.webp"
+    - "img://lowercase-stacking.webp"
     - "img://justification.webp"
     - "img://hyphens.webp"
     - "img://punctuation.webp"
-    - "img://matching_fonts.webp"
-    - "img://illegible_font.webp"
+    - "img://matching-fonts.webp"
+    - "img://illegible-font.webp"
     options:
     - too many different ways to indicate new paragraphs
     - no hierarchy through paragraphs
@@ -45,7 +45,7 @@ Paragraphs are a literary convention designed to divide content into smaller por
 
 The places where a paragraph ends and begins should therefore be clear. They should be distinct, yet the relation between one paragraph and the next should also be evident. If not, a _heading_ should come between them, as we've clearly switched to a different subject.
 
-![Examples of seperating text into paragraphs.](TypographyParagraphs.webp)
+![Examples of seperating text into paragraphs.](typography-paragraphs.webp)
 
 Traditionally, two common ways to mark the start of a paragraph exist. 
 
@@ -75,7 +75,7 @@ Balancing spreads is sometimes impossible, because the content doesn't allow it.
 
 A bigger problem are **widows** and **orphans**.
 
-![Example of pagination creating orphans and widows.](TypographyOrphansWidows.webp)
+![Example of pagination creating orphans and widows.](typography-orphans-widows.webp)
 
 A **widow** is when the last line of a paragraph appears at the top of the next page. To solve this, either move more lines to the next page, or rewrite the paragraph to be shorter.
 
@@ -103,7 +103,7 @@ I'll discuss three types:
 * Block quotes
 * Verse quotations
 
-![Examples of the three quotation types: inline, block and verse.](TypographyQuotations.webp)
+![Examples of the three quotation types: inline, block and verse.](typography-quotations.webp)
 
 Inline quotations have only one rule: if a piece of text starts with a quotation, you should always include the initial quotation mark. The usage of quotes is discussed in the special characters chapter, while the notation depends on the style of the writer.
 

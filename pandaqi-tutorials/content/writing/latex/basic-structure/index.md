@@ -19,7 +19,7 @@ Below is the basic structure of a Latex document.
 
 The first part---everything that is before the document environment---is called the *preamble*. It is used to tell LaTeX to load what we need and determine the type of document. Only what's inside the document environment is actually _shown_ in the document.
 
-{{< double-view src="LatexBasicStructure.webp" lang="Latex" >}}
+{{< double-view src="latex-basic-structure.webp" lang="Latex" >}}
 \documentclass{article}
 \usepackage[english]{babel}
 
@@ -60,7 +60,7 @@ Within the document itself, use `\include{filename}` to actually copy it there.
 
 Note that LaTeX starts an included document on a new page. If you don't want that, you can use `\input{filename}` to just literally dump the content of the other file right there.
 
-{{< double-view src="LatexImportCombineFiles.webp" lang="Latex" >}}
+{{< double-view src="latex-import-combine-files.webp" lang="Latex" >}}
 \documentclass{article}
 \includeonly{latex.tex}
 

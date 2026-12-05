@@ -16,7 +16,7 @@ At the same time, we don't feel like it's a _burden_ or _too complicated_. Most 
 
 Remember this graph for the rest of your life.
 
-![The discipline gap: memory and results are inverse.](memory_vs_results.webp)
+![The discipline gap: memory and results are inverse.](memory-vs-results.webp)
 
 This is the reason why habits are amazing, yet people think they are useless.
 
@@ -39,7 +39,7 @@ And to achieve this, the steps you take can be _really really small_. A tiny imp
 
 Like this other graph. (I promise, after this we're done with graphs.)
 
-![The time buff: consistency over time is always better than infrequent huge jumps.](small_step_each_day.webp)
+![The time buff: consistency over time is always better than infrequent huge jumps.](small-step-each-day.webp)
 
 _How is this calculated_? A 1% improvement means multiplying by `1.01`. If you do this 365 times, a full year, you take that number to the power `365`. This yields roughly `37.8`. This is not a near 40% improvement, it's 4000%.
 

@@ -29,7 +29,7 @@ Most issues come from bad habits and fear. Bad habits can be lost by _not doing 
 
 Let's revisit that picture from the start of the guide. The one with all the parts used when singing. What have we learned? Where should they be?
 
-![An overview of anatomy with the perfect positions for all parts involved with singing.](MouthPerfectPositionsSinging.webp)
+![An overview of anatomy with the perfect positions for all parts involved with singing.](mouth-perfect-positions-singing.webp)
 
 **Vocal chords:** they should connect nicely when making sound, and completely unconnected otherwise.
 

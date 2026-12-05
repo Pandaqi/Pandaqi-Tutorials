@@ -30,7 +30,7 @@ Four display style commands are available:
 
 These influence everything after it, until a new command comes along. Just like font size commands do with regular text, 
 
-{{< double-view src="LatexMathDisplayStyles" lang="Latex" split="none" >}}
+{{< double-view src="latex-math-display-styles" lang="Latex" split="none" >}}
 This fraction $\frac{5}{4}$ is some regular inline math.
 
 This fraction $\displaystyle \frac{5}{4}$ is big and bold!
@@ -56,7 +56,7 @@ But there are many more use cases in mathematics. Fortunately, their syntax is e
 
 If something has both sub and super scripts, these can just be used right after each other, any order you like.
 
-{{< double-view src="LatexMathSubSuperScripts" lang="Latex" split="even" >}}
+{{< double-view src="latex-math-sub-super-scripts" lang="Latex" split="even" >}}
 It's trivial to see that $a_1 + \ldots + a_n = b^{2n}$.
 {{< /double-view >}}
 
@@ -70,7 +70,7 @@ Sub- and superscripts may also have sub and superscripts themselves. You can sta
 
 Alternatively, while not really a subscript, the `A \atop B` command can be used to place B exactly underneath A.
 
-{{< double-view src="LatexMathATOP" lang="Latex" >}}
+{{< double-view src="latex-math-atop" lang="Latex" >}}
 It's trivial to see that $a \atop b$ $= \binom{a}{b}$
 {{< /double-view >}}
 
@@ -82,7 +82,7 @@ If you want to resize one (or multiple) complete equations, you can simply use a
 
 Note that you have to place these *outside* of the math environment---inside, they won't work.
 
-{{< double-view src="LatexMathFontSizes" lang="Latex" >}}
+{{< double-view src="latex-math-font-sizes" lang="Latex" >}}
 \tiny $\sqrt{x^2 + y^2}$
 \large $\sqrt{x^2 + y^2}$
 {{< /double-view >}}
@@ -107,7 +107,7 @@ You could have started and closed an inline math environment with the dollar sig
 
 Obviously, I recommend figuring out the cause and solving it. But there are quick band-aids. The `\ensuremath{equation}` command ensures that whatever's inside is in math mode---no matter what happens around it.
 
-{{< double-view src="LatexMathTextEnsureMath" lang="Latex" >}}
+{{< double-view src="latex-math-text-ensure-math" lang="Latex" >}}
 $a = b \text{ if and only if } b = a$ \par
 \ensuremath{\sqrt{x^2 + y^2}}
 {{< /double-view >}}
@@ -130,7 +130,7 @@ The commands to use are:
 * `\mathcal{text}`
 * `\mathscr{text}`
 
-![Table showing how each font style looks for each letter of the alphabet](LatexMathFontStyles.webp)
+![Table showing how each font style looks for each letter of the alphabet](latex-math-font-styles.webp)
 
 There are two alternative styles for bolded and calligraphic letters,
 

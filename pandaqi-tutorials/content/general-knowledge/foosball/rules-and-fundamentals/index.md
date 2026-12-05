@@ -13,7 +13,7 @@ A foosball table consists of a *soccer field*. It has a *goal on each side*. The
 * 5 midfielders
 * 3 attackers
 
-![Overview of what a foosball table looks like.](Foosball01.webp)
+![Overview of what a foosball table looks like.](foosball01.webp)
 
 {{% remark %}}
 If you're looking for a foosball table to buy, or how to maintain them, here's an article I recommend: [Foosballzone \| Foosball Tables](http://www.foosballzone.com/foosball-table/)

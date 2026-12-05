@@ -29,7 +29,7 @@ Medium level of abstraction is a recognizable form based on reality, expressed u
 
 At the highest level of abstraction are (some) pictograms and icons. They don't bear any resemblance to actual things. They are usually made up by the designer and subsequently linked with a certain word, principle, or action.
 
-![Different levels of abstraction in design.](DesignAbstractionLevels.webp)
+![Different levels of abstraction in design.](design-abstraction-levels.webp)
 
 By deconstructing your message into many abstract entities, you increase the likelihood that people will easily remember and parse your design. Conversely, it reduces realism and increases subjectivity, as you decide completely what to include and how to display it to your audience. People might understand or remember your design ... but they won't (intuitively) like it and feel it lacks a soul.
 
@@ -54,4 +54,4 @@ We identify four types of iconic representation:
 
 Generally, icons should be labelled at one point within the design (at least), and share the same visual motif.
 
-![The different abstraction types for icons in design.](DesignAbstractionTypes.webp)
+![The different abstraction types for icons in design.](design-abstraction-types.webp)

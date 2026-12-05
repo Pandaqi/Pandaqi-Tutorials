@@ -35,7 +35,7 @@ This can create bizarre illustrations where things seem to be connected or on to
 
 Additionally, avoid cutting off objects at small or narrow places. If somebody's hand is cropped out of the picture, you'll only see a person's arm and think the poor soul has lost their hand. If you frame the picture in such a way that, for example, also part of the arm is cropped out, it won't seem that way.
 
-![Accidental tangents in design.](DesignCompositionTangents.webp)
+![Accidental tangents in design.](design-composition-tangents.webp)
 
 ## Use Interesting Contrasts
 
@@ -49,7 +49,7 @@ By embracing **opposing** ideas in a single picture, you can establish creative 
 -   Sharpness and Softness
 -   Active and Passive (Shapes)
 
-![Straddles and opposing contrasts in design.](DesignCompositionStraddles.webp)
+![Straddles and opposing contrasts in design.](design-composition-straddles.webp)
 
 ## Common Compositions
 
@@ -67,4 +67,4 @@ So if you're stuck, try these five ideas for your next composition. As I said be
 -   **Rule of Odds:** Create a focal point by framing an element with an even number of surrounding elements. The odd number of elements makes it interesting and asymmetric, while the even number of background elements create symmetry.
 -   **Rule of Space:** By leaving white space in a certain direction, you encourage the viewer's eye to move in that direction, implying motion towards a focal point.
 
-![Examples of common compositions.](DesignCompositionExamples.webp)
+![Examples of common compositions.](design-composition-examples.webp)

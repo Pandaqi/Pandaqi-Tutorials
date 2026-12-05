@@ -83,7 +83,7 @@ Only invest in monitors, if you can also invest in great acoustic treatment. As 
 
 The general idea is that you place objects to _remove_ that reverb before it reaches your ears. Place the back of monitors against a wall, so their front (from where the sound originates) has the longest possible distance until it finds a wall. Angle the two monitors so the left one points at your left ear, and the right one at your right ear. (Your head forms a triangle with the monitors.)
 
-![Visualization of placement + minor acoustic treatment for monitors.](monitor_acoustics.webp)
+![Visualization of placement + minor acoustic treatment for monitors.](monitor-acoustics.webp)
 
 But that article remains part of the _recording_ course. Because acoustics are useful for monitoring, but they are _crucial_ for recording. If you do any recording yourself, you should've handled your acoustic treatment before you got to the mixing stage.
 

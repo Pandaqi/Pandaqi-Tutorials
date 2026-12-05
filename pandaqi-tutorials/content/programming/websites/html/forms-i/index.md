@@ -36,7 +36,7 @@ Such as ...
 
 Below is an image that displays the general lifecycle of a loop. Further explanation of all the details appears below it.
 
-![Visualization of the HTML form structure and submit loop.](form_submit_loop.webp)
+![Visualization of the HTML form structure and submit loop.](form-submit-loop.webp)
 
 ## The general structure
 

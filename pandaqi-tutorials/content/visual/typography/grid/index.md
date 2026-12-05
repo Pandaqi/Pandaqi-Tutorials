@@ -14,7 +14,7 @@ This might seem like the typography will become too mechanical and "perfect". Bu
 
 ## Single Column
 
-![Example of grids using a single column.](TypographyGridSingleColumn.webp)
+![Example of grids using a single column.](typography-grid-single-column.webp)
 
 The simplest possible grid is the **single column**. This column can be centered, leaving equal margins at all sides. It's easy to turn this into a spread, because it's the same for the left and right page! 
 
@@ -26,7 +26,7 @@ If you're looking for inspiration, however, it's better to design from the *insi
 
 ## Multi-Column
 
-![Example of grids using multiple columns.](TypographyGridMultiColumn.webp)
+![Example of grids using multiple columns.](typography-grid-multi-column.webp)
 
 There are many ways to create a **multicolumn** grid. Draw horizontal and vertical grid lines using a certain pattern to create horizontal and vertical zones. Fill some with content, leave others empty for balance. The finer your grid, the more flexibility you have, but also the more small choices you need to make.
 
@@ -36,7 +36,7 @@ How you create the grid, and how you use it, is your choice. But it will be infl
 
 ## Modular
 
-![Example of modular grids.](TypographyGridModular.webp)
+![Example of modular grids.](typography-grid-modular.webp)
 
 While regular grids simply draw horizontal and vertical lines, which automatically divide the page, modular grids work with *modules*. 
 

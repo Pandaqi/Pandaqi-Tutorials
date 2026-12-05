@@ -20,7 +20,7 @@ A URL is a simple way to represent a file structure. (Because a website, in the 
 * Then you get the **folders**, separated by **slashes** (`/`). Each new part means we go one level deeper.
 * Until it ends, with either a folder or a file.
 
-![How folder structure leads to a specific URL (and vice versa).](urls_and_folder_structure.webp)
+![How folder structure leads to a specific URL (and vice versa).](urls-and-folder-structure.webp)
 
 Now comes the golden rule of websites, to remember until the end of time.
 
@@ -57,9 +57,9 @@ But if I wanted to point you towards my portfolio website, for example, I'd use 
 
 {{< playful-code lang="html" >}}
 <!-- A relative link; it finds the image in the same folder -->
-<img src="panda_image.png">
+<img src="panda-image.png">
 <!-- This tries to find it at the root of my website, where it is not! -->
-<img src="/panda_image.png">
+<img src="/panda-image.png">
 {{< /playful-code >}}
 
 Now that you know this, let's look at actually creating hyperlink elements on your web page!

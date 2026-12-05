@@ -23,7 +23,7 @@ Therefore, pinning a piece means it is fixed to that square and can't do any def
 * In the first case, you can respond by adding more backup yourself. If that's not possible, you can try to use your move to exploit gaps your opponent has left by creating that backup.
 * In the second case, the pin is gone. The only thing you can do is capture the *pinned piece*. Or forget about it and start planning something else.
 
-![Example of pinning double attack in chess.](ChessPin.webp)
+![Example of pinning double attack in chess.](chess-pin.webp)
 
 ## How do I do it?
 

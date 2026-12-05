@@ -48,7 +48,7 @@ Besides that, a single mic can obviously be placed anywhere. Still, you could di
 * **Medium**: this is the one you use 99% of the time. The microphone is _some_ distance away from the source, angled _somewhat_ towards it. This will get the best sound for most situations.
 * **Room**: you place a mic on the opposite side of the room. The goal is not to record the instrument, but to record the _room atmosphere_ while playing.
 
-![The three main positions for placing a mic (in a room).](mic_placement_single.webp)
+![The three main positions for placing a mic (in a room).](mic-placement-single.webp)
 
 Later chapters contain many more examples and images, when we delve into how to record specific instruments.
 
@@ -78,7 +78,7 @@ This is the easiest one to start with. It's rather intuitive, quick to setup, an
 
 The downside is that the stereo image you get is rather _small_. Because the mics are in the same spot, they'll still 99% record the same thing, which somewhat defeats the purpose of having two mics.
 
-![Visual of placing mics using the X/Y technique.](mic_placement_xy.webp)
+![Visual of placing mics using the X/Y technique.](mic-placement-xy.webp)
 
 It doesn't take much offset between the mics to introduce those phase issues. So this technique is only worthwhile if you're sure you can get the mic heads very close---consistently. (Cheap mic stands will usually "droop" or change slightly over time.)
 
@@ -94,7 +94,7 @@ The recommendation is to space them 17 cm apart, with an angle of 110 degrees. A
 
 Guess the distance and the angle. Then move them around until there are little phase issues and it sounds good to you.
 
-![Visual of placing mics using the ORTF technique.](mic_placement_ortf.webp)
+![Visual of placing mics using the ORTF technique.](mic-placement-ortf.webp)
 
 I've recorded many things this way. It was my preferred method: easy to execute, wide stereo image. Until I became more experienced and was able to pick a _specific_ placement for my _specific_ purpose. 
 
@@ -110,7 +110,7 @@ Usually, these microphones point the exact same direction. They are _parallel_ t
 
 In my experience, it's often worthwhile to _angle_ them a bit inward. To point them both just a little more towards the same location, towards the center of your source. Because there is such a thing as "too wide a stereo image". If the mics are really far apart, it'll sound three dimensional, but mostly because it sounds like two entirely different spaces. It's not _one_ instrument anymore to our ears.
 
-![Visual of placing mics using the A/B (spaced) technique.](mic_placement_spaced.webp)
+![Visual of placing mics using the A/B (spaced) technique.](mic-placement-spaced.webp)
 
 Many guides will give you the same specific recommendations again. Place them X centimeter apart. Use a 3:1 ratio: the distance between the two mics is three times their distance to the sound source.
 
@@ -135,7 +135,7 @@ Now place the bidirectional mic underneath/above it, but _rotated_. It records t
 
 Hence the name: mid-side.
 
-![Visual of placing mics using the Mid-Side technique.](mic_placement_mid_side.webp)
+![Visual of placing mics using the Mid-Side technique.](mic-placement-mid-side.webp)
 
 There's one caveat, though. You need some extra setup to make this work. Because what do you get?
 
@@ -158,7 +158,7 @@ This is simply an X/Y placement, but using two figure-eight mics. This is usuall
 
 In an acoustically treated, noise-free room, bidirectional mics will trump anything else. In other rooms, they'll create a low noisy signal that's completely unusable.
 
-![Visual of placing mics using the Blumlein technique.](mic_placement_blumlein.webp)
+![Visual of placing mics using the Blumlein technique.](mic-placement-blumlein.webp)
 
 ## Triple Mic
 

@@ -19,7 +19,7 @@ I must admit that the images/explanations of this structure are _all over the pl
 
 As such, I've drawn the structure in the way I understand it, and in a way that is actually consistent. The line represents the strength of _conflict_, not "is the hero close to winning" or "are we near the end".
 
-![Visualization of the 7 point story structure.](seven_point_story_structure.webp)
+![Visualization of the 7 point story structure.](seven-point-story-structure.webp)
 
 The seven points mentioned in the name are ....
 

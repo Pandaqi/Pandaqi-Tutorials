@@ -20,7 +20,7 @@ By using several common alignment paths, we create *unity* within a desig. This 
 
 This is where the _grid_ shines, of course. Use the lines of the grid for aligning elements. Same line if same group, different line if different group.
 
-![Overview of using alignment in design.](DesignAlignmentOverview.webp)
+![Overview of using alignment in design.](design-alignment-overview.webp)
 
 ## How to Create Alignment
 
@@ -35,7 +35,7 @@ If you chose, for example, a regular grid, it's best to stick with horizontal an
 
 But in the [Grid](../grid/) chapter we also saw circular and organic grids as well. Which means your alignments can follow the same pattern, aligning shapes and blocks along curves or circles.
 
-![The different types of alignment.](DesignAlignmentTypes.webp)
+![The different types of alignment.](design-alignment-types.webp)
 
 Be conscious of where you place elements. Nothing should be placed arbitrarely, because it _will_ automatically align with other elements or not, which automatically communicates meaning to the viewer. By checking alignment yourself, _you_ control what it means.
 
@@ -49,11 +49,11 @@ Area alignment results in ragged edges and sometimes seemingly displaced element
 
 It is often a *strong* alignment---combined with the proper typefaces and other elements---that gives a design its sophisticated, formal, fun or serious look.
 
-![Example of rags due to alignment.](DesignAlignmentRags.webp)
+![Example of rags due to alignment.](design-alignment-rags.webp)
 
 There is, in theory, no such thing as too much alignment. Only too little alignment. However, alignment is at its strongest, of course, when _many_ elements follow the same implied line. This means that the number of alignment lines, in a good design, is automatically quite low. Just a few strong lines that _all_ elements follow. Simplicity is usually key to visual clarity.
 
-![Example of simplicity and common alignments.](DesignAlignmentSimplicity.webp)
+![Example of simplicity and common alignments.](design-alignment-simplicity.webp)
 
 ## In summary
 

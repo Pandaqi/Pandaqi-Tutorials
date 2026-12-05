@@ -18,7 +18,7 @@ You divide your story into three acts: beginning, middle and end.
 
 This gives a nice sense of an _overall arc_ to the story. You start slow and simple, then something weird happens and tension ramps up. The story keeps going faster, with tensions rising, until it is all _released_ in the climax.
 
-![Visualization of the (simple) 3 Act Structure for storytelling.](three_act_structure_simple.webp)
+![Visualization of the (simple) 3 Act Structure for storytelling.](three-act-structure-simple.webp)
 
 Throughout this course, when I present such an image, the line represents **conflict** (or stakes/tension). As the line rises, the stakes increase and the conflict becomes more tough.
 
@@ -32,7 +32,7 @@ Beginning writers often see that Act 1 is called "exposition" or "setup", and th
 
 As such, I'd rather tell you the advanced structure with a bit more detail. 
 
-![Visualization of the (advanced) 3 Act Structure for storytelling.](three_act_structure_advanced.webp)
+![Visualization of the (advanced) 3 Act Structure for storytelling.](three-act-structure-advanced.webp)
 
 ### Act 1: Setup
 

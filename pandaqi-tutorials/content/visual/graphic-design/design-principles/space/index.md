@@ -16,7 +16,7 @@ Somehow, we favour filling blank spaces with objects and elements over leaving t
 
 We can see this principle in action with budget stores, who fill their entire show window with products and "sale" signs, as opposed to expensive, specialized stores that are for the most part empty and employ minimalistic text. People associate an overcrowded design with restlessness and cheapness, and find it overwhelming and difficult to focus on.
 
-![Overview of space in a design.](DesignSpaceOverview.webp)
+![Overview of space in a design.](design-space-overview.webp)
 
 What's the takeaway? If you want people to associate your design with high value and sophistication, employ more white space! Dare to leave more empty room. Instead of building on top of your existing design, time and time again, spend some time figuring out what you can _remove_.
 
@@ -41,7 +41,7 @@ We can identify three general types of space:
 -   **Visual Space:** In a two-dimensional design or surface, space between elements where no other element has been placed. Of course, you have to see *something*, and that would be the (back)ground.
 -   **Pictorial Space:** When designs need to represent an actual physical space, such as maps or building plans for a house, we call it pictorial space. In this case it actually encompasses both meanings of space! We represent a space in the three-dimensional real world with carefully chosen areas of (relative) emptiness in a design.
 
-![Types of space in design.](DesignSpaceTypes.webp)
+![Types of space in design.](design-space-types.webp)
 
 In all cases, though, the principles about space hold up. In all cases, as well, you'll always have a background for the empty space. This background could be a white wall, a blank paper, or a complex pattern, or a gradient, or a window---as long as this background is meant to be *ground*, and not *figure* within the composition, the concept of space holds up.
 
@@ -53,11 +53,11 @@ As you can see, space implies **tension** and **motion**. The same forces we saw
 
 Lots of space isolates a figure. It makes the element alone and free, but also vulnerable, creating tension between itself and whatever other elements are in the design. Overlapping objects violate the space of another, creating tension, but they are also joined together into a single unit.
 
-![Tension in design through space.](DesignSpaceTension.webp)
+![Tension in design through space.](design-space-tension.webp)
 
 On the other hand, only a sliver of space is scary as well, as the element can't move. Space allows for movement and brings life to a design. Placing elements near each other with progressively smaller or bigger amounts of space implies an element is moving forward / backward in space, or accelerating / decelerating.
 
-![Motion in design through space.](DesignSpaceMotion.webp)
+![Motion in design through space.](design-space-motion.webp)
 
 As usual, these principles have their own chapter later on. All design principles are very tightly connected to each other. This makes it a bit hard to grasp (and teach, to be honest) at first. But hopefully, everything clicks once you're done reading. By explaining concepts in small bits, over time, before they are formally explained, your brain will have time to remember them. It will be primed to understand them better once they get their full chapter.
 

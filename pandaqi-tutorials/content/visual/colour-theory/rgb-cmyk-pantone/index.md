@@ -8,7 +8,7 @@ The three words from the title represent the three main colour systems in the wo
 
 So let's see what they are and when it's best to use them.
 
-![Comparing the three main colour systems](RGBvsCMYKvsPANTONE.webp)
+![Comparing the three main colour systems](rg-bvs-cmy-kvs-pantone.webp)
 
 ## RGB
 
@@ -100,7 +100,7 @@ They exist for two reasons:
 * A natural byproduct of how colors are defined. (Defining them through RGB or HSL simply leads to different colours that are possible.)
 * Again, medium and intention. A huge, glossy billboard you want to display in the city ... will likely require a very different range of colours than a small muted book cover. Or, a cheap screen might only be able do display a small range of colours. They compensate by stretching this colour space.
 
-![Examples of colour spaces / gamuts.](ColourTheoryGamuts.webp)
+![Examples of colour spaces / gamuts.](colour-theory-gamuts.webp)
 
 {{% remark %}}
 Of course, there are many more colour spaces than these, but the ones I mentioned are the most common ones.

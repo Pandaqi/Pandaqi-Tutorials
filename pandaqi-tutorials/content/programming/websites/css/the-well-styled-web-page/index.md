@@ -25,7 +25,7 @@ To me, this comes down to two things: **responsiveness** and **proper naming**.
 
 The web was made to be responsive. You don't know what device a user will use, or what browser, or what screen size. You don't know what they are going to _do_ on your website: but they will _do_ something. So it also needs to _respond_ to input or actions from the user, and the design needs to aid that.
 
-![Examples of how a website changes appearance responsively, based on screen size.](css_responsive_design.webp)
+![Examples of how a website changes appearance responsively, based on screen size.](css-responsive-design.webp)
 
 Most courses on CSS teach "responsive design" all the way at the end. I do it here, now, at the start. Because it's the basis of everything, not an afterthought. Your design should _start_ with the knowledge that it has to work on _any_ screen size or for _any_ user.
 

@@ -10,7 +10,7 @@ When you threaten an enemy piece, the opponent will usually refuse to move it. I
 
 That's when a double attack opportunity arises. Because, if you can get the guard out of position or off the board, the threatened piece is immediately loose again and can be captured without consequences.
 
-![Example of distracting or removing the guard.](ChessDistractGuard.webp)
+![Example of distracting or removing the guard.](chess-distract-guard.webp)
 
 There are four ways to remove this guard:
 

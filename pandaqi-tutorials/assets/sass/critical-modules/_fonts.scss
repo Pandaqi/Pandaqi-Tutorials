@@ -1,0 +1,42 @@
+@use "../critical-modules/globals" as g;
+
+@font-face {
+    font-family: g.$body-font;
+    src: url('../fonts/raleway-medium-italic.woff2') format('woff2');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: g.$body-font;
+    src: url('../fonts/raleway-medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: g.$body-font;
+    src: url('../fonts/raleway-black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: g.$header-font;
+    src: url('../fonts/dosis-medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: g.$header-font;
+    src: url('../fonts/dosis-extra-bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

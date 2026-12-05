@@ -61,7 +61,7 @@ The only requirement I'd say is always true, is that the final syllable of the l
 
 Some people have an easier time understanding this idea when they visualize the metrum. See the image below.
 
-![Visualization of different meters and how to apply them to form rhythmic dialogue](dialogue_metrum.webp)
+![Visualization of different meters and how to apply them to form rhythmic dialogue](dialogue-metrum.webp)
 
 ## Ladder of Abstraction
 

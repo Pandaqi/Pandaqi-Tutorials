@@ -25,7 +25,7 @@ It's probably even more fun if you record your own voice on a few tracks and dis
 
 {{< daw duration="21" >}}
     {{< daw-track effects="distortion" id="Vocal" >}}
-        {{< daw-track-part source="around_the_world_vocal" >}}
+        {{< daw-track-part source="around-the-world-vocal" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

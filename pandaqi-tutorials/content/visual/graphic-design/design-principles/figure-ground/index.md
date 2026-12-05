@@ -33,7 +33,7 @@ Elements above the horizon line are more likely to be perceived as figures, whil
 
 It's best to use figures for key elements that you want the viewer to be able to recall. Especially familiar, figurative, and representational objects are easy to see and identify as figure.
 
-![Comparing figure and ground](DesignFigureGround.webp)
+![Comparing figure and ground](design-figure-ground.webp)
 
 ## The Relationship
 
@@ -43,7 +43,7 @@ There are three basic types of figure-ground relationships:
 -   **Reversible:** Figures function as ground, while ground functions as figure. This graphic inversion takes place because of the shapes that appear within the ground. It's a dynamic way to make neutral empty space more active and engaging in a composition, because positive and negative elements attract our attention equally and alternately.
 -   **Ambiguous:** Graphic relationship between figure and ground is unclear or undetectable. Pairs of objects share the same edge or profile.
 
-![Examples of the different relationships between figure and ground.](DesignFigureGroundRelationships.webp)
+![Examples of the different relationships between figure and ground.](design-figure-ground-relationships.webp)
 
 It's important to notice that they depend on each other _fully_. The figure determines the ground, and vice versa. The same way that positive and negative shapes are 100% linked: one creates the other.
 
@@ -61,4 +61,4 @@ When a figure-ground relationship is **unstable**, the figure and ground are *am
 
 A good design, therefore, seeks balance between figure and ground. Creating some ambiguity or reversible effects to add visual energy and surprise, while at the same time keeping most of the relationship **simple**. The design becomes active and animated, while still focusing attention.
 
-![Example of stability in figure-ground.](DesignFigureGroundStability.webp)
+![Example of stability in figure-ground.](design-figure-ground-stability.webp)

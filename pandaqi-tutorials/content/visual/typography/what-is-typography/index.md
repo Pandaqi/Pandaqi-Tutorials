@@ -10,7 +10,7 @@ A course on typography, should obviously start by _defining_ it. Otherwise you d
 * Defining Hierarchy
 * Refining
 
-![The three stages of typography design, shown in action](TypographyThreeStages.webp)
+![The three stages of typography design, shown in action](typography-three-stages.webp)
 
 To show letters, you need a **typeface**: the set of symbols to display, saved inside a font file. The first stage is about finding the right typeface. One that conveys the message, mood and feeling you want. You often want multiple typefaces (or styles from the same family) that work well together in a design.
 

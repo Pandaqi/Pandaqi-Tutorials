@@ -1,5 +1,5 @@
 @use "sass:map";
-@use "critical_modules/globals" as g;
+@use "critical-modules/globals" as g;
 
 /* The widget stylesheets shipped by @pandaqi/pq-* read their colours from CSS custom properties,
  * and fall back to a sensible default when a page sets none of them. This file supplies the values

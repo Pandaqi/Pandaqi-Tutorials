@@ -97,6 +97,6 @@ This idea can be seen all across graphic design. When picking colours, for examp
 
 Lastly, sample fonts at _many sizes_ and with _many phrases_. Some fonts look very nice when set large or small, but quite ugly when displayed at another size. I still regularly pick a font that looked amazing and well-suited at first, but revealed itself to be a troublemaker when the requirements of the design changed slightly.
 
-![An example of picking one typeface, multiple fonts, or multiple different typefaces](TypographyPickingTypefaces.webp) 
+![An example of picking one typeface, multiple fonts, or multiple different typefaces](typography-picking-typefaces.webp) 
 
 Next chapter will talk more in-depth about matching fonts.

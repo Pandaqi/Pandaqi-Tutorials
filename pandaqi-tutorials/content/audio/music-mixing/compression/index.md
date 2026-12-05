@@ -29,7 +29,7 @@ Try it! Open the compression effect. See what happens if you apply it in an extr
 
 {{< daw duration="17" >}}
     {{< daw-track effects="compressor" id="Guitar" >}}
-        {{< daw-track-part source="../automation/hey_miss_guitar" >}}
+        {{< daw-track-part source="../automation/hey-miss-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -56,7 +56,7 @@ In the example below, I've added two compressors. Hear the difference between co
 
 {{< daw duration="17" >}}
     {{< daw-track effects="compressor,compressor" id="Guitar" >}}
-        {{< daw-track-part source="../automation/hey_miss_guitar" >}}
+        {{< daw-track-part source="../automation/hey-miss-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 
@@ -114,10 +114,10 @@ Try it! The lower track can be quite heavily compressed, then blended (using the
 
 {{< daw duration="17" >}}
     {{< daw-track volume="-10" id="Guitar" >}}
-        {{< daw-track-part source="../automation/hey_miss_guitar" >}}
+        {{< daw-track-part source="../automation/hey-miss-guitar" >}}
     {{< /daw-track >}}
     {{< daw-track volume="-30" effects="compressor" id="Guitar Compressed" >}}
-        {{< daw-track-part source="../automation/hey_miss_guitar" >}}
+        {{< daw-track-part source="../automation/hey-miss-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

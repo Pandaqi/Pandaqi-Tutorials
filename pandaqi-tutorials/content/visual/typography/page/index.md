@@ -26,7 +26,7 @@ Books for serious reading should fit in our hands. Font size should be no smalle
 
 It's perfectly possible, however, that you don't know the exact size at which a design is going to be viewed. While you perhaps can't predict the maximum size (such as the size of a user's screen), you *do* fully control how much of that space you want to take up.
 
-![Example of margins on a page.](TypographyPageMargins.webp)
+![Example of margins on a page.](typography-page-margins.webp)
 
 For this, we have the *margins*. Margins solve a multitude of problems.
 
@@ -59,7 +59,7 @@ If everything's connected to everything---with no space between, or the exact sa
 * If you leave a lot of space between elements, you make clear that these are unrelated. 
 * If you leave little space, elements suddenly become a group. 
 
-![Example of unintended information grouping using space.](TypographyPageSpace.webp)
+![Example of unintended information grouping using space.](typography-page-space.webp)
 
 Similarly, if you align elements along a common line in space, this line can be followed by the user.
 
@@ -80,7 +80,7 @@ This diagram, however, is true for design with information evenly distributed ac
 
 The diagram looks like this:
 
-![Example of a Gutenberg Diagram.](TypographyGutenbergDiagram.webp)
+![Example of a Gutenberg Diagram.](typography-gutenberg-diagram.webp)
 
 Western readers naturally start top left, and move across and down in a series of sweeps until they reach bottom right. Each of these sweeps begins along an axis of orientation---a horizontal line created by aligned elements---and proceeds in left-to-right direction.
 

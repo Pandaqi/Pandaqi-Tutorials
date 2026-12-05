@@ -53,7 +53,7 @@ For years, linking happened using the `name` attribute on another `a` element. H
 * `id` and `name` were doing the same thing, so let's simplify and only use the first
 * allowing you to jump to _any_ element on the page was easier to use and more powerful
 
-These days, the `name` attribute is (mostly) deprecated. It's only available on elements related to user input, and serves a different purpose there. (We'll talk about those at [Forms](../forms/) and subsequent chapters.)
+These days, the `name` attribute is (mostly) deprecated. It's only available on elements related to user input, and serves a different purpose there. (We'll talk about those at [Forms](../forms-i/) and subsequent chapters.)
 
 ## Target
 

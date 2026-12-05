@@ -14,7 +14,7 @@ Almost nothing in the real world is just a single flat, evenly coloured surface.
 A round lightbulb will look very different from a ball used to play soccer. Which looks and feels different than any of the balls used for other sports. If we were to fill all these with a single colour, they'd all look like the exact same circle!
 {{% /example %}}
 
-![Overview of what texture means in design.](DesignTextureOverview.webp)
+![Overview of what texture means in design.](design-texture-overview.webp)
 
 Textures increase the richness, beauty and interestingness of a design. They also make it feel more realistic, natural, and comfortable. Even sharp textures in a design (perhaps used to convey a sense of violence or danger) are deemed better than no texture at all. 
 
@@ -32,7 +32,7 @@ In general, we can put a texture into one of these three categories.
 -   **Visual**: The illusion of real-life texture, created by our familiar points, lines, and shapes. It can't actually be felt, but it looks as if it were real and tactile, and as if it has depth.
 -   **Abstract** (or implied): Texture that doesn't resemble any material from the real world. This doesn't mean that it's random or ugly---it simply means that it's not something you'd just find lying around as you stroll through the park. For example, a field of text is an interesting texture as well, just like a pattern of circles overlapping.
 
-![Example of the three types of texture.](DesignTextureTypes.webp)
+![Example of the three types of texture.](design-texture-types.webp)
 
 To fill an element with texture, you simply combine all the basic elements we've already seen in an elegant wa!. You can base your textures on real life materials, or abstracted versions of it, or invent them yourself.
 
@@ -57,7 +57,7 @@ If the texture mimics a real physical material, it takes over its associations. 
 Wood always has a comfy and natural feeling to it. Metal is harsher and colder. Typography, perhaps, has the most interesting and varied texture of all. Our letterforms are very unique individually, but a text block combines that into its own, new texture.
 {{% /example %}}
 
-![Example of feeling and texture.](DesignTextureFeelings.webp)
+![Example of feeling and texture.](design-texture-feelings.webp)
 
 You could look at texture as being descriptive **adjectives** in visual communication. A circle becomes a "wooden circle". A rectangle becomes a "vintage rectangle". An organic blob becomes a "sheep-like blob".
 
@@ -88,7 +88,7 @@ Of course, there's also always the option of using images as textures. But it's 
 
 If you study professional designs, you'll see they rarely use many images. They might have one _subtle_ image on the whole background. And one or two _huge_ attention-grabbing images as the main element of the design. But no more than that.
 
-![Examples of how to create your own textures.](DesignTextureCreation.webp)
+![Examples of how to create your own textures.](design-texture-creation.webp)
 
 ### Light & Shading
 
@@ -96,4 +96,4 @@ Depending on where your light is coming from, you can use darker and lighter ton
 
 And lastly, because text is such an interesting texture, a popular method for creating texture (among designers, anyway) is by solely using text. The legibility isn't necessarily important. It's about the visual texture it creates.
 
-![Example of creating texture using just text](DesignTextureTypography.webp)
+![Example of creating texture using just text](design-texture-typography.webp)

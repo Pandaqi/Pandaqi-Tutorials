@@ -51,7 +51,7 @@ What does flexbox do? First of all, it moves all its children on the same line. 
 
 Sometimes this is what you want. But you can turn this off with `flex-wrap: wrap`, essentially returning to a layout similar to the default page flow.
 
-![Example of flexbox wrapping its flex items.](flexbox_wrap.webp)
+![Example of flexbox wrapping its flex items.](flexbox-wrap.webp)
 
 In the example below, notice how the flex items wrap underneath each other. Remove this property, and they are forced to sit next to each other on the same line.
 
@@ -84,7 +84,7 @@ Now we can start to make our flexbox do something special!
 
 The `flex-direction` property can take four values: `row`, `row-reverse`, `column` and `column-reverse`. This determines how the flex items inside are laid out.
 
-![Example of the four different flexbox layout directions.](flexbox_direction.webp)
+![Example of the four different flexbox layout directions.](flexbox-direction.webp)
 
 This is already really powerful. A vertical ("column") layout is extremely hard to do (well) with just the default page flow.
 
@@ -128,7 +128,7 @@ It can take these values, which are best explained with an image:
 * `space-between`
 * `space-around`
 
-![Examples of all the justify values for flexbox.](flexbox_justify.webp)
+![Examples of all the justify values for flexbox.](flexbox-justify.webp)
 
 In the example below, notice how the flex items are spread evenly across the main axis (horizontal). Also try playing with the `justify-content` property to see what happens.
 
@@ -168,7 +168,7 @@ It takes these values, again best explained with an image.
 * `stretch`
 * `baseline`
 
-![Examples of all the align-items values for flexbox.](flexbox_align_items.webp)
+![Examples of all the align-items values for flexbox.](flexbox-align-items.webp)
 
 In the example below, notice how the elements have different heights. But because `align-items` is set to center, the other elements don't change their height, but instead everything positions around the same center line.
 
@@ -201,7 +201,7 @@ This only applies to flexboxes that **wrap**. Why? Because it's about how to ali
 
 It takes the same values as the `justify` property.
 
-![Examples of all the align-content values for flexbox.](flexbox_align_content.webp)
+![Examples of all the align-content values for flexbox.](flexbox-align-content.webp)
 
 In the example below, notice how the _whole_ flexbox has moved to the end of its container. See what happens when you change `align-content` to something else.
 
@@ -242,7 +242,7 @@ For example, an element with `flex-grow` set to `0` will _not_ grow. An element 
 
 Beware! These properties are set on the **flex item**, not the flexbox container.
 
-![Examples of growing and shrinking for flexbox items](flexbox_grow_shrink.webp)
+![Examples of growing and shrinking for flexbox items](flexbox-grow-shrink.webp)
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}
@@ -296,7 +296,7 @@ So ... what's the difference with just `width` or `height`? Visually, there isn'
 
 It is however _cleaner_ and _more correct_ to use this property instead. It leads to fewer bugs and makes sure your CSS clearly states its _intention_: "Hey, this should be the _initial_ size of my item, but I know it will grow / shrink because it's a flex item."
 
-![Example of some values for flex-basis.](flexbox_basis.webp)
+![Example of some values for flex-basis.](flexbox-basis.webp)
 
 That said, this is by far the least important property to know.
 

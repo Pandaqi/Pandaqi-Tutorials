@@ -20,7 +20,7 @@ On top of that, proximity can be used to direct the viewer's eye and create poin
 
 This attracts attention. It also quickly gives that attention away to something with a lighter mass, something easier to look at.
 
-![Overview of proximity in design.](DesignProximityOverview.webp)
+![Overview of proximity in design.](design-proximity-overview.webp)
 
 ## How to Use Proximity
 
@@ -32,7 +32,7 @@ It helps to squint your eyes, to only see your design vaguely or in a blurry sen
 
 Proximity can also be interpreted in a more general, thematic way. For example, connect or overlap elements to show they share attributes. Proximal but non-contacting elements are interpreted as related, but still independent.
 
-![How to use and add meaning using proximity.](DesignProximityMeaning.webp)
+![How to use and add meaning using proximity.](design-proximity-meaning.webp)
 
 ## Pitfalls to Avoid
 

@@ -25,8 +25,8 @@ The browser checks the sources top to bottom, and picks the first one that match
 {{< playful-code lang="html" >}}
 <figure>
   <picture>
-    <source srcset="panda_image.webp" type="image/webp">
-    <img src="panda_image.png" width="64" height="64" loading="lazy" decoding="async" alt="A panda">
+    <source srcset="panda-image.webp" type="image/webp">
+    <img src="panda-image.png" width="64" height="64" loading="lazy" decoding="async" alt="A panda">
   </picture>
 </figure>
 {{< /playful-code >}}

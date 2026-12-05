@@ -77,7 +77,7 @@ Construct it with: **modal verb** + **(to) be** + **past participle**.
 
 ## Gerund passive voice
 
-This is used after verbs that require *gerunds* behind it. (Remember the chapter on [Gerunds](../gerunds/)?)
+This is used after verbs that require *gerunds* behind it. (Remember the chapter on [Gerunds](../verbs-gerund/)?)
 
 Construct it with: **being** + **past participle**
 

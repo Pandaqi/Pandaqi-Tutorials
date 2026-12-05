@@ -31,7 +31,7 @@ As such, the beat sheet below is for novels. Adapting it to film just means shor
 
 Below is an image of the story and all its beats. I try to stay consistent with the other images in this course, with the height of the line indicating the _strength of the conflict_.
 
-![Visualization of the 15-part beat sheet from Save the Cat (writes a Novel).](beat_sheet_save_the_cat.webp)
+![Visualization of the 15-part beat sheet from Save the Cat (writes a Novel).](beat-sheet-save-the-cat.webp)
 
 Now let's look at the beats in more detail.
 

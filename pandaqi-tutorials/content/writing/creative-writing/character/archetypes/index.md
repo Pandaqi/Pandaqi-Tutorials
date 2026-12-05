@@ -196,7 +196,7 @@ To keep things simple and bite-sized, I split the archetypes into 3 sub-categori
 
 Below is an image of the archetypes. It groups them into four categories based on another category. It's up to you which explanation you like more and want to use (the one above or the image). They're about the same archetypes!
 
-![Visualization of 12 archetypes, grouped by keyword and general theme.](character_archetypes_circle.webp)
+![Visualization of 12 archetypes, grouped by keyword and general theme.](character-archetypes-circle.webp)
 
 ## Now write!
 

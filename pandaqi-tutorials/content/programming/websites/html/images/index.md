@@ -13,7 +13,7 @@ Additionally, it's recommended to always set the `alt` attribute. It stands for 
 
 {{< playful-code lang="html" >}}
 <figure>
-  <img src="panda_image.png" alt="(Old) logo for Pandaqi, a cute Panda with a tie, in vector style.">
+  <img src="panda-image.png" alt="(Old) logo for Pandaqi, a cute Panda with a tie, in vector style.">
 </figure>
 {{< /playful-code >}}
 
@@ -40,7 +40,7 @@ Use the `width` and `height` attributes for that, which both receive a number (o
 
 {{< playful-code lang="html" >}}
 <figure>
-  <img src="panda_image.png" width="16" height="16" loading="lazy" decoding="async">
+  <img src="panda-image.png" width="16" height="16" loading="lazy" decoding="async">
 </figure>
 {{< /playful-code >}}
 

@@ -44,7 +44,7 @@ Straight horizontal passes are _predictable_ and _easy to intercept_. I mean, th
 
 Therefore, for horizontal passing we use the **brush pass** method.
 
-![The brush pass method, explaied.](Foosball03.webp)
+![The brush pass method, explaied.](foosball03.webp)
 
 When you brush pass, you gently brush the ball in a certain _angled_ direction. 
 

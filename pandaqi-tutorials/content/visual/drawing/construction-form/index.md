@@ -31,7 +31,7 @@ Once you've build the object out of those shapes, the finishing touches are most
 
 When I refer to the actual three-dimensional construction of an object, I'll use the term **form** from now on.
 
-![An example of constructing form using basic shapes](DrawingFormBasicShapes.webp)
+![An example of constructing form using basic shapes](drawing-form-basic-shapes.webp)
 
 When you see an object, you only see its outside, and not what is on the inside. This, however, is quite deceptive. How the object is constructed from the inside is what actually determines how it looks to our eyes. By learning to build your objects from the inside to the outside, you learn to understand its form, *and* you're able to draw it in any way you like.
 
@@ -43,7 +43,7 @@ An object with the same form can have multiple **poses**. A human can sit in man
 
 > **Laws of Form #2:** Find out where the joints are and how they connect two parts of the object
 
-![An example of drawing a pose.](DrawingPoses.webp)
+![An example of drawing a pose.](drawing-poses.webp)
 
 Joints have many types. For example,
 
@@ -70,7 +70,7 @@ If you're drawing a human, a simple vertical curve already establishes that the 
 
 \> **Laws of Form #3:** Before anything else, loosely sketch the gesture of your object.
 
-![Examples of starting from a simple gesture ( = one line that indicates direction).](DrawingGesture.webp)
+![Examples of starting from a simple gesture ( = one line that indicates direction).](drawing-gesture.webp)
 
 {{< paint >}}
 
@@ -84,7 +84,7 @@ Don't worry, I'll go more in-depth in upcoming chapters.
 
 \> **Laws of Form #4:** Modify basic shapes to increase realism. Use contour lines to aid this process.
 
-![Example on how to use contour lines to make basic shapes less basic.](DrawingFormContourLines.webp)
+![Example on how to use contour lines to make basic shapes less basic.](drawing-form-contour-lines.webp)
 
 {{< paint >}}
 
@@ -98,6 +98,6 @@ Gravity and balance are two of the main forces humans recognize and expect. So t
 
 \> **Laws of Form #5:** If your object isn't falling over, make sure it's balanced. If your object actually *is* falling over, or you want a surrealistic effect, reduce balance on purpose.
 
-![Example of balance in drawing and form.](DrawingFormBalance.webp)
+![Example of balance in drawing and form.](drawing-form-balance.webp)
 
 {{< paint >}}

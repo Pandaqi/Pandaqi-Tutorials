@@ -24,7 +24,7 @@ Each row is terminated by a newline (two backslashes) and each column by an ampe
 
 The `matrix` environment creates a matrix with everything lined up correctly, but nothing around it to signal it's a matrix. This is useful, for instance, for creating a submatrix within a matrix.
 
-{{< double-view src="LatexMathPlainMatrix" lang="Latex" >}}
+{{< double-view src="latex-math-plain-matrix" lang="Latex" >}}
 \[
     \begin{matrix}
         0 & 1 & 2 \\
@@ -46,7 +46,7 @@ One of the following environments can be used if you want a certain kind of **de
 | `vmatrix`     | Vertical bars around the matrix (used to represent the determinant) |
 | `Vmatrix`     | Double vertical-bars around the matrix |
 
-{{< double-view src="LatexMathMatrices" lang="Latex" >}}
+{{< double-view src="latex-math-matrices" lang="Latex" >}}
 \[
     \begin{bmatrix}
         0 & 1 & 2\
@@ -62,6 +62,6 @@ To use a matrix inline---so that the flow of text is not disrupted---use the `sm
 
 This, however, only creates a smaller plain matrix. You need to add delimiters yourself. And the matrix can't be too large to begin with.
 
-{{< double-view src="LatexMathInlineMatrix" lang="Latex" >}}
+{{< double-view src="latex-math-inline-matrix" lang="Latex" >}}
 This matrix, $\begin{smallmatrix} a & 0\0 & b \end{smallmatrix}$, is inline.
 {{< /double-view >}}

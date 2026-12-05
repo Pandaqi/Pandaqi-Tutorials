@@ -41,7 +41,7 @@ There are six typical ways in which colours are matched. All of these ...
 
 Don't start with one colour, add one that matches, then continue this technique on the _new_ colour. This might sometimes work, but it's certainly no guarantee. Keep to the base color.
 
-![The typical (easy) ways to harmonize colours.](ColourRelationshipsHarmonies.webp)
+![The typical (easy) ways to harmonize colours.](colour-relationships-harmonies.webp)
 
 In general,
 

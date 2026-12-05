@@ -12,7 +12,7 @@ As a kid, you were probably told to adhere to the *Healthy Eating Pyramid*. You 
 
 The pyramid shows _what_ we need to eat every day, and _how much_ (relative to one another). It doesn't specify exact portions, but rather the ratio between all the different products.
 
-![A diagram showing the Healthy Eating Pyramid.](HealthyEatingPyramid.webp)
+![A diagram showing the Healthy Eating Pyramid.](healthy-eating-pyramid.webp)
 
 ### Foundation
 
@@ -71,7 +71,7 @@ Lastly, there is a part outside the pyramid. It contains optional things that ca
 
 A newer addition to the guidelines, is the healthy eating plate. It shows what your plate should look like at _dinner time_, according to the latest research.
 
-![A diagram showing the Healthy Eating Plate.](HealthyEatingPlate.webp)
+![A diagram showing the Healthy Eating Plate.](healthy-eating-plate.webp)
 
 It has many of the same elements, so I won't explain again.
 

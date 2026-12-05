@@ -49,7 +49,7 @@ For this, I have what I call the 9 Laws of Drawing:
 -   **Perspective.** Use the elements of perspective, such as horizon lines, placement up or down the page, and vanishing points.
 -   **Details.** Use details---such as texture, colouring or density---to enrich the drawing even more.
 
-![Overview image that gives an example of all the 9 Laws of Drawing.](DrawingLawsOfDrawing.webp)
+![Overview image that gives an example of all the 9 Laws of Drawing.](drawing-laws-of-drawing.webp)
 
 These laws aren't placed in any random order! They are ordered from basic to advanced, and structured in the same way as this whole course.
 

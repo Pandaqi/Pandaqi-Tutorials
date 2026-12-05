@@ -45,17 +45,17 @@ Here are some tips:
 * Try to imagine these shapes as if they actually had depth. Make a mental picture.
 * Now follow the contour lines and see where the shapes turn into one another.
 
-![Example of an intersection where two shapes are _added_.](DrawingIntersectionsAdding.webp)
+![Example of an intersection where two shapes are _added_.](drawing-intersections-adding.webp)
 
 Now that we know how the two shapes interact, we can subtract one from the other. We could cut a spherical hole in the cube, or take a cube-shaped hole out of the sphere. Because we know the construction of these basic shapes so well, it has suddenly become easier to create complex forms, by subtracting basic shapes from each other.
 
-![Example of using an intersection to _subtract_ shapes from each other.](DrawingIntersectionsSubtracting.webp)
+![Example of using an intersection to _subtract_ shapes from each other.](drawing-intersections-subtracting.webp)
 
 This might still sound vague or complicated to you. I'm afraid there's no way around it. You'll need to practice your intersections as often as you can, in order to understand how to get 3D objects on a 2D paper. 
 
 But hey, once you get the hang of it, the possibilities are endless! All I can do now is give you some examples of intersections. Once you feel confident, try intersections with more than two shapes.
 
-![Multiple examples of intersections.](DrawingIntersectionsExamples.webp)
+![Multiple examples of intersections.](drawing-intersections-examples.webp)
 
 _How do I know if I'm right?_ It will look right. But there's a more consistent way to check this:
 
@@ -78,7 +78,7 @@ You can try practicing these first, if general intersections are too hard. This 
 
 Congratulations, you've cut a hole in something.
 
-![Example of drawing holes the easy way.](DrawingIntersectionsHoles.webp)
+![Example of drawing holes the easy way.](drawing-intersections-holes.webp)
 
 ## Organic Forms
 
@@ -92,13 +92,13 @@ _But how do I know where each basic shape is?_ By identifying the *forces* that 
 
 Identify the direction of the force and the places where it hits the object. Now move the parts logically to their new position, and reconnect the basic shapes.
 
-![Example of drawing organic forms through forces.](DrawingOrganicForms.webp)
+![Example of drawing organic forms through forces.](drawing-organic-forms.webp)
 
 In the image, you see ellipses used to give something a solid and organic form. A common issue is that people draw something as if it were paper thin. They forget to give it depth. To make it bend at the edges because of that. Ellipses help give an object depth and thickness, but also show that the object is round and curved.
 
 This skill comes down to practice and observing the world around you. I think the simplest exercise is to draw random "blobby shapes" and dropping them on top of each other. This forces them to interact with each other in all sorts of ways. Keep in mind that the forms should retain their thickness, even when they are stretched and distorted.
 
-![Exercise by drawing random organic blobs and how they interact.](DrawingOrganicBlobsExercise.webp)
+![Exercise by drawing random organic blobs and how they interact.](drawing-organic-blobs-exercise.webp)
 
 Now try it yourself!
 

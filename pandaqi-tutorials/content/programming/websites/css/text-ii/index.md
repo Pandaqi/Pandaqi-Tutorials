@@ -92,7 +92,7 @@ When you learned HTML, you probably learned that it **collapses whitespace**. No
 
 What if you want to change that? Then you set the property `white-space` to one of the following properties: `normal`, `nowrap`, `pre`, `pre-line`, or `pre-wrap`. The image illustrates how each of these work.
 
-![Examples of the effect of all values for the white-space property.](css_white_space.webp)
+![Examples of the effect of all values for the white-space property.](css-white-space.webp)
 
 As you see, `nowrap` just completely disables text wrapping.
 

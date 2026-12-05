@@ -11,7 +11,7 @@ Previous chapter taught you that CSS views _everything_ on the page as a box. A 
 
 Below is an image of the box model. And yes, it's very simple.
 
-![Visualization of the CSS box model (margin, border, padding, content)](css_box_model.webp)
+![Visualization of the CSS box model (margin, border, padding, content)](css-box-model.webp)
 
 There are four parts.
 
@@ -254,7 +254,7 @@ For now, just learn these three possible values.
 * `inline`
 * `inline-block`: a "compromise". It will stay in line with other elements, but allows configuring dimensions manually.
 
-![Examples of what each display type (block, inline, inline-block) looks like.](css_display_property.webp)
+![Examples of what each display type (block, inline, inline-block) looks like.](css-display-property.webp)
 
 {{< playful-code deftab="css" >}}
 {{< playful-code-tab lang="html" >}}

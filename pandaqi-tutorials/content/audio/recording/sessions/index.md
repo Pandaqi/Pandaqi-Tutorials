@@ -43,7 +43,7 @@ Throughout this guide, I've said many things about "being in the zone" or "not i
 Warming up is one of the key ways to do so, of course. By warming up, you set yourself up for success. You'll play your instrument better, your voice will sound better, and our brains get sharper with exercise.
 
 * You can read my guide on [Singing & Speaking](../../singing-and-speaking/) for vocal exercises.
-* Or read my guide on [Fitness & Health](../../../fitness-health/) for general health tips.
+* Or read my guide on [Fitness & Health](../../../life-skills/fitness-health/) for general health tips.
 
 But there's no reason to overthink this. Some small things are already fine.
 

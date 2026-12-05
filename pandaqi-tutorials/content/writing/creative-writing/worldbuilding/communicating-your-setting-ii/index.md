@@ -17,7 +17,7 @@ As such,
 * Start by conveying the concrete, physical, tangible details of your world.
 * Once you've established that, pull back further and further, until (near the end of the story) you can make a more abstract or profound point.
 
-![Visualization of Pyramid of Abstraction (including examples)](pyramid_of_abstraction.webp)
+![Visualization of Pyramid of Abstraction (including examples)](pyramid-of-abstraction.webp)
 
 I see too many stories that start with huge questions that sound philosophical. Yes, it might create a nice marketing slogan or garner a little interest, but it can't sustain an actual story. 
 

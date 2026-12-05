@@ -36,7 +36,7 @@ Technically, a sphere is what happens when you add together three different circ
 
 Even though spheres look *exactly the same* from any angle, it's important to understand how they are *constructed*. Otherwise you can only draw balls and nothing else using this shape.
 
-![How to draw spheres.](DrawingSpheres.webp)
+![How to draw spheres.](drawing-spheres.webp)
 
 ## Special Spheres?
 
@@ -48,7 +48,7 @@ These may seem difficult at first, as they *do* change their shape when you look
 
 Draw the three ellipses that make up this spheroid. Then connect the ends with a nice curve.
 
-![How to draw modified versions of spheres.](DrawingSpheroids.webp)
+![How to draw modified versions of spheres.](drawing-spheroids.webp)
 
 {{% remark %}}
 As you see in the picture, spheroids take on a shape *similar to* the ellipse in perspective. The main difference in most of the cases, is that this ellipse has much longer flat sides.
@@ -66,7 +66,7 @@ To draw the contour lines, draw multiple ellipses of decreasing degree along the
 
 For a standard sphere, these ellipses would be pointed in the vertical and horizontal direction. If your sphere is rotated, these "constructive ellipses" turn with it.
 
-![Example of how to draw the contour lines on spheres.](DrawingSphereContourLines.webp)
+![Example of how to draw the contour lines on spheres.](drawing-sphere-contour-lines.webp)
 
 {{% remark %}}
 The *x* and *y* axis are always perpendicular. Your ellipses should be as well.
@@ -82,7 +82,7 @@ Just like the cube, try to do these as often as you can.
 
 Draw a sphere. Add contour lines to it.
 
-{{% video src="DrawingSpheresExercise.webm" %}}
+{{% video src="drawing-spheres-exercise.webm" %}}
 Basic exercise to understand basic spheres.
 {{% /video %}}
 
@@ -90,7 +90,7 @@ Basic exercise to understand basic spheres.
 
 Draw a spheroid. Having trouble? Start with perfect side view, as it's much easier to do. Slowly rotate and foreshorten, in small steps. Try to get each step right before taking a bigger one.
 
-{{% video src="DrawingSpheroidsExercise.webm" %}}
+{{% video src="drawing-spheroids-exercise.webm" %}}
 Advanced exercise to draw spheroids.
 {{% /video %}}
 
@@ -98,6 +98,6 @@ Advanced exercise to draw spheroids.
 
 Draw a sphere. Use the contour lines to make it *face* the direction you want. If you want, add simple eyes (and nose) to make it into a face. (This also helps to check if you were correct.)
 
-{{% video src="DrawingOrientedSpheresExercise.webm" %}}
+{{% video src="drawing-oriented-spheres-exercise.webm" %}}
 Exercise for rotating / orienting your spheres.
 {{% /video %}}

@@ -12,7 +12,7 @@ Once you play a few games, you will see that these rules are pretty great ... bu
 
 ## Castling
 
-![Example of castling in chess.](ChessCastling.webp)
+![Example of castling in chess.](chess-castling.webp)
 
 I've explained how useful it is to lock away your king to the right/left. And to bring your rook out of the corner into the battlefield. 
 
@@ -39,7 +39,7 @@ If you're a more offensive person, you can save it for later and use that move t
 
 ## En Passent
 
-![Example of applying the en passent rule](ChessEnPassent.webp)
+![Example of applying the en passent rule](chess-en-passent.webp)
 
 Pawns can get locked very easily. They can only move forward, so they can only get on another file if they diagonally capture something. 
 
@@ -57,7 +57,7 @@ If you wait even one more turn, the opportunity is gone.
 
 ## Promotion
 
-![Example of promoting pawns in chess.](ChessPromotion.webp)
+![Example of promoting pawns in chess.](chess-promotion.webp)
 
 The last problem has to do with pawns again. When a pawn reaches the opponent's backline, it has absolutely no use anymore! It can't move forward, it can't capture anything, it can't do anything.
 

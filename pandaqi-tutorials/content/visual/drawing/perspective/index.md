@@ -48,7 +48,7 @@ The horizon is linked directly to the **eye level**. When you draw something, yo
 
 All you need is a **well-placed horizon** to communicate this eye level.
 
-![How to communicate eye level of a drawing through a simple horizon line.](DrawingPerspectiveHorizon.webp)
+![How to communicate eye level of a drawing through a simple horizon line.](drawing-perspective-horizon.webp)
 
 ## One, Two and Three Point Perspective
 
@@ -68,13 +68,13 @@ Okay, this determines what to do with angled lines, but what about perfectly hor
 
 This is also true for two-point perspective.
 
-![Example of one-point perspective.](DrawingPerspectiveOnePoint.webp)
+![Example of one-point perspective.](drawing-perspective-one-point.webp)
 
 ### Two-Point Perspective
 
 Two vanishing points are used, both placed at a different point on the horizon line. Useful for when you look at the side or corner of an object.
 
-![Example of two-point perspective.](DrawingPerspectiveTwoPoint.webp)
+![Example of two-point perspective.](drawing-perspective-two-point.webp)
 
 ### Three-Point Perspective
 
@@ -82,7 +82,7 @@ The same as two-point perspective, but with an extra vanishing point added somew
 
 Useful for when you view something from a very low or high eye level. The rule about vertical lines staying the same isn't applicable anymore. (This third vanishing point causes a more distorted perspective where you lose that property.) Instead, they converge towards the third vanishing point.
 
-![Example of three-point perspective.](DrawingPerspectiveThreePoint.webp)
+![Example of three-point perspective.](drawing-perspective-three-point.webp)
 
 ## An Important Note
 
@@ -100,6 +100,6 @@ Lastly, vanishing points can be---and often will be---off-paper. In that case, d
 
 Draw something using one, two, or three-point perspective. Establish your horizon, establish your vanishing point(s), and draw random cubes that follow the guides you set out.
 
-![Exercise to practice overall perspective (one, two or three point).](DrawingPerspectiveExercise.webp)
+![Exercise to practice overall perspective (one, two or three point).](drawing-perspective-exercise.webp)
 
 {{< paint >}}

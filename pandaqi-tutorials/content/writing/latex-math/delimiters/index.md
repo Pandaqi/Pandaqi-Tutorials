@@ -25,7 +25,7 @@ Between them, you are allowed to use as many `\middle` commands with other delim
 | `\lceil`      | `\rceil`     |  Box with open bottom and gap in top side   | Rounding a number up |
 | `\ulcorner`   | `\urcorner`  |  Smaller version of the previous command    | Rounding a number |
 
-{{< double-view src="LatexMathDelimiters" lang="Latex" >}}
+{{< double-view src="latex-math-delimiters" lang="Latex" >}}
 \begin{equation*}
     \left( \frac{2}{3} \right)
 \end{equation*}
@@ -52,7 +52,7 @@ If you're not satisfied with LaTeXs default stretching of your delimiters to the
 
 Note that these should be used *instead* of the `\left` and `\right` commands. (They also work for most other symbols, which you'll learn in a later chapter.)
 
-{{< double-view src="LatexMathDelimiterSizing" lang="Latex" >}}
+{{< double-view src="latex-math-delimiter-sizing" lang="Latex" >}}
 \begin{equation*}
     %Yes, this looks awful, it's just for demonstrative purposes
     \Bigg( \frac{2}{3} \big)

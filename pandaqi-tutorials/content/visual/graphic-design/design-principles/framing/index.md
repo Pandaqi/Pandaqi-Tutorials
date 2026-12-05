@@ -15,7 +15,7 @@ Framing an element is a way to emphasize or deemphasize it.
 * When emphasizing, a frame makes its contents stand apart from its surroundings. This can be done in numerous ways, such as putting a visible border around it, or leaving a _lot_ of empty space between itself and the rest.
 * When deemphasizing, the frame is subtle and makes its contents blend in with the rest of the design. This, again, can be done in numerous ways, such as removing any border or leaving a regular and predictable amount of white space around the element.
 
-![Emphasis through framing in design.](DesignFramingEmphasis.webp)
+![Emphasis through framing in design.](design-framing-emphasis.webp)
 
 Either way, every element has a frame. Any part of your design has some edge, some place where they end and some other element starts.
 
@@ -33,7 +33,7 @@ In most designs, at least some of the following frames are present:
 -   **Image & Text:** Images and text have such a complicated texture that they are often framed to make them clearly stand apart from their surroundings as one individual object. Additionally, putting text on top of an image poses a challenge. The best way to solve it is putting a box around the text or reducing the contrast within the image.
 -   **Border:** An actual, visible border can be put around elements. Borders define elements that lack an obvious edge, and can strongly emphasize anything. Borders are nothing more than lines. Although some are simple and subtle lines, and some are complex and also meant as decorative elements. Sharp borders set elements apart, while soft borders let them blend in.
 
-![Different types of framing in design.](DesignFramingTypes.webp)
+![Different types of framing in design.](design-framing-types.webp)
 
 ## Natural Frames
 
@@ -49,7 +49,7 @@ On the other hand, works of art are often framed within very obvious and explici
 In video games, the most important elements usually receive an _outline_ of some sort. This is so common and useful, that most people forget it. Even "realistic 3D games" usually apply thick outlines around their main character, or an important artifact in the scene, just to make it stand out. But it's most visible in 2D cartoony games.
 {{% /example %}}
 
-![Natural frames and the importance of context.](DesignFramingContext.webp)
+![Natural frames and the importance of context.](design-framing-context.webp)
 
 Be aware of the surroundings of an element or complete design, which means to be aware of an element's natural borders. Framing small things makes them stand out, while framing large things can actually make them feel smaller and contained. 
 

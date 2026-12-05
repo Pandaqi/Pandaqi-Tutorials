@@ -65,7 +65,7 @@ Creating this illusion of three-dimensional space is a very important aspect of 
 
 Form creates a sense of depth, realism and naturalness. Adding that third dimension makes some elements seem to pop out of your design, and some to recede. Adding depth adds a texture and dynamic quality to a design, even though the page is still flat.
 
-![Overview of what form means.](DesignFormOverview.webp)
+![Overview of what form means.](design-form-overview.webp)
 
 ## Types of Forms
 
@@ -80,7 +80,7 @@ Because this is a course on graphic design, displayed on a web page, I will focu
 
 We could construct any shape out of basic shapes. The same is still true for form: we can use basic forms to establish any form. These basic forms are direct extensions of the basic shapes: squares becomes cubes, circles become spheres, triangles become pyramids.
 
-![Examples on creating any form out of basic forms.](DesignFormBasic.webp)
+![Examples on creating any form out of basic forms.](design-form-basic.webp)
 
 ## Projections
 
@@ -93,10 +93,10 @@ Several common projection types are ...
     than one of its sides in the same picture plane. To achieve this, axes are rotated 45 degrees.
 -   **Linear Perspective:** Realistic perspective, but also the hardest to do. It simulates optical distortions, making near objects appear  large as far objects become small. The angle at which objects recede reflects the position of the viewer. Parallel lines converge in the distance or at the horizon.
 
-![Examples of the different projection types.](DesignFormProjections.webp)
+![Examples of the different projection types.](design-form-projections.webp)
 
 {{% remark %}}
-If you want to learn how to _draw_ realistic perspective, I suggest you read the corresponding chapters from the [Drawing](../../drawing/) course
+If you want to learn how to _draw_ realistic perspective, I suggest you read the corresponding chapters from the [Drawing](../../../drawing/) course
 {{% /remark %}}
 
 Isometric and axonometric projections depict volume without making elements recede into space. The result is often more abstract and impersonal. Additionally, all vertical lines remain vertical and all parallel lines remain parallel. This isn't realistic, so why use this?
@@ -123,7 +123,7 @@ The visual cues suggesting three-dimensional objects are:
 -   **Shading:** Shaded areas are perceived farthest away from the light source, and light areas as closest.
 -   **Atmospheric Perspective:** Objects that are bluer and blurrier are perceived to be farther away. Alternatively, if some components of the design are *extremely* close to the viewer---but not the main point of attention---you can blur them to make the design easier to look at.
 
-![Examples of the most common cues for simulating depth and form on a 2D design.](DesignFormVisualCues.webp)
+![Examples of the most common cues for simulating depth and form on a 2D design.](design-form-visual-cues.webp)
 
 Of all these cues, *overlapping*, *size*, and *shading* are by far the most important. In the real world, the surfaces of a form curving away from the light appear darker than surfaces facing towards it. This effect suggest the rounding of a two-dimensional shape into a three-dimensional form.
 

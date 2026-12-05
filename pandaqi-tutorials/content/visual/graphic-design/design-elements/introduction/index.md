@@ -16,7 +16,7 @@ There is, however, an important distinction between two fields of design: **grap
 * Graphic Design is about how a product looks and feels, be it a photograph, or webpage, or an actual real-world object. It's mostly about _looks_.
 * Usability is how a product works, sells and interacts with its users. It's mostly about _function_.
 
-![Overview of the different design fields and where they overlap.](DesignVersusUsability.webp)
+![Overview of the different design fields and where they overlap.](design-versus-usability.webp)
 
 This course mostly considers the first one: *graphic design*. Simple ideas about what looks good (to our human eyes) and what is visually pleasant (to those same human eyes).
 
@@ -35,9 +35,9 @@ The best designs are able to **achieve both**. But you'll notice they are not ea
 
 Obviously, there are even _more_ fields related to visual skills. These receiveded their own course:
 
-* [Colour Theory](../../colour-theory/)
-* [Typography](../../typography/)
-* [Drawing](../../drawing/)
+* [Colour Theory](../../../colour-theory/)
+* [Typography](../../../typography/)
+* [Drawing](../../../drawing/)
 
 I highly recommend reading those as well, at some point. This course is about general principles. The course on drawing, for example, teaches how to _actually_ put the lines you want on paper, how to _actually_ apply the color or perspective you think you need.
 

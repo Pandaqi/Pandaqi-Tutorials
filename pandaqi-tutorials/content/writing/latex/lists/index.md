@@ -28,7 +28,7 @@ All different list types are created using an environment that follows this boil
 
 Unordered lists are, you guessed it, lists where order doesn't matter. They are displayed with *bullets*---big round dots---in front of every list item. For this, use the `itemize` environment.
 
-{{< double-view src="LatexItemize.webp" lang="Latex" >}}
+{{< double-view src="latex-itemize.webp" lang="Latex" >}}
 \begin{itemize}
     \item Uno
     \item Duo
@@ -40,7 +40,7 @@ Unordered lists are, you guessed it, lists where order doesn't matter. They are 
 
 Here, order *does* matter. Items are therefore displayed with a number in front, which is incremented for every item. For this, use the `enumerate` environment.
 
-{{< double-view src="LatexEnumerate.webp" lang="Latex" >}}
+{{< double-view src="latex-enumerate.webp" lang="Latex" >}}
 \begin{enumerate}
     \item Uno
     \item Duo
@@ -52,7 +52,7 @@ Here, order *does* matter. Items are therefore displayed with a number in front,
 
 Description lists join a description and its definition or explanation. You can supply your own text to be displayed in front of every list item, by using an optional argument `\item[text]`. For this, use the `description` environment.
 
-{{< double-view src="LatexDescriptionLists.webp" lang="Latex" >}}
+{{< double-view src="latex-description-lists.webp" lang="Latex" >}}
 \begin{description}
     \item[Bird] An animal
     \item[Animal] An organism
@@ -86,7 +86,7 @@ Their corresponding numbering system is accessed with
 labelenumi, labelenumii, labelenumiii, labelenumiv
 {{< /highlight >}}
 
-{{< double-view src="LatexListCounters.webp" lang="Latex" >}}
+{{< double-view src="latex-list-counters.webp" lang="Latex" >}}
 \begin{enumerate}
     % Just to show you that this does nothing
     \setcounter{enumii}{10}
@@ -103,7 +103,7 @@ labelenumi, labelenumii, labelenumiii, labelenumiv
 
 With the `enumitem` package you can create your own labels for every item. For this, use the optional parameter `[label=yourLabel]` for the environment.
 
-{{< double-view src="LatexEnumitemPackage.webp" lang="Latex" >}}
+{{< double-view src="latex-enumitem-package.webp" lang="Latex" >}}
 \usepackage{enumitem}
 
 \begin{document}
@@ -129,7 +129,7 @@ It's common to use an ampersand as the control character, but you can choose any
 
 Use it to indicate an item and its depth. For example, if you need a depth three item, simply type three control characters right after each other.
 
-{{< double-view src="LatexEasylistBasics.webp" lang="Latex" >}}
+{{< double-view src="latex-easylist-basics.webp" lang="Latex" >}}
 \usepackage[ampersand]{easylist}
 
 \begin{document}
@@ -160,7 +160,7 @@ On top of that, you can define different styles for each _level_ of depth.
 \ListProperties(Style1=style, Style2=style, … )
 {{< /highlight >}}
 
-{{< double-view src="LatexEasylistAdvanced.webp" lang="Latex" >}}
+{{< double-view src="latex-easylist-advanced.webp" lang="Latex" >}}
 \begin{easylist}[checklist]
     \ListProperties(Style3*=\textit{!} )
     & Main Item
@@ -179,7 +179,7 @@ The asterisk behind Style3 in this example means that it should replace the orig
 
 Again, the `enumitem` package comes to the rescue! To use starred `enumerate*` environments, include it with optional argument `[inline]`. The optional argument for labels also still applies.
 
-{{< double-view src="LatexInlineLists.webp" lang="Latex" >}}
+{{< double-view src="latex-inline-lists.webp" lang="Latex" >}}
 \usepackage[inline]{enumitem}
 
 \begin{document}

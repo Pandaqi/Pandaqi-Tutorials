@@ -91,7 +91,7 @@ This is the _only_ situation in which an adjective changes how its written. Name
 -   Unequal; **comparative adjective + than** => *Jack is taller than Jim*
 -   Clear winner; **the + superlative adjective** =>*Jack is the tallest of the two.*
 
-![Using the comparative and superlative adjective on giraffes](comparative_superlative.webp)
+![Using the comparative and superlative adjective on giraffes](comparative-superlative.webp)
 
 ## Comparative & Superlative
 

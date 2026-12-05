@@ -44,7 +44,7 @@ But this technique goes further than generalizations, that's the strength of it.
 Or you can make them physically capable through agility only. You might get a "very experienced and disciplined ninja, who is quick to pick up new skills".
 {{% /example %}}
 
-![Visualization of filling in the point system (for some disciplined, experienced, yet insecure wizard).](character_point_system.webp)
+![Visualization of filling in the point system (for some disciplined, experienced, yet insecure wizard).](character-point-system.webp)
 
 Now, you might wonder if it's wise to mix "positive" and "negative" properties. (For example, more fear is seen as bad, while more discipline is seen as good.) And yes, you can make your life a little easier by making all the properties traits that are generally seen as positive. This means adding more points to a trait will always mean the character is _better_ and more _capable_ at something.
 

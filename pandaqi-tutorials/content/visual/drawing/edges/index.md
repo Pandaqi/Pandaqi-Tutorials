@@ -27,7 +27,7 @@ These questions have no definite answer, but a few approaches can be used.
 
 We can identify three different types of edges: **hard edges**, **soft edges** and **lost edges**.
 
-![Examples of the three types of edges.](DrawingEdgeTypes.webp)
+![Examples of the three types of edges.](drawing-edge-types.webp)
 
 *Hard Edges* signal a sharp or sudden edge. For example, buildings often have lots of hard edges because of their "squaredness". Likewise, a line that separates one object from another is also hard, as you can't smoothly transition between two different objects.
 
@@ -45,7 +45,7 @@ Besides personal choice, the purpose of the drawing also has an impact. If you'r
 
 If you're creating a background drawing for a website, you'll want to use as little hard edges as possible, because it shouldn't scream for attention. It should be in the _background_.
 
-![Example of how edges make all the difference for a drawing style.](DrawingEdgeStyle.webp)
+![Example of how edges make all the difference for a drawing style.](drawing-edge-style.webp)
 
 In the end, you'll only learn to use edges well by experimenting and looking at art in the style you're after.
 
@@ -61,7 +61,7 @@ It's important to understand that **hard edges** are not equal to **pointy edges
 
 Instead, draw these points as two lines intersecting, and perhaps erase some of the thickness at the end.
 
-{{% video src="DrawingPointyEdges.webm" %}}
+{{% video src="drawing-pointy-edges.webm" %}}
 A technique for drawing really sharp / pointy / spiky edges
 {{% /video %}}
 
@@ -69,6 +69,6 @@ A technique for drawing really sharp / pointy / spiky edges
 
 An exercise to practice giving your lines more meaning. Look at the images below and draw each of them twice. The first time, copy the image exactly and identify the types of edges. The second time, change one edge to another type.
 
-![An exercise for consciously working with edges.](DrawingEdgesExercise.webp)
+![An exercise for consciously working with edges.](drawing-edges-exercise.webp)
 
 {{< paint >}}

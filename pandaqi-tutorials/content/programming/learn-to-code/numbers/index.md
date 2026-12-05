@@ -15,7 +15,7 @@ That's why I include chapters like these early on!
 
 So let's start our example. We are building an app (again) and want to display some sort of _leaderboard_. High scores, results, a ranking, something of that kind. The end result is to display all users as a row with two values: their username + their score. 
 
-![Example of a highscore table; and why further data manipulation is often necessary.](highscore_table_too_wide.webp)
+![Example of a highscore table; and why further data manipulation is often necessary.](highscore-table-too-wide.webp)
 
 ## Rounding
 

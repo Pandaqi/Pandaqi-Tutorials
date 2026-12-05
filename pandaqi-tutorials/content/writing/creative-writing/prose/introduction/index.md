@@ -50,7 +50,7 @@ As you gain experience, however, you see the truth in this. It's very important 
 If you're able to accept this---if you're able to have this mind-set from the get-go---you will become much more prolific and active as a writer.
 
 {{% remark %}}
-Aside from some things you really need to know to form a sentence, this course is **not** about [Grammar](../../english/).
+Aside from some things you really need to know to form a sentence, this course is **not** about [Grammar](../../../english/).
 {{% /remark %}}
 
 {{% remark %}}

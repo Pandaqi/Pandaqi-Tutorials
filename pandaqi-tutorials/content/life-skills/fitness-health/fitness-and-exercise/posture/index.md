@@ -30,7 +30,7 @@ And remember, these negative effects occur _all day_.
 
 An image will provide the most clarity. But I'll explain some of the key points below.
 
-![Overview of good posture from side, front and back.](CorrectPosture.webp)
+![Overview of good posture from side, front and back.](correct-posture.webp)
 
 First of all, nobody is perfectly symmetrical. You will have slight differences, preferences in hand or leg, which also lead to a difference in bone and muscle mass.
 

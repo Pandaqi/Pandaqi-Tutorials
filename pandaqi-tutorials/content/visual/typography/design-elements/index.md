@@ -8,12 +8,12 @@ quiz:
     sentence_reverse: "Which image shows this typographic issue the most?"
     class: "full-width"
     images:
-    - "img://accidental_grouping.webp"
-    - "img://data_prison.webp"
-    - "img://text_over_image.webp"
+    - "img://accidental-grouping.webp"
+    - "img://data-prison.webp"
+    - "img://text-over-image.webp"
     - "img://nesting.webp"
-    - "img://too_little_contrast.webp"
-    - "img://widows_orphans.webp"
+    - "img://too-little-contrast.webp"
+    - "img://widows-orphans.webp"
     options:
     - accidental grouping of unrelated content through spacing
     - data prison
@@ -44,7 +44,7 @@ Luckily, I have some guidelines for you:
 -   Leave enough white space.
 -   As expected, use *tabular figures*, and align columns. For figures, flush right alignment or on the decimal is usually best.
 
-![Example of typesetting tables.](TypographyElementsTable.webp)
+![Example of typesetting tables.](typography-elements-table.webp)
 
 > **Type Error:** Prevent *data prisons*. Don't overemphasize the grid of the table. Don't lock data inside a box with thick borders.
 
@@ -75,7 +75,7 @@ Here is a list of things to look out for ...
     * How messy it gets
       * Oh so quickly 
 
-![Example of how you can typeset a simple list, and how you can also hang it in the margin](TypographyElementsLists.webp)
+![Example of how you can typeset a simple list, and how you can also hang it in the margin](typography-elements-lists.webp)
 
 ## Images
 
@@ -91,7 +91,7 @@ But if you really want that ...
 -   Give the letters a thick contrasting _outline_. (Works for placing text over _anything_.)
 -   Maybe even a double outline. (An inner outline in a contrasting color, an outer outline in the original text color.)
 
-![Example of placing text over images and solving that problem.](TypographyElementsImage.webp)
+![Example of placing text over images and solving that problem.](typography-elements-image.webp)
 
 {{% remark %}}
 Update! Research shows that pandas 🐼 don't necessarily even like eating bamboo 🎋. Which is ... a bit of a sad fact, really, so let's pretend they do and keep this image.
@@ -109,7 +109,7 @@ Don't. Remove them. Use other properties to distinguish the different groups:
 * Use color, font and style to indicate what is what and how things belong together
 * Use horizontal lines to accentuate areas of the page; rather *above* a heading to signal a new section, than underneath it. (As most people do.)
 
-![Example of creating forms that look friendlier, without losing clear relationships.](TypographyElementsForm.webp)
+![Example of creating forms that look friendlier, without losing clear relationships.](typography-elements-form.webp)
 
 ## Websites
 

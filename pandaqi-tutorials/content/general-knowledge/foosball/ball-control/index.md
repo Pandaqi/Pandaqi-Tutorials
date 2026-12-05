@@ -70,7 +70,7 @@ The first one is the safest. The second one is harder but much more difficult fo
 
 ### 3. Pinning a ball
 
-![Example of how to pin a ball.](Foosball02.webp)
+![Example of how to pin a ball.](foosball02.webp)
 
 Once you've mastered the basic controls, and you (almost) never lose any balls anymore, it's time to go advanced. To make sure every ball coming towards you is immediately in your possession. 
 

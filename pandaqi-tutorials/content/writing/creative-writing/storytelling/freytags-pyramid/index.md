@@ -12,7 +12,7 @@ Interestingly, it's most suitable to **tragedy** or **comedy**. There's a deeper
 
 ## The pyramid
 
-![Visualization of Freytag's Pyramid (for tragedies)](freytags_pyramid_tragedy.webp)
+![Visualization of Freytag's Pyramid (for tragedies)](freytags-pyramid-tragedy.webp)
 
 It only has five major parts. (For consistency, I keep calling the protagonist the "hero", even if it ends in tragedy.)
 
@@ -44,7 +44,7 @@ As such, writing a comedy means **inverting** the pyramid.
 * They win, and win, and win. Slowly the chaos is cleaned up, though it takes a good while (Now the fun comes from seeing them win and how they will solve the multitude of problems that arrived.)
 * Until we finally return back to the normal state.
 
-![Visualization of inverted Freytag's Pyramid (for comedies)](freytags_pyramid_comedy.webp)
+![Visualization of inverted Freytag's Pyramid (for comedies)](freytags-pyramid-comedy.webp)
 
 You can see this structure clearly in sitcoms. They start out with a pretty normal Friday night situation. One thing goes wrong ... another goes wrong ... a miscommunication makes it go even _more_ wrong ...
 

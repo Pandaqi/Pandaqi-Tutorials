@@ -37,7 +37,7 @@ A perfect circle takes time to get right, even when drawing from the shoulder. S
 
 Organic shapes that *seem* circular (such as the head) are often slightly stretched circles or egg-like shapes. Try to look closely at your object to see how it actually looks.
 
-![Example of how how to draw perfect (or not-so-perfect) circles.](DrawingPerfectCircles.webp)
+![Example of how how to draw perfect (or not-so-perfect) circles.](drawing-perfect-circles.webp)
 
 ## Ellipses
 
@@ -45,13 +45,13 @@ Ellipses are *incredibly* important when drawing. And the annoying thing is that
 
 Ellipses represent *foreshortened circles*. Below is some basic theory to define ellipses.
 
-![Theory and terminology on ellipses.](DrawingEllipseTheory.webp)
+![Theory and terminology on ellipses.](drawing-ellipse-theory.webp)
 
 The degree is named that way for a good reason. It represents the angle at which we look at the circle. For example, a large degree means the ellipse is a circle, and we're looking at it in perfect side view. A small degree means we're looking at an angle and see a hugely foreshortened circle.
 
 A great tip is to draw the circle *within a rectangle*. Then foreshorten the rectangle (using our knowledge from last chapter). Notice how the circle becomes an ellipse with decreasing degree.
 
-![How to draw a foreshortened circle (to create a circle in 3D)](DrawingForeshortenedCircles.webp)
+![How to draw a foreshortened circle (to create a circle in 3D)](drawing-foreshortened-circles.webp)
 
 ## Contour Lines
 
@@ -59,7 +59,7 @@ Like rectangles, we can subdivide our ovals into multiple parts. Again, the easi
 
 The point where they intersect is the midpoint of the oval. You should end up with a circle with 8 equally big parts.
 
-{{% video src="DrawingDividingCircles.webm" %}}
+{{% video src="drawing-dividing-circles.webm" %}}
 How to subdivide a circle for contour lines.
 {{% /video %}}
 
@@ -75,7 +75,7 @@ Draw a subdivided circle underneath your object. Now draw straight strokes from 
 
 This reveals where contour lines should be on your object. (Don't worry, we'll take a closer look at contour lines in later chapters, when we're actually working with 3D objects) An easy way to practice and use this, is with an umbrella.
 
-{{% video src="DrawingUmbrellaMethod.webm" %}}
+{{% video src="drawing-umbrella-method.webm" %}}
 How to use simple divided ellipses to define more complex contour lines.
 {{% /video %}}
 
@@ -89,7 +89,7 @@ Again, simple exercises I suggest you do daily. Or whenever you have some time t
 
 Draw ovals at different sizes. They don't have to be perfect. Try to keep the ovals smooth, and especially try to end the line exactly where you started.
 
-{{% video src="DrawingOvalsExercise.webm" %}}
+{{% video src="drawing-ovals-exercise.webm" %}}
 An exercise to get an understanding for drawing ovals.
 {{% /video %}}
 
@@ -97,7 +97,7 @@ An exercise to get an understanding for drawing ovals.
 
 Last exercise was a loose on. With this exercise you try to draw perfect circles and ellipses at all angles/sizes.
 
-{{% video src="DrawingCirclesEllipsesExercise.webm" %}}
+{{% video src="drawing-circles-ellipses-exercise.webm" %}}
 A more advanced exercise trying to foreshorten and clean up your ellipses.
 {{% /video %}}
 
@@ -105,7 +105,7 @@ A more advanced exercise trying to foreshorten and clean up your ellipses.
 
 Simply draw any of the shapes from the previous exercises. Now, trace over that exact shape again and again, trying to match it perfectly. Start slow, but aim to trace your shapes as fast as possible.
 
-{{% video src="DrawingTracingShapesExercise.webm" %}}
+{{% video src="drawing-tracing-shapes-exercise.webm" %}}
 An exercise to get more consistent with your curves and elliptical shapes.
 {{% /video %}}
 
@@ -113,6 +113,6 @@ An exercise to get more consistent with your curves and elliptical shapes.
 
 Draw anything that combines all the previously discussed shapes. Especially useful, I think, is to draw ovals inside rectangles, or vice versa.
 
-{{% video src="DrawingCombiningShapesExercise.webm" %}}
+{{% video src="drawing-combining-shapes-exercise.webm" %}}
 Making it a habit to use _rectangles_ to help with getting nice _ellipses_.
 {{% /video %}}

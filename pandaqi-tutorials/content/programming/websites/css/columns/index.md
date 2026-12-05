@@ -30,7 +30,7 @@ Because what do columns actually do? They say ...
 
 They distribute the content in a fair and spread-out way.
 
-![Visualization of column layout and the different properties.](css_multi_column.webp)
+![Visualization of column layout and the different properties.](css-multi-column.webp)
 
 This explanation also reveals the two values you can set.
 
@@ -43,7 +43,7 @@ You can also set both, with a space between them. If you want the browser to fit
 {{< playful-code-tab lang="html" >}}
 <article>
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-  <img src="/programming/websites/css/positioning/panda_image.png">
+  <img src="/programming/websites/css/positioning/panda-image.png">
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 </article>
 {{< /playful-code-tab >}}
@@ -73,7 +73,7 @@ As shown in the image, there are several other properties that can change the co
 {{< playful-code-tab lang="html" >}}
 <article>
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-  <img src="/programming/websites/css/positioning/panda_image.png">
+  <img src="/programming/websites/css/positioning/panda-image.png">
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 </article>
 {{< /playful-code-tab >}}

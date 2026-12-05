@@ -35,7 +35,7 @@ In my interactive examples, effects appear as icons underneath the pan slider. C
 
 {{< daw duration="17" >}}
     {{< daw-track effects="reverb" id="Guitar" >}}
-        {{< daw-track-part source="hey_miss_guitar" >}}
+        {{< daw-track-part source="hey-miss-guitar" >}}
     {{< /daw-track >}}
 {{< /daw >}}
 

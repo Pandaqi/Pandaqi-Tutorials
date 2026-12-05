@@ -23,7 +23,7 @@ quiz:
 
 When multiple lines intersect to create a closed area, we call it a *shape*. When you look at an image closely, you'll see that it's nothing more than a bunch of shapes forming a visual illusion. I'm not talking about objects or parts of objects, I'm only talking about pieces of a drawing that are visually different. A shadow, for example, is a shape as well, just as a highlight.
 
-![Example of how a real-life picture is also just a collection of shapes.](DrawingShapesAreEverything.webp)
+![Example of how a real-life picture is also just a collection of shapes.](drawing-shapes-are-everything.webp)
 
 ## Drawing from Real Life
 
@@ -39,7 +39,7 @@ This sounds the simplest, but actually is the hardest. I can explain it with a f
 
 Contouring simply means that you copy every shape you see directly to the paper. You don't need to know the structure behind the objects in your picture or how shading works. The individual lines you draw don't _mean_ anything. You see the shape in front of you and you copy it. Only once you've added all the shapes, will the drawing turn out like the real life object.
 
-{{% video src="DrawingContouring.webm" %}}
+{{% video src="drawing-contouring.webm" %}}
 Animation demonstrating the method of contouring, for drawing an object from real life.
 {{% /video %}}
 
@@ -49,7 +49,7 @@ This method is a simplification of the contouring method. How? By reversing it.
 
 Instead of drawing objects shape by shape, you draw the shapes around it (at the edges of the paper) where *nothing happens*. When done carefully, this eventually reveals the shapes you were trying to draw. The more often you refine your blocks, the smoother your shapes will be.
 
-{{% video src="DrawingBlockIn.webm" %}}
+{{% video src="drawing-block-in.webm" %}}
 Animation demonstrating the block-in method of drawing an object from real life.
 {{% /video %}}
 
@@ -59,7 +59,7 @@ The block-in method revealed an important principle. Any drawing is a set of so-
 
 When you hold your pencil up in the air before your eyes, you see a pencil shape (obviously). Your focus is on the pencil, which is why it's called a positive shape. There is, however, something else you also (unconsciously) see: the space around the pencil. This space is mostly ignored by your brain, as it is blurred and empty, and therefore a negative shape.
 
-![Example of positive and negative space.](DrawingNegativeSpaces.webp)
+![Example of positive and negative space.](drawing-negative-spaces.webp)
 
 Many people focus on drawing by trying to get the _positive_ shapes right. They get all the attention! But if you're stuck, or you can't find a clear positive shape to use, it helps by focussing on the negative space instead. Mark all the space you certainly _don't_ want to use or that should _not_ be filled. That's why these are also sometimes called **trapped shapes**.
 
@@ -76,7 +76,7 @@ It's possible that "just draw the shapes as you see them" is a bit overwhelming.
 
 Note that points 2&ndash;4 are in no particular order. As illustrated with the drawing below, you can apply them in any way you like.
 
-![Example of applying the 4 rules of shape.](DrawingRulesOfShape.webp)
+![Example of applying the 4 rules of shape.](drawing-rules-of-shape.webp)
 
 ## Imaginative Drawing
 
@@ -88,7 +88,7 @@ By deconstructing your idea into basic shapes, you get a clear path to drawing i
 
 Because basic shapes are easy to learn and to draw, like *rectangles* and *ovals*. I'll also include some variations on those, like *ellipses*, *trapezoids*, *egg-like shapes*, and more. Next chapters will tell you all about those!
 
-![A quick example on construction and drawing from imagination](DrawingFromImagination.webp)
+![A quick example on construction and drawing from imagination](drawing-from-imagination.webp)
 
 ## Exercises
 

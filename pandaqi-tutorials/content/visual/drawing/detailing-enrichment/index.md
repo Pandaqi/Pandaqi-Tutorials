@@ -17,7 +17,7 @@ And yet ... your drawings still look unrealistic and maybe boring. The last phas
 -   Getting the overall perspective and proportions right. Not only every individual object must be good, the relationships between them also need to look realistic.
 -   Filling in the shapes. You can fill every shape with a single uniform colour, but using texture and shading on top of that often really makes a drawing stand out.
 
-![Example of detailing and enrichment in drawing.](DrawingDetailingEnrichment.webp)
+![Example of detailing and enrichment in drawing.](drawing-detailing-enrichment.webp)
 
 Next chapters will discuss these huge topics. They are therefore slightly longer and more theoretical. I've narrowed them down quite a bit, but I really want you to understand *why* something is a certain way, and not just *how* you draw something in specific example cases.
 

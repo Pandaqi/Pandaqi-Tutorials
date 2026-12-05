@@ -44,7 +44,7 @@ But don't make the mistake of just placing your men directly in the shot line. Y
 
 Now the opponent _has_ to do something else. It has to move out of the way and go around your block.
 
-![Example of defending straight shots from opponent's backline.](Foosball08.webp) 
+![Example of defending straight shots from opponent's backline.](foosball08.webp) 
 
 ### At the edge
 
@@ -52,7 +52,7 @@ Is the ball to the edge of the table? The only open shot is an _angled_ shot tow
 
 You should always defend near corner. It's the easier shot and the faster shot. A shot in the far corner, _if_ placed correctly, gives you more time to react.
 
-![Example of defending angled shots from opponent's backline.](Foosball09.webp)
+![Example of defending angled shots from opponent's backline.](foosball09.webp)
 
 {{% remark %}}
 The vague dark green men in the picture show the best setup for if the ball is on the lower part of the table.
@@ -124,7 +124,7 @@ That will give you an opportunity to switch positions. And repeat. Constantly sw
 
 Pretend to leave something open. Defend using the rules above for 90% of the game, but sometimes suddenly switch to some completely different configuration. Make the attacker unsure.
 
-![How to defend against the attacker rod.](Foosball10.webp)
+![How to defend against the attacker rod.](foosball10.webp)
 
 {{% remark %}}
 You can obviously combine this with trash talk or something similar. Not required, of course. Something simple like "score it then, score it in the near corner, I'll leave it open for you" can do wonders.

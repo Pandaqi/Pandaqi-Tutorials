@@ -47,11 +47,11 @@ The size of the men is a bit bigger in the drawings than in real life. The blue 
 
 ### The Middle Man (of the 3-rod)
 
-![Shooting using the middle attacker](Foosball04.webp)
+![Shooting using the middle attacker](foosball04.webp)
 
 ### The Outer Man (of the 3-rod)
 
-![Shooting using the outer attackers](Foosball05.webp)
+![Shooting using the outer attackers](foosball05.webp)
 
 ### Famous Shots
 
@@ -69,10 +69,10 @@ The **push/pull shot** (using your outer man): start with one of the men on the 
 
 The **spray shot:** any angled shot is called a "spray shot". Angled shots are very hard to defend against, but are also very hard to master as an attacker. The angle of a shot is determined by the ball's momentum at the moment it's released from the man. Once the ball is released, it will always keep traveling in the same direction until it hits something. That is, unless a certain effect is put on the ball, but it's very very hard to consciously put an effect on the ball.
 
-![Examples of famous shots with the attacker.](Foosball06.webp)
+![Examples of famous shots with the attacker.](foosball06.webp)
 
 ## Defenders
 
 As I said, the great thing about foosball is that _every_ part can score and be relevant. These are the possibilities for shooting with your defenders.
 
-![Examples of shooting using the defenders.](Foosball07.webp)
+![Examples of shooting using the defenders.](foosball07.webp)

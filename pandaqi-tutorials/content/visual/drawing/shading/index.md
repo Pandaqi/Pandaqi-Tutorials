@@ -40,11 +40,11 @@ You can calculate shadows using **shadow lines**. They work like this:
 
 Other crest shadows can't easily be found. You need to know the 3D shape and texture of the object well. If you've figured out the places of soft edges, all you need to do is shade the side opposite to the light.
 
-![Example on how to calculate shadow lines.](DrawingShadowLines.webp)
+![Example on how to calculate shadow lines.](drawing-shadow-lines.webp)
 
 Remember that light waves will always move in a straight line forever, unless there's a reason to change direction (such as reflection). Every light source can therefore be simulated using simple straight lines. I think a good example of this is the fluorescent tube:
 
-![Example of shadow lines using a basic fluorescent tube.](DrawingShadowLinesTube.webp)
+![Example of shadow lines using a basic fluorescent tube.](drawing-shadow-lines-tube.webp)
 
 {{% remark %}}
 Instead of a rectangular tube, you could apply the same principle to a round light by drawing shadow lines from its sides. Shadow lines are everywhere!
@@ -60,7 +60,7 @@ Well, it's because of another property of light, called **diffraction**.
 
 Diffraction is the ability of light waves to bend around obstacles or through openings. When an object is sufficiently smooth around the edges, its cast shadow will be smooth as well. A few light waves bend towards the cast shadow and make it soft. A few other light waves are _reflected_ off the environment and make it even softer.
 
-![Example of diffraction causing many shadows to be soft and imprecise.](DrawingShadingDiffraction.webp)
+![Example of diffraction causing many shadows to be soft and imprecise.](drawing-shading-diffraction.webp)
 
 In drawing, you'll see that shadows often look most realistic when smooth. As most objects aren't perfectly straight and most environments have multiple objects that emit or reflect light.
 
@@ -82,7 +82,7 @@ There are three main methods for adding shading,
 -   **Continuous**: Using circular motions, go over the whole area until all of it's filled with the same tone. Often used to acquire full shadows in big areas. But by staying at a certain spot longer, you can add a slight texture or smoothness in your shadows.
 -   **Flat**: In flat shading, all shadow areas have hard edges, and are filled with the same (often relatively light) shadow tone. This type of shading is unrealistic, but looks nice, and is very popular in cartoon and other simple imagery.
 
-![Examples of different shading methods](DrawingShadingMethods.webp)
+![Examples of different shading methods](drawing-shading-methods.webp)
 
 As you can see, creating gradual shadows is done by simply going over darker areas with your pencil more often. 
 
@@ -106,6 +106,6 @@ Instead of drawing and shading a single object, draw many basic shapes overlappi
 
 Use only one light source and two basic shapes the first few tries. Once you're comfortable with that, scale the number of sources and objects.
 
-![Exercise to practice lighting and shadowing with multiple objects.](DrawingShadedBasicShapesExercise.webp)
+![Exercise to practice lighting and shadowing with multiple objects.](drawing-shaded-basic-shapes-exercise.webp)
 
 {{< paint >}}

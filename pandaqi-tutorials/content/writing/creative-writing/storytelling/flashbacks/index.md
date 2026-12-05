@@ -60,7 +60,7 @@ That's the first common structure.
 
 As explained in the chapter on [multiple storylines](../the-a-b-c-story/), these two storylines should ideally handle different parts of the character. The main storyline is about their _want_ (their external goal), while the flashbacks explain more about their personality and inner _need_.
 
-![Visualization of applying time shifts with separate storylines](flashbacks_separate_storylines.webp)
+![Visualization of applying time shifts with separate storylines](flashbacks-separate-storylines.webp)
 
 The downside of this structure _can_ be that the "rising tension" basically "resets" every time you switch. (The previous storyline hasn't progressed as far as the other one, so you necessarily lower the stakes for a little bit.) This doesn't need to be a bad thing, though. As we saw in the (advanced) 3 Act Structure---and we'll see again in later structures---it's common for the story to "fluctuate". To go in cycles of "rising tension, calming down" for 4 or 5 times before reaching the main climax. This is especially useful for _longer_ stories that need to set smaller goals to keep the reader engaged.
 
@@ -76,7 +76,7 @@ A chapter ends with the hero encountering some mystical location with purple pla
 
 The flashback actually heightens the conflict of the main story. The flashback gives new information (to the reader), which recontextualizes what was happening in the main story. They are intertwined to the point of it being one arc.
 
-![Visualization of mixing time shifts into one smooth storyline.](flashbacks_one_mixed_arc.webp)
+![Visualization of mixing time shifts into one smooth storyline.](flashbacks-one-mixed-arc.webp)
 
 ### Interludes
 
@@ -88,7 +88,7 @@ This allows you to do fewer flashbacks or group them. It also allows you to make
 
 In other words, you lose some narrative strength (and "rising tension"), but you're able to put basically _anything_ you want in the interludes. A fun chapter of a one-time character, a mysterious scene that takes place in the future, an reference to something from the previous book in the series.
 
-![Visualization of using time/place shifts only as interludes.](flashbacks_interludes.webp)
+![Visualization of using time/place shifts only as interludes.](flashbacks-interludes.webp)
 
 ## Now write!
 

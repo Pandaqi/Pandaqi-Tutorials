@@ -10,7 +10,7 @@ Punctuation was invented for a purpose. To clearly mark the different elements o
 
 I guess the most important question is to ask yourself: "Is my punctuation invisible?" As soon as a reader _notices_ you have punctuation somewhere, it's probably out of place or detracting from clarity. This question will also prevent you from overusing uncommon punctuation in an attempt to show off ;)
 
-The true power of some of these punctuation elements will only be revealed in the next chapter on [Sentence Structure](../sentence-structure), when I can give more examples of good and bad usage.
+The true power of some of these punctuation elements will only be revealed in the next chapter on [Sentence Structure](../sentence-structure-i), when I can give more examples of good and bad usage.
 
 ## Periods
 
@@ -71,7 +71,7 @@ These are three different actions just mixed together with a quick comma. Instea
 "The witch studied her foe as the sun set. They looked badly prepared."
 {{% /example %}}
 
-Remember that the _period_ gives the reader a nice pause, while the _comma_ barely adds a pause. When editing, you'll often be replacing commas with periods and splitting sentences into two. These are often called **spliced sentences** and discussed further in the next chapter about [Sentence Structure](../sentence-structure).
+Remember that the _period_ gives the reader a nice pause, while the _comma_ barely adds a pause. When editing, you'll often be replacing commas with periods and splitting sentences into two. These are often called **spliced sentences** and discussed further in the next chapter about [Sentence Structure](../sentence-structure-i).
 
 ### Comma before And?
 

@@ -72,7 +72,7 @@ The approach above is about what plot _is_. I think it's useful to apply a diffe
 
 Most people ascribe to the Triangle of Storytelling: Plot, Character and Setting.
 
-![The Story Triangle: Plot, Character and Setting all need and influence each other.](three_elements_of_story.webp)
+![The Story Triangle: Plot, Character and Setting all need and influence each other.](three-elements-of-story.webp)
 
 It's a triangle because every element _needs_ the other two elements. Plot is merely a framework to reveal character and setting. On its own, it's meaningless. It's made-up actions, decisions and fights. But the plot _allows_ great characters to shine and a world to come alive. The plot _allows_ you to write funny jokes, interesting scenes or engaging mysteries.
 

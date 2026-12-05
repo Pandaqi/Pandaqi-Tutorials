@@ -29,7 +29,7 @@ Usually a **colour palette** is established before any colouring starts. A set o
 
 In the center of the palette is the **base colour**. This is the average or expected colour of the object. For example, an orange has base colour orange, while a flower has base colour green. Yes, there are other colours there, but the base colour is the most common one.
 
-![Example of establishing a colour palette.](DrawingShadingColourPalette.webp)
+![Example of establishing a colour palette.](drawing-shading-colour-palette.webp)
 
 To the left of this base colour are two **shading tones**. The lighter one is for soft edges or reflected shadows, while the darkest colour is used for full and cast shadow. Shading tones are acquired by lowering the *brightness* and *saturation* of the base colour.
 
@@ -83,12 +83,12 @@ Only if you're looking for a more painterly / traditional style, do I recommend 
 
 If you want a darker version, add black to the colour. If you want a lighter version, add white to the colour. If multiple objects in your scene are interacting, mix their colours to get the right highlights and reflected lights.
 
-![Example of drawing using a general color palette. I'm not the best painter, as you can see.](DrawingGeneralColourPalette.webp)
+![Example of drawing using a general color palette. I'm not the best painter, as you can see.](drawing-general-colour-palette.webp)
 
 ## Exercises
 
 Give yourself a start and end colour. Now mix them to achieve a nice transition between them. Note that this can be done with any tools you like, such as colouring pencils, paint, or simulated using software on the computer.
 
-{{% video src="DrawingMixingPaint.webm" %}}
+{{% video src="drawing-mixing-paint.webm" %}}
 Exercise for practicing paint mixing.
 {{% /video %}}

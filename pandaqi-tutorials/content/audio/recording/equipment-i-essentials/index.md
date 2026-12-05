@@ -8,7 +8,7 @@ This chapter explains what you _surely need_ to start recording audio. The next 
 
 In short, you need some equipment for **every part of the audio chain**. Because if you don't, the chain is obviously broken and no audio will actually get recorded.
 
-![An overview of the full audio chain, with equipment needed.](audio_recording_chain.webp)
+![An overview of the full audio chain, with equipment needed.](audio-recording-chain.webp)
 
 ## Input
 
@@ -140,23 +140,23 @@ Like most, it took me too long to learn this. I spent a few weeks recording guit
 
 Hear for yourself. Below are three recordings. The first was the original idea I recorded with my laptop mic. (Before I had any proper microphone, and before I had lyrics for the idea.)
 
-{{< audio src="darling_laptop_recording.ogg" >}}
+{{< audio src="darling-laptop-recording.ogg" >}}
 
 It sounds _awful_ doesn't it? I'm not even playing or singing loud. But the recording is distorting all over. The general quality is abysmal.
 
 Now the second recording. This one is with my first mic. That one cost just above 100 euros, and this was one of the first things I ever recorded.
 
-{{< audio src="darling_noisy_guitar.ogg" >}}
+{{< audio src="darling-noisy-guitar.ogg" >}}
 
 It already sounds much better. But also notice how there's a lot of _rumble_ and _reverb_ on the recording. It sounds "fine" on its own. But it's too distant, too "smeared" or "washed out". With every recording like this, the volume of that reverb and rumble builds and builds in a track.
 
 The third recording is the same idea, but with isolated vocal. You'll hear a bit of rumble, echo, "hiss" through the vocal. This is _not_ a microphone defect. This is _reverb_ from a room with bad acoustics, which degrades our recording.
 
-{{< audio src="darling_noisy_vocal.ogg" >}}
+{{< audio src="darling-noisy-vocal.ogg" >}}
 
 Still think it sounds fine on its own? Well then, let's play a few of these recordings at the same time! And cringe! Cringe a lot!
 
-{{< audio src="darling_tracks_combined_aaaargh.ogg" >}}
+{{< audio src="darling-tracks-combined-aaaargh.ogg" >}}
 
 {{% remark %}}
 Please excuse any notes that are off-key or off-rhythm. These are random practice takes I retrieved from my old backups.

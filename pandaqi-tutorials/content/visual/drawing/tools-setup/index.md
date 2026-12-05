@@ -27,7 +27,7 @@ For traditional drawing, I recommend these tools:
 -   **Triangle**, to be sure about your edges and straight lines.
 -   **Compass**, to make precise circles.
 
-![An overview of traditional drawing tools.](DrawingTools.webp)
+![An overview of traditional drawing tools.](drawing-tools.webp)
 
 Additionally, it helps to get a piece of see-through plastic that you can paint on with markers. This way, you can look at objects and directly copy them on the plastic, and later copy those to the actual drawing (paper).
 

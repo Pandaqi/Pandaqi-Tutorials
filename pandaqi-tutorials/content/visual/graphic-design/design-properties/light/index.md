@@ -20,7 +20,7 @@ It's best to establish the light source(s) working on your design at the start. 
 
 Every light source has a few properties you need to figure out: **position**, **strength** and **colour**.
 
-![Examples of the properties of light sources.](DesignLightProperties.webp)
+![Examples of the properties of light sources.](design-light-properties.webp)
 
 The *position* is the placement in the three-dimensional world. The light can be above all elements, in between them, behind, in front---whatever you want. Objects with top-down lighting look natural and friendly, while objects with bottom-up lighting look unnatural and scary. 
 
@@ -44,7 +44,7 @@ I think it's important to realize this property of light, as it binds elements t
 
 The *highlight* on objects is often smaller and less obvious. It still excites strong feelings of power, brilliance, fluorescence, and amplitude.
 
-![Examples of shading using simple cues and value differences.](DesignLightHighlightsShadows.webp)
+![Examples of shading using simple cues and value differences.](design-light-highlights-shadows.webp)
 
 The general rules? 
 
@@ -66,7 +66,7 @@ When a transparent object overlays another object, the light waves that find our
 
 You must be careful, however, not to overdo it. Most objects in the real world aren't transparent. (I mean, can you name anything transparent besides glass?) And ignoring that fact in your designs could turn it into a big, artificial mess.
 
-![Example of what transparency is and how it works.](DesignLightTransparency.webp)
+![Example of what transparency is and how it works.](design-light-transparency.webp)
 
 Nevertheless, transparency is a good method for adding multiple layers of complexity to a design. It also conserves space: you can overlap multiple shapes while still being able to see both of them. It's effective in creating depth, without sacrificing visual data.
 

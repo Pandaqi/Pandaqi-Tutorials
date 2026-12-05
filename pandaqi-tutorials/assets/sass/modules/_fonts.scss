@@ -2,13 +2,13 @@
 /* Used in remarks, based on my own handwriting */
 @font-face {
 	font-family: 'Pandaqi Hand';
-	src: url('../fonts/Pandaqi-Hand.woff2') format('woff2')
+	src: url('../fonts/pandaqi-hand.woff2') format('woff2')
 }
 
 /* Code + Syntax Highlighting */
 @font-face {
     font-family: 'JetBrainsMono';
-    src: url('../fonts/JetBrainsMono-Light.woff2') format('woff2');
+    src: url('../fonts/jet-brains-mono-light.woff2') format('woff2');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
     font-family: 'JetBrainsMono';
-    src: url('../fonts/JetBrainsMono-LightItalic.woff2') format('woff2');
+    src: url('../fonts/jet-brains-mono-light-italic.woff2') format('woff2');
     font-weight: 400;
     font-style: italic;
     font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
     font-family: 'JetBrainsMono';
-    src: url('../fonts/JetBrainsMono-ExtraBold.woff2') format('woff2');
+    src: url('../fonts/jet-brains-mono-extra-bold.woff2') format('woff2');
     font-weight: 700;
     font-display: swap;
 }

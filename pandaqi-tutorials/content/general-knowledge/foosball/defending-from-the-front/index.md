@@ -8,7 +8,7 @@ Your midfield has 5 men on it, your attacking zone has 3. A quick calculation sh
 
 Therefore, if you position both rods correctly, you should be able to block any dangerous shots on goal.
 
-![Example of positioning in defence with _all_ rods.](Foosball11.webp)
+![Example of positioning in defence with _all_ rods.](foosball11.webp)
 
 The idea is, just as with defence, that you don't cover the same hole twice. 
 

@@ -63,7 +63,7 @@ The styles to choose from are
 
 To change the style for one specific page, use `\thispagestyle{style}` while on that page.
 
-{{< double-view src="LatexPageStyles.webp" lang="Latex" >}}
+{{< double-view src="latex-page-styles.webp" lang="Latex" >}}
 \documentclass{article}
 
 \pagestyle{headings}

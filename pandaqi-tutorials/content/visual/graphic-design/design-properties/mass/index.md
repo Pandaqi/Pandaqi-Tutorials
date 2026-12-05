@@ -47,7 +47,7 @@ You might think: _well that sounds very important, why didn't you start with thi
 
 I waited until the last chapter (of this section) because it encompasses all previously mentioned ideas. And because it's both important and vague, so I waited until you were ready for it.
 
-![Overview of what mass means in a design.](DesignMassOverview.webp)
+![Overview of what mass means in a design.](design-mass-overview.webp)
 
 ## Density
 
@@ -77,7 +77,7 @@ A body of text is much easier to read when the line height is bigger. Why? It me
 If you want to attract attention or establish a starting point for reading the text, however, you usually employ big and bold headlines. Fonts and sizes that fill almost their entire space and are "heavy"
 {{% /example %}}
 
-![Example of forces and how they influence mass.](DesignMassForces.webp)
+![Example of forces and how they influence mass.](design-mass-forces.webp)
 
 We encounter several forces in nature _every second of every day_. This means every human subconsciously reads these into designs as well. 
 
@@ -112,13 +112,13 @@ Higher objects have "greater pictorial weight". Our attention is drawn to the ob
 
 Think of it this way: there's a reason the nasty fine print is always at the bottom of a page.
 
-![Example of showing mass through downward gravity.](DesignMassDownwardGravity.webp)
+![Example of showing mass through downward gravity.](design-mass-downward-gravity.webp)
 
 Again, the idea comes from physics. When an object is held up in the air, it receives extra potential energy proportional to its mass, whilst standing on the ground makes the object static, seemingly without mass.
 
 Consider this example of a bunch of dots, with one placed higher on the page. Doesn't it seem like that dot is jumping? Doesn't it attract your attention? Of course, other design principles are at play as well. But we automatically assume the other dots are at some sort of ground level and that the other is defying gravity. When we turn it around, though, the effect feels much weaker, maybe even unnatural or uncomfortable.
 
-![Example of showing mass and gravity through dots.](DesignMassJumpingDots.webp)
+![Example of showing mass and gravity through dots.](design-mass-jumping-dots.webp)
 
 ### Spherical Gravity
 
@@ -130,7 +130,7 @@ Elements of lighter mass don't portray this effect. (Unless its compensated by a
 
 Note the "spherical" here. This isn't just between two elements, this isn't between "ground" and "sky". Elements will interact with _all_ elements around it. Keep this in mind, to prevent accidentally grouping elements or making the wrong thing a focal point.
 
-![Example of spherical gravity in design.](DesignMassSphericalGravity.webp)
+![Example of spherical gravity in design.](design-mass-spherical-gravity.webp)
 
 The most obvious case is the center of a page: it is automatically the focus point (if no other elements reposition this focus point). If a page has only one element, where do we place it? The center.
 
@@ -150,7 +150,7 @@ Similarly, tension will be discussed in further detail later. But it's essential
 
 If you place two similar elements far apart, the viewer will assume they form a group ... and the space between them (which indicates otherwise) is full of tension to them. But the lower the mass of objects, the weaker this force of gravity and motion, the less apparant the tension.
 
-![Examples of motion and tension](DesignMassMotionTension.webp)
+![Examples of motion and tension](design-mass-motion-tension.webp)
 
 ## Conclusion
 

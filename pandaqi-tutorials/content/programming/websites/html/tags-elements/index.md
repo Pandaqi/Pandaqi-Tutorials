@@ -16,7 +16,7 @@ That's it. That's 95% of HTML.
 
 The _type_ of tag is what gives the element meaning. If you use a `p` tag, you tell the computer that the following text is a _paragraph_. If you use a `h1` element, you tell the computer that the following text is a _heading_.
 
-![Example of tags and how they create elements that mean something.](HTMLTagsElements.webp)
+![Example of tags and how they create elements that mean something.](html-tags-elements.webp)
 
 Try it! In the example below, I've added the raw content of a silly article. Use tags to structure it into *headings* and *paragraphs*.
 
@@ -37,14 +37,14 @@ These are called "void elements" and they do **not** need a closing tag!
 
 {{< playful-code lang="html" >}}
 <p>Here's an image from my website. Notice how it's just one tag.</p>
-<img src="panda_image.png">
+<img src="panda-image.png">
 {{< /playful-code >}}
 
 In other (older) versions of HTML, these would be "self-closing tags". You were still allowed to omit the closing tag, but the opening tag had to end with `/>`.
 
 Browsers are quite lenient. You might be able to use older or wrong syntax today, and it will help you out and display the webpage just fine. But I recommend that you **don't** rely on this: be precise and correct when coding, according to the latest standard.
 
-<!--- ![Example of a self-closing tag](HTMLSelfClosingTag.webp) --->
+<!--- ![Example of a self-closing tag](html-self-closing-tag.webp) --->
 
 ## Nesting tags
 

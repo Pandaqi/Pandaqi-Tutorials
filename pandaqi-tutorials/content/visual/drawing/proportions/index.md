@@ -36,7 +36,7 @@ We only care about determine proportions *in relation to each other*.
 
 The first line we draw has to be an educated guess. From that moment on, we can measure every part of the drawing relative to the existing line(s). We like to call this the **basic unit**.
 
-![Example of scaling proportions through a basic unit.](DrawingProportionsBasicUnit.webp)
+![Example of scaling proportions through a basic unit.](drawing-proportions-basic-unit.webp)
 
 To apply the method, find a medium-sized, prominent line within your drawing. Draw this line on the paper at (approximately) the right position and at a size you choose yourself. 
 
@@ -60,7 +60,7 @@ How do you quickly measure things? Through **pencil measuring**.
 
 There's your measurement! Compare it to the length of your basic unit. (It might be useful to draw the basic unit twice, once in the real drawing and once on some sketch paper next to you, for easy comparing.)
 
-![Example of using pencil measuring for proportions.](DrawingProportionsPencilMeasuring.webp)
+![Example of using pencil measuring for proportions.](drawing-proportions-pencil-measuring.webp)
 
 Ultimately, the result of this process should be something like: "this line is roughly two and a half times as long as my basic unit".
 
@@ -81,7 +81,7 @@ The point where these lines intersect is the **midpoint**. It's often not where 
 
 If you have a dot on paper that clearly states the midpoint, you can use that as a good reference for where you should place objects in the centre of your view. Additionally, it's wise to choose a basic unit very close to it.
 
-![Example of creating a midpoint on your canvas.](DrawingProportionsMidpointMethod.webp)
+![Example of creating a midpoint on your canvas.](drawing-proportions-midpoint-method.webp)
 
 A second advantage? You now have two axes with right angles ( = 90 degrees). 
 
@@ -89,7 +89,7 @@ A second advantage? You now have two axes with right angles ( = 90 degrees).
 
 Again, it helps to keep the pencil in front of your eyes. Hold it horizontally or vertically, whatever axis fits best, and check the angle the real-world line makes against your pencil. Copy that angle (roughly) to the drawing.
 
-![Example of measuring angles using the midpoint and axes.](DrawingProportionsMeasuringAngles.webp)
+![Example of measuring angles using the midpoint and axes.](drawing-proportions-measuring-angles.webp)
 
 ## Measuring Methods
 
@@ -105,7 +105,7 @@ The important thing is that you **draw what you see**, instead of **what you thi
 
 Measure lengths when in doubt. Assume foreshortening happens when in doubt. Instead of thinking: "well this shape is pretty much a cube, so all faces will be equally sized"
 
-![Example of foreshortening happening everywhere.](DrawingProportionsForeshortening.webp)
+![Example of foreshortening happening everywhere.](drawing-proportions-foreshortening.webp)
 
 ### Measure Critically (sometimes)
 
@@ -133,4 +133,4 @@ A person's thumb and big toe might line up (vertically). Or their shoulders migh
 
 It helps with sizing _and placement_ of seemingly unrelated objects all over the drawing. It also provides clues to the action of the pose. If, instead, a person's thumb and knee cap line up horizontally, you know they're not standing up straight.
 
-![Example of using the Plumb & Level method for proportions.](DrawingProportionsPlumbLevel.webp)
+![Example of using the Plumb & Level method for proportions.](drawing-proportions-plumb-level.webp)

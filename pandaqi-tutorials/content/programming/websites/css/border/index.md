@@ -116,7 +116,7 @@ Anybody who has ever created user interfaces or video games will recognize this 
 
 Below is a (very simplified) example of what that looks like.
 
-![Example of cutting up an image and feeding it to the border-image property.](border_image.webp)
+![Example of cutting up an image and feeding it to the border-image property.](border-image.webp)
 
 These are all the individual properties.
 
@@ -146,7 +146,7 @@ div {
   border-radius: 10px;
   background-color: yellowgreen;
   border-style: solid;
-  border-image-source: url(/programming/websites/css/border/saga_of_life_border_image.webp);
+  border-image-source: url(/programming/websites/css/border/saga-of-life-border-image.webp);
   border-image-outset: 10px;
   border-image-slice: 32 32 32 32;
   border-image-width: 10px;
@@ -156,7 +156,7 @@ div {
 {{< /playful-code >}}
 
 {{% remark %}}
-Click [here](/programming/websites/css/border/saga_of_life_border_image.webp) to download the original image used for the borders in the example above. The best border comes from really simple base images.
+Click [here](/programming/websites/css/border/saga-of-life-border-image.webp) to download the original image used for the borders in the example above. The best border comes from really simple base images.
 {{% /remark %}}
 
 Notice how I still have to set a `border-style`, even when I use an image. That remains the same: if not set, no border will display.

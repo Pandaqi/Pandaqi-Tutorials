@@ -25,7 +25,7 @@ Everything you draw is essentially a line. It's not like you can create a three 
 
 Many beginning artists are afraid to draw. They draw short, sketchy strokes which should, after a while, resemble the line they were after. Of course, using the eraser can tidy up some things, but the process is slow and never looks right. When you draw a line, you should be confident about it!
 
-![Showing the difference between an insecure line and a confident line.](DrawingConfidentLines.webp)
+![Showing the difference between an insecure line and a confident line.](drawing-confident-lines.webp)
 
 When you know what line you want to draw, perform a swift pencil stroke to do so. Don't worry if it doesn't turn out alright, you can just erase the whole line and try again. Using this method you'll see immediate improvements in the quality of your lines. And, after a while, you'll rarely draw a wrong line.
 
@@ -42,7 +42,7 @@ For handwriting, this is okay, as you're making small controlled motions which s
 
 When drawing, this stiffness makes it hard to create smooth and natural lines. The solution is: drawing from your shoulder!
 
-{{% video src="DrawingFromTheShoulder.webm" %}}
+{{% video src="drawing-from-the-shoulder.webm" %}}
 Animation showing how to draw from your shoulder.
 {{% /video %}}
 
@@ -63,13 +63,13 @@ Drawing a line the exact length you need, in one try, confidently, is hard. Fort
 
 When drawing lines, it's sometimes helpful to "overshoot" the line. Just draw the line longer than it has to be. Don't worry about this. Once you have the part you need---nice and confident---erase the parts you don't need.
 
-![Example of overshooting lines (and erasing) for better results.](DrawingOvershootingLines.webp)
+![Example of overshooting lines (and erasing) for better results.](drawing-overshooting-lines.webp)
 
 ## Line Thickness
 
 Every pencil has one great tool built into it that most people overlook. By varying the amount of pressure you put on it, you get thinner and thicker lines. Instead of creating all your lines at the exact same size, you can use the thickness of the line to make the drawing more dynamic. As a rule of thumb, thick lines are often used to show something is closer to the viewer or in the shadows.
 
-![Example of varying pressure, to get different line thickness for dynamic drawings.](DrawingLineThickness.webp)
+![Example of varying pressure, to get different line thickness for dynamic drawings.](drawing-line-thickness.webp)
 
 ## Rotate the Page!
 
@@ -85,7 +85,7 @@ I recommend doing these exercises on a day to day basis. They can also be used a
 
 Let's start easy. Draw lines of any length and in any direction you want, as long as they are (mostly) straight. If you find your lines curving or having bumps in them, keep practicing! Nevertheless, keep your arm loose and focus on drawing smooth and fast lines.
 
-{{% video src="DrawingStraightLines.webm" %}}
+{{% video src="drawing-straight-lines.webm" %}}
 Exercise for drawing lines that are as straight as possible.
 {{% /video %}}
 
@@ -93,7 +93,7 @@ Exercise for drawing lines that are as straight as possible.
 
 Place dots at random positions on the paper. Now, connect all the dots by drawing a curved line through all of them. Make sure you don't take any sharp turns! Keep everything smooth and go through ever dot exactly.
 
-{{% video src="DrawingCurves.webm" %}}
+{{% video src="drawing-curves.webm" %}}
 Exercise for drawing curved lines in any way.
 {{% /video %}}
 
@@ -101,7 +101,7 @@ Exercise for drawing curved lines in any way.
 
 Draw a random line. Now, copy the exact same line. Continue trying to copy it until it looks almost identical.
 
-{{% video src="DrawingCopyingLines.webm" %}}
+{{% video src="drawing-copying-lines.webm" %}}
 Exercise for copying any existing line.
 {{% /video %}}
 
@@ -109,4 +109,4 @@ Exercise for copying any existing line.
 
 This is the creative one. Doodle anything you like, it doesn't have to resemble anything or be pretty. Below is an example of something I just randomly doodled.
 
-![A random doodle I just made while writing the chapter.](DrawingDoodleExercise.webp)
+![A random doodle I just made while writing the chapter.](drawing-doodle-exercise.webp)

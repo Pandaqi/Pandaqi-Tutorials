@@ -6,7 +6,7 @@ weight: 5
 
 Like most markup languages, LaTeX **collapses whitespace**. When it encounters multiple spaces, it reduces them to a single one. This also means it ignores a single return. Instead, only a completely blank line starts a new paragraph.
 
-{{< double-view src="LatexEatingWhiteSpace.webp" lang="Latex" >}}
+{{< double-view src="latex-eating-white-space.webp" lang="Latex" >}}
 These words are                 not that far apart. Neither are these
 
 But this is a new paragraph.
@@ -37,7 +37,7 @@ Okay. Great. But, what if we want _an actual backslash_? Escape it with another 
 
 No, the creators of Latex were smart enough to just make a command for it. Use `\textbackslash`.
 
-{{< double-view src="LatexReservedCharacters.webp" lang="Latex" >}}
+{{< double-view src="latex-reserved-characters.webp" lang="Latex" >}}
 These are two dollar signs: \$\$
 
 This is a math environment: $H_{2}O$
@@ -47,7 +47,7 @@ This is a math environment: $H_{2}O$
 
 Commands eat up *all* the white space right after it. To prevent this, add an empty required argument after it with empty braces. Alternatively, you can use the empty `\>` command.
 
-{{< double-view src="LatexWhiteSpaceAfterCommands.webp" lang="Latex" >}}
+{{< double-view src="latex-white-space-after-commands.webp" lang="Latex" >}}
 Isn't \LaTeX cool? Isn't \LaTeX{} cool? Yes \> \> \> it is!
 {{< /double-view >}}
 

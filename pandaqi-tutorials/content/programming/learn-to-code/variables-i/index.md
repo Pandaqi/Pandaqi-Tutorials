@@ -17,7 +17,7 @@ So you trap the butterfly inside a box, a jar, something. And you put a label on
 
 That's what a variable is. A label for some data you collected, so you don't forget.
 
-![Visualization of the idea of saving information inside jars with labels = variables.](variable_jar_analogy.webp)
+![Visualization of the idea of saving information inside jars with labels = variables.](variable-jar-analogy.webp)
 
 Why "variable"? Why not "data container"? Firstly, because that sounds horrible 😉; Secondly, because you can also _change_ it as you go. The data can _vary_. Pretty useful, seeing that coding is just changing data. 
 

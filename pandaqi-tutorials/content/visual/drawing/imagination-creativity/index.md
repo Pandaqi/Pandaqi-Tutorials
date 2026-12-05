@@ -62,7 +62,7 @@ Nevertheless, two general types of handwriting are useful to develop.
 -   **Free Handwriting:** Loose, fast and intuitive. When you quickly want to sketch something, for example, you use this free handwriting. In a few swift strokes, try to capture the overall action of your subject rather than correct proportions or accurate details. Drawing freely often is a good way to get a large scene on paper very quickly, or to sketch the idea or feeling of what you want to achieve.
 -   **Controlled Handwriting:** On the other end, there's very controlled drawing. Used when working on small areas, carefully and patiently refining the lines and rendering the tones of your subject. Controlled handwriting is evaluated and changed frequently, as to make sure every detail, proportion and shade is perfect.
 
-![Example of the different handwritings.](DrawingDifferentHandwritings.webp)
+![Example of the different handwritings.](drawing-different-handwritings.webp)
 
 In general, any drawing is a combination of these two handwritings. Although they are both concerned with lines and shades in the same way, you'll find them to be very different as you apply them. You'll see that most drawings need some parts drawn freely (such as textures or gestures), and some parts drawn controlled, for the best effect. 
 

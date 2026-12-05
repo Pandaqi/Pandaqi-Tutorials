@@ -8,7 +8,7 @@ Forks are the simplest method for placing a double attack. A fork is nothing mor
 
 Therefore, being forked by your opponent is something you can (and should) see coming. Losing a piece to a fork is regarded almost as bad as losing a piece because you were careless. You can use this to your advantage: even the *threat* of a fork will force most opponents to do moves they don't want to do.
 
-![Example of a fork in chess.](ChessFork.webp)
+![Example of a fork in chess.](chess-fork.webp)
 
 ## How do I do it?
 

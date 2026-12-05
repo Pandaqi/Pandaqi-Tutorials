@@ -23,7 +23,7 @@ It's fine to keep them as simple as that: "nervous merchant in colorful clothes"
 Well, anywhere! 
 
 * Ask a generator to create random properties for you. (You can use my writing tool for that. It appears regularly in all writing courses, and also below this list.)
-* Base them on real-life. (More on that in the chapter [Should I base characters on real people?](../should-i-base-characters-on-real-people).)
+* Base them on real-life. (More on that in the chapter [Should I base characters on real people?](../basing-on-real-people).)
 * Seek reference images (or perhaps books) and stitch together the most interesting parts
 * Fantasize about what traits or abilities you'd like to have, then make them "real" in your story.
 
@@ -63,7 +63,7 @@ Okay, this is a very general definition. You can see it in my example above: my 
 Let's dive deeper. Let's break each of our two elements (purpose and empathy) into two.
 
 * **Empathy** (empathy I): as discussed. A magic system is only as interesting as the people using it. A fight scene is only worthwhile if the reader cares about those fighting. (Discussed further in the [Empathy](../empathy) chapter.)
-* **Audience Interest** (empathy II): the character wants something, that's a given. But there's a second step: show the audience that what the character wants is interesting to _them_. A kid's story about some grown-up who wants to earn more money to save for retirement is unlikely to work. To prevent the story being over immediately, also present a clear reason why they can't have what they want. (This leads into [Flaws, Handicaps and Limitations](../flaws-handicaps-limitations), a later chapter.)
+* **Audience Interest** (empathy II): the character wants something, that's a given. But there's a second step: show the audience that what the character wants is interesting to _them_. A kid's story about some grown-up who wants to earn more money to save for retirement is unlikely to work. To prevent the story being over immediately, also present a clear reason why they can't have what they want. (This leads into [Flaws, Handicaps and Limitations](../flaws-limitations-and-handicaps), a later chapter.)
 * **Plot Connection** (purpose I): impose the plot on the character in such a way that they cannot ignore it. They _must_ act, and they _will_ collide with other characters, and they want something _so bad_ that the plot cannot help but happen. (Discussed further in the [Purpose](../purpose) chapter.)
 * **Progress** (purpose II): how is the character going to _change_ and _develop_? Dangle a flaw or possible journey in front of the reader. (Discussed further in the [Arcs & Growth](../arcs-and-growth) chapter.)
 

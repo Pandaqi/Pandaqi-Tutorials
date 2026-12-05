@@ -10,11 +10,11 @@ Balance simply means that no area of the design overpowers other areas---or, at 
 
 ## The Purpose of Balance
 
-The purpose of balance is to create a design that feels stable, coherent, and lively. People have a strong sense of weight and balance, as seen in the [Mass](../design-properties/mass/) chapter. They will immediately notice when something feels off. 
+The purpose of balance is to create a design that feels stable, coherent, and lively. People have a strong sense of weight and balance, as seen in the [Mass](../../design-properties/mass/) chapter. They will immediately notice when something feels off. 
 
 When a design is not balanced, attention is pulled away from its message. People will be focused on other things instead, or on only one particular aspect of the design.
 
-![Overview of balance in design.](DesignBalanceOverview.webp)
+![Overview of balance in design.](design-balance-overview.webp)
 
 ## How to Achieve Balance
 
@@ -28,7 +28,7 @@ Symmetry is inherently stable and perhaps the strongest form of balance. But asy
 
 As mentioned in the [Figure-Ground](../figure-ground/) chapter, when figure and ground are balanced (instead of figure taking all the attention), the slight ambiguity between background and foreground adds surprise and visual interestingness.
 
-![Examples of balance in design](DesignBalanceExamples.webp)
+![Examples of balance in design](design-balance-examples.webp)
 
 Of course, this is quite a subjective principle. The same way that some people might find a dish too spicy, while others might find it actually lacks spice, even though they're talking about the same dish!
 

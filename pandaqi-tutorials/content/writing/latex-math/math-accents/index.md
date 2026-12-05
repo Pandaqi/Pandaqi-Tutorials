@@ -36,7 +36,7 @@ They can be used on multiple characters, but might need their _wide counterpart_
 
 These can also be composed/nested. Using multiple after each other will keep adding them on top of one another. Not necessarily recommended, though 😉
 
-{{< double-view src="LatexMathAccentsOne" lang="Latex" >}}
+{{< double-view src="latex-math-accents-one" lang="Latex" >}}
 \begin{gather*}
     \vec{x} - \overrightarrow{xyz} - \overleftarrow{xyz} \\
     \hat{x} - \widehat{xyz} \\
@@ -62,7 +62,7 @@ These are somewhat like accents, but have no wide counterpart. Stacking ability 
 | `\overline{}`    | Adds a line above it |
 | `\underline{}`   | Adds a line underneath it |
 
-{{< double-view src="LatexMathAccentsTwo" lang="Latex" >}}
+{{< double-view src="latex-math-accents-two" lang="Latex" >}}
 \usepackage{cancel}
 
 \begin{document}
@@ -81,7 +81,7 @@ These accept two arguments of arbitrary length, and place the text from one of t
 | `\overset{arg1}{arg2}`       | Places *arg1* above *arg2* |
 | `\underset{arg1}{arg2}`      | Places *arg1* below *arg2* |
 
-{{< double-view src="LatexMathAccentsThree" lang="Latex" >}}
+{{< double-view src="latex-math-accents-three" lang="Latex" >}}
 \begin{gather*}
     \overbrace{a + \ldots + a}^{n \times a} \
     \underbrace{a + \ldots + a}_{n \times a} \

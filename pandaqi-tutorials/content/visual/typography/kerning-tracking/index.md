@@ -30,7 +30,7 @@ Some combinations of letters leave too much space between them. On the other han
 
 This is solved by **kerning**. When you kern, you set an alternative spacing between _specific_ letter combinations. Every good font has it---and you should use it. (Some software or systems can turn this off. Be mindful of that.)
 
-![Example of bad letter combinations and how to solve with kerning.](TypographyKerning.webp)
+![Example of bad letter combinations and how to solve with kerning.](typography-kerning.webp)
 
 The results of such a kerning process are saved in a kerning table, included within the font. This kerning table will be created by the typographer and enabled by default. 
 
@@ -46,7 +46,7 @@ On top of kerning, you can set the amount of space between *every* pair of lette
 
 By default, a letterform will be saved inside a font with a sliver of space around it, which we call the *set width*. A tracking value of 0 should prevent your letters from touching each other, but only just.
 
-![Example of tracking ( = letter spacing) fonts.](TypographyTracking.webp)
+![Example of tracking ( = letter spacing) fonts.](typography-tracking.webp)
 
 By increasing the value, you add more room to breathe, but you also run the risk of letters becoming too individual and unconnected. It becomes difficult to comprehend words. The smaller the type, the more space is needed. Only big, robust headlines can support closely spaced letters
 
@@ -64,7 +64,7 @@ Some letterforms clash _so hard_ there is no benefit to be gained from kerning. 
 
 In those cases, **ligatures** come to the rescue.
 
-![Example of common ligatures in fonts.](TypographyLigatures.webp)
+![Example of common ligatures in fonts.](typography-ligatures.webp)
 
 A ligature is a combination of two clashing letters, turned into a single symbol that doesn't clash. 
 

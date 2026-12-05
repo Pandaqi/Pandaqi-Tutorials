@@ -8,7 +8,7 @@ Below is an image showing which frequencies instruments use, or what general sou
 
 ## EQ Cheat Sheet
 
-![A full chart showing the frequencies related with different instruments or sounds](frequency_eq_chart.webp)
+![A full chart showing the frequencies related with different instruments or sounds](frequency-eq-chart.webp)
 
 ## The (Important) EQ Bands
 

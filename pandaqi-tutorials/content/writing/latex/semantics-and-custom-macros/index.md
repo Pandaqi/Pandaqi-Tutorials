@@ -34,7 +34,7 @@ Like with deep nesting: if your macro needs that many arguments ... ya gotta rec
 
 Only the first one can be optional. If it isn't present---which is possible, because it's optional---the *default* value will be used. Within the *definition*, you can use `#<number>` to refer to the arguments.
 
-{{< double-view src="LatexNewCommands.webp" lang="Latex" >}}
+{{< double-view src="latex-new-commands.webp" lang="Latex" >}}
 % Defining our own counter
 \newcounter{myromancounter}
 \setcounter{myromancounter}{1}
@@ -55,7 +55,7 @@ Of course, new commands must carry a name that's not already in use. If you want
 \renewcommand{\name}[numArg][default]{definition}
 {{< /highlight >}}
 
-{{< double-view src="LatexNewCommands.webp" lang="Latex" >}}
+{{< double-view src="latex-new-commands.webp" lang="Latex" >}}
 % We renew the existing section counter to one with Roman numerals
 \renewcommand{\thesection}{\Roman{section}}
 
@@ -79,7 +79,7 @@ The syntax for creating a new environment is:
 
 *Before* defines the commands to be executed right before the environment starts. *After* the commands to be executed right after the environment has wrapped up.
 
-{{< double-view src="LatexNewEnvironments.webp" lang="Latex" >}}
+{{< double-view src="latex-new-environments.webp" lang="Latex" >}}
 \newenvironment{noIndent}
     {\noindent}
     {\}
@@ -95,7 +95,7 @@ A paragraph!
 
 It's possible to also declare new commands within such a new environment declaration, which will only be available within that environment. Nothing changes, except for the fact that you need to access arguments with `##<number>`.
 
-{{< double-view src="LatexCommandsWithinEnvironments.webp" lang="Latex" >}}
+{{< double-view src="latex-commands-within-environments.webp" lang="Latex" >}}
 \newenvironment{noIndent}
     {\noindent 
         \newcommand{\boldText}[1]

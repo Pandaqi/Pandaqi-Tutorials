@@ -16,7 +16,7 @@ Conversely, a knight always alternates between *light* and *dark* squares. If he
 
 Because of this close relationships between pieces and the colour of the their squares, you can use this information for simple tactics.
 
-![Overivew of the light-dark square tactic.](ChessLightDarkSquareTactic.webp)
+![Overivew of the light-dark square tactic.](chess-light-dark-square-tactic.webp)
 
 ## Defensive
 

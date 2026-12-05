@@ -32,7 +32,7 @@ But it's also obviously influenced by the *line length* ( = number of characters
 
 If the measure is too long, people lose track of where they are. They don't get enough pauses when reading. If the measure is too short, lines and words feel unconnected and text blocks become way too long (vertically).
 
-![Example of good and bad line width for block of text.](TypographyMeasure.webp)
+![Example of good and bad line width for block of text.](typography-measure.webp)
 
 In general, a line length of about **45&ndash;75 characters** is recommended. A length of **66 characters** is often seen as ideal. Some exceptions ...
 
@@ -49,7 +49,7 @@ All these estimates are given for when you use the regular amount of word spacin
 
 Not all software allows this easily. But it's an easy operation to fake: simply increase the whitespace around the empty "space" character. Because words are seperated by spaces, this should change word spacing in general.
 
-![Example of using word spacing to modify measure](TypographyWordSpacing.webp)
+![Example of using word spacing to modify measure](typography-word-spacing.webp)
 
 As a rule of thumb, many designers use the width of the lowercase letter **i** as the word spacing. This is, however, only useful for short pieces of text. 
 
@@ -74,7 +74,7 @@ This is harder to balance, because letters have those _descenders_ and _ascender
 
 Therefore, the leading is usually not simply the maximum height of its letters ("100%"), but also includes some extra white space.
 
-![Example of good and bad leading / line-height.](TypographyLeading.webp)
+![Example of good and bad leading / line-height.](typography-leading.webp)
 
 In most layouts, leading is slightly greater than cap height. This means setting it to the type size plus **1&ndash;4 points**. In percentages, this means setting it to **120%&ndash;150%** of the regular body text size.
 
@@ -104,7 +104,7 @@ For this, *hyphenation* was invented. Split words at syllables and add a hyphen 
 
 Any proper text editing/layout software will hyphenate by default and do it well. Nevertheless, it's good to learn some general rules and get an intuition _why_ some things work that way. Mostly so that you can tinker with it and _break_ the rules when you know that's a better option.
 
-![Example of hyphenated (non-justified) text versus regular text](TypographyHyphenation.webp)
+![Example of hyphenated (non-justified) text versus regular text](typography-hyphenation.webp)
 
 Here are some guidelines on hyphenation:
 

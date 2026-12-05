@@ -21,7 +21,7 @@ That's why this course is rather short and does not do these practical challenge
 
 If you haven't already, I suggest reading the [Storytelling](../../storytelling/) course first. Setting cannot stand on its own. It's impossible to explain my best tips for setting _without_ also dealing with plot or character. The image below shows how stories are an intersection of those three parts.
 
-![Visualization of the three elements of storytelling: Plot, Character and Setting](three_elements_of_story.webp)
+![Visualization of the three elements of storytelling: Plot, Character and Setting](three-elements-of-story.webp)
 
 That's why I wrote that practical course that covers the basics of all elements at the same time. Courses such as this one, focusing on _one_ aspect of stories, are bonus tips and challenges once you're done with Storytelling. The Storytelling course already links to this one (for further reading) whenever applicable!
 

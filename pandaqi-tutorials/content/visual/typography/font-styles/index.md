@@ -5,14 +5,14 @@ weight: 7
 quiz:
   - type: images
     images:
-    - "img://thin_weight.webp"
-    - "img://thick_weight.webp"
+    - "img://thin-weight.webp"
+    - "img://thick-weight.webp"
     - "img://regular.webp"
     - "img://condensed.webp"
     - "img://wide.webp"
     - "img://italic.webp"
     - "img://rounded.webp"
-    - "img://small_caps.webp"
+    - "img://small-caps.webp"
     options:
     - a thin weight
     - a thick (or bold) weight
@@ -41,7 +41,7 @@ Each of these can be applied in different degrees. The regular font will usually
 
 ## Heavy versus Light
 
-![Example of font in light, regular and heavy style.](TypographyStylesLightHeavy.webp)
+![Example of font in light, regular and heavy style.](typography-styles-light-heavy.webp)
 
 A font is called *heavy* if its strokes are thicker than the regular version. When a font is only marginally thicker, it's called *semibold*. When a font is quite a bit heavier, it's called *bold*. A font that is extremely heavy is called *extrabold* or even *black*.
 
@@ -64,7 +64,7 @@ When to use this?
 
 ## Condensed versus Wide
 
-![Example of font in condensed, regular and wide style.](TypographyStylesCondensedWide.webp)
+![Example of font in condensed, regular and wide style.](typography-styles-condensed-wide.webp)
 
 Instead of only changing strokes, it's also possible to change dimensions. A font is *condensed* if its letters are stretched more than normal in the vertical axis ( = higher, less wide). A font is *wide* if the opposite is true ( = wider, less high).
 
@@ -76,7 +76,7 @@ The wide variant is less common. You mostly find it in _title screens_ or _catch
 
 ## Upright versus Slanted
 
-![Example of roman versus italic font style.](TypographyStylesRomanSlanted.webp)
+![Example of roman versus italic font style.](typography-styles-roman-slanted.webp)
 
 The default form of letters is (nearly) upright, which we call *roman*. If the letters in a font are slanted, which means they have a much more diagonal stress, we call them *italic*. 
 
@@ -86,7 +86,7 @@ You can write longer paragraphs or text blocks fully in italics. I wouldn't reco
 
 ## Blocky versus Round
 
-![Example of blocky/geometrical versus round/soft style.](TypographyStylesBlockyRounded.webp)
+![Example of blocky/geometrical versus round/soft style.](typography-styles-blocky-rounded.webp)
 
 A blocky font removes serifs and curves, and replaces them with geometric box-like shapes. 
 
@@ -105,7 +105,7 @@ The header font for this website is _Dosis_, a rounded font. I use the _black_ v
 
 ## Uppercase versus Lowercase
 
-![Example of using uppercase and lowercase well, within the same font style.](TypographyStylesCase.webp)
+![Example of using uppercase and lowercase well, within the same font style.](typography-styles-case.webp)
 
 Though technically not a style, the difference between using only uppercase or only lowercase letters can be used to your advantage.
 
@@ -119,7 +119,7 @@ If you want to do something similar within body text, use the *small caps* I exp
 
 The styles I described above should be *separate font files*. On the computer, when you want a typeface bold or italic, it will look for the corresponding font file. If it can't find it, however, it will thicken or slant the letters following a standard algorithm. Don't let this happen to you.
 
-![Example of faked---computer simulated---font styles.](TypographyStylesFake.webp)
+![Example of faked---computer simulated---font styles.](typography-styles-fake.webp)
 
 > **Type Error:** Never, ever, distort type or use fake variations.
 

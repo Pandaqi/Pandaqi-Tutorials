@@ -25,7 +25,7 @@ They are typically seen as figure, and not ground, which allows them to get more
 
 This makes them seem like the ideal candidate for every design. But symmetrical designs are also often static, stationary, formal, or even dull, due to how predictable they are.
 
-![Overview of symmetry in design.](DesignSymmetryOverview.webp)
+![Overview of symmetry in design.](design-symmetry-overview.webp)
 
 ## Types of Symmetry
 
@@ -35,7 +35,7 @@ Three types of symmetry can be distinguished:
 -   **Rotation:** Rotating elements around a common centre point. Again, this can be the centre of the element itself, or some point way outside of it. Any angle and frequency can be used, but regular intervals and a medium angle often work best. Small angles would seem like you made a mistake, while irregular intervals destroys the symmetry.
 -   **Translation:** Locating an equivalent element at another position within the design. A symmetry occurs between two elements, but it's not a reflection, because both elements are oriented the same way.
 
-![The different types of symmetry.](DesignSymmetryTypes.webp)
+![The different types of symmetry.](design-symmetry-types.webp)
 
 Regular reflection or translation is more _formal_ and ordinary. Reflection along diagonals and rotation are more _playful_ and adventurous.
 
@@ -61,7 +61,7 @@ Now asymmetry seems like the best thing to do with any design, doesn't it? But t
 
 An asymmetrical composition is easily *not* balanced, and the result is jarring and disorienting. That's why it's recommended to start with a little symmetry (such as a grid) and then transform parts of the design to asymmetry.
 
-![Example of asymmetric balance in design.](DesignSymmetryAsymmetry.webp)
+![Example of asymmetric balance in design.](design-symmetry-asymmetry.webp)
 
 Think of it this way: nature mostly consists of symmetry, but there's also something called "handedness". We, humans, have symmetrical bodies, yet strongly prefer using one hand over the other. Symmetry makes everyone a little beautiful, handedness makes everyone a little special and unique.
 
@@ -75,12 +75,12 @@ You could assign a high value to a red element (a bright warm colour), for examp
 
 Similarly, you could assign higher values to sharp shapes than to organic shapes, as the first attracts attention more. Again, contrast is key here.
 
-![Determining symmetry through literally balancing scales.](DesignSymmetryBalancingScales.webp)
+![Determining symmetry through literally balancing scales.](design-symmetry-balancing-scales.webp)
 
 To clarify the concept, let me introduce an effective and popular compositional principle that relies on asymmetry: the **rule of thirds**.
 
 Divide your area into 9 equal blocks, by drawing three horizontal and three vertical lines. You essentially get 4 intersections around the centre. If you place your dominant element on one of these intersections, you can balance it out by placing contrasting elements (*counterpoints*) at the opposite intersection.
 
-![Easy asymmetric balance through rule of thirds.](DesignSymmetryRuleOfThirds.webp)
+![Easy asymmetric balance through rule of thirds.](design-symmetry-rule-of-thirds.webp)
 
 Of course, this only works if your dominant element isn't too big or strong. If that's the case, centre it and go for more symmetry.

@@ -128,7 +128,7 @@ You'll need decent speakers for this, connected to your audio interface. Create 
 
 Finally, _flip the phase_ on one of the speakers. This is usually an easy button (or standard plugin) in your DAW. 
 
-![Visual of the triangle phase trick. Why it works exactly is explained next chapter.](monitoring_triangle_phase_trick.webp)
+![Visual of the triangle phase trick. Why it works exactly is explained next chapter.](monitoring-triangle-phase-trick.webp)
 
 Now just play your backing track through those speakers. Sing over it, record it.
 

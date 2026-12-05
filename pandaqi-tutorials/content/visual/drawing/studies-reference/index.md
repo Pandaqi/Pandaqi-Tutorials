@@ -26,7 +26,7 @@ While starting out as an artist, this can be a good way to get a feeling for the
 
 Look at photographs for inspiration. To remind yourself what something looks like. To solve some technical problems (with for example shading or perspective). To see which specific shapes combine to form something like an eye or a foot. Don't trace or copy anythin directly.
 
-![Example of drawing something new using a few references.](DrawingReferenceBoard.webp)
+![Example of drawing something new using a few references.](drawing-reference-board.webp)
 
 ## "Steal like an Artist"
 
@@ -56,10 +56,10 @@ This knowledge is obviously useful if you want to draw this thing later (for rea
 
 But the real benefit is that you start to *see* the world in a way that allows you to draw it. Most visual ideas have general truths to them, whatever the style. And the more general truths you know, the more you can extend them to drawing anything from imagination. These can be simple yet extremely useful findings, such that hair always has pointy ends.
 
-![Example of a regular study on a rose.](DrawingReferenceStudy.webp)
+![Example of a regular study on a rose.](drawing-reference-study.webp)
 
 Another method is something called a *tiny study*. Look at a reference and copy it---but in a much smaller frame. This forces you to identify the main shapes, colours and composition in your reference. It also speeds up the study of large landscapes.
 
-![Example of a tiny study on a simple landscape.](DrawingReferenceTinyStudy.webp)
+![Example of a tiny study on a simple landscape.](drawing-reference-tiny-study.webp)
 
 Whenever you don't know what to do anymore with your project, do a study or two. Next chapters will look at more ways to acquire the right mind-set that allows you to draw anything you think of. And how to not get stuck in a project.

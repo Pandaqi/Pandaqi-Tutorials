@@ -28,7 +28,7 @@ Two fonts is the maximum. If you _really_ need to, you can go for three fonts, b
 
 A good example are my Wildebyte books. The main font for it (Megrim) is very nice ... but too thin for the cover. Using it made the title just completely unreadable. So I had to design my own "thick" version of it and use that.
 
-![Yes, the title itself also changed, because the first title was just a placeholder to test the covers.](book_cover_font_thickness.webp)
+![Yes, the title itself also changed, because the first title was just a placeholder to test the covers.](book-cover-font-thickness.webp)
 
 Obviously, most of the time you just want to find a thick font that already exists. No need to learn how font design works just for a book cover!
 
@@ -52,7 +52,7 @@ When in doubt, go for _contrast_ and _legibility_. It's tempting to use loads of
 
 Check the image below. Good typography (legible, distinct, contrast) and a strong color scheme (recognizable, bright, not-clashing) are better than overcomplicating and trying too much.
 
-![](book_covers_minimalist.webp)
+![](book-covers-minimalist.webp)
 
 ### Illustration
 
@@ -79,7 +79,7 @@ The beauty of a pattern is that ...
 
 Playing with the pattern, and perhaps adding some variation, can create a very nice texture for the book cover. You won't even need an actual illustration.
 
-![Please remember these are all early versions of these covers, as I still work on them.](book_cover_texture_pattern.webp)
+![Please remember these are all early versions of these covers, as I still work on them.](book-cover-texture-pattern.webp)
 
 ## Mistake: the default settings
 
@@ -105,7 +105,7 @@ As such, how do you fix this?
 
 In every design, there should be _one_ thing that clearly draws the eye and gets the spotlight. One element that stands out and does something unpredictable. Those simple tweaks already improve your designs a lot.
 
-![No, this isn't a real book by me, just a quick example.](book_cover_dont_be_bland.webp)
+![No, this isn't a real book by me, just a quick example.](book-cover-dont-be-bland.webp)
 
 ## Mistake: doing too much
 
@@ -182,7 +182,7 @@ Say you have planned a fantasy series of 5 books. Within your fantasy world, the
 It can be as simple as this. Simple illustrations, simple iconography, obvious color choices. That is enough---doing more increases the likelihood of screwing it up.
 {{% /example %}}
 
-![Another reminder that these are not the finished covers.](book_cover_series_approach.webp)
+![Another reminder that these are not the finished covers.](book-cover-series-approach.webp)
 
 ## Conclusion
 

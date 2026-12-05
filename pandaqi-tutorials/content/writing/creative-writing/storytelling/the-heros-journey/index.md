@@ -18,7 +18,7 @@ A Disney Executive (Vogler) simplified it and made the names more generic, which
 
 It's still rooted in fantasy and adventure stories. That's fine, as it is both a fun and easy way to understand the structure. But know that it can apply to any story.
 
-![Visualization of the simplified (modernized) Hero's Journey, with 12 steps.](the_heros_journey_simple.webp)
+![Visualization of the simplified (modernized) Hero's Journey, with 12 steps.](the-heros-journey-simple.webp)
 
 These are the 12 steps of the "clock".
 
@@ -71,4 +71,4 @@ Below is a graphic showing the original monomyth, with more steps with more comp
 Some versions of this journey (or other story circles) go in the opposite direction (counter clockwise). I do not know why and I find this endlessly confusing. Just keep this in mind if you ever research more narrative structures at other sources.
 {{% /remark %}}
 
-![Visualization of the original (heavily myth-inspired) Hero's Journey, with 17 steps.](the_heros_journey_original.webp)
+![Visualization of the original (heavily myth-inspired) Hero's Journey, with 17 steps.](the-heros-journey-original.webp)
