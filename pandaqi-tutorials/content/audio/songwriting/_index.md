@@ -6,7 +6,7 @@ type: "course"
 
 This guide is about _writing_ music. It's a general guide. You can write pop songs with it, but also perhaps film scores or songs for musical theatre.
 
-I'm a professional musician under the name [Tiamo el Troubadour](https://eltroubadour.com). 
+I'm a professional musician under the name [Tiamo el Troubadour](https://music.tiamopastoor.com). 
 
 Frankly, music _mixing_ is my weak spot. You'll hear that, if you have any critical ear for music.
 

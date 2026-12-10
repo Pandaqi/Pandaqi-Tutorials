@@ -1,0 +1,118 @@
+@use "critical-modules/globals" as g;
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75em;
+}
+
+.search-input {
+    flex: 1 1 18rem;
+    min-width: 0;
+    padding: 0.75em 1em;
+    border-radius: 0.5em;
+    font-family: g.$body-font;
+    font-size: 1em;
+
+    @include g.themed() {
+        border: 2px solid g.t("header-footer-border-color");
+        background-color: g.t("transparent-bg-light");
+        color: g.t("def-font-color");
+    }
+}
+
+.search-input::placeholder {
+    opacity: 0.7;
+}
+
+.search-submit,
+.search-more {
+    padding: 0.75em 1.25em;
+    border: 0;
+    border-radius: 0.5em;
+    font-family: g.$header-font;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: filter g.$def-trans, transform g.$def-trans;
+
+    @include g.themed() {
+        background-color: g.t("header-footer-bg-color");
+        color: g.t("header-footer-text-color");
+    }
+}
+
+.search-submit:hover,
+.search-more:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+.search-status {
+    min-height: 1.5em;
+    margin: 1.5em 0 0;
+    font-style: italic;
+    text-align: center;
+}
+
+.search-results {
+    display: grid;
+    gap: 1.25em;
+    margin: 1.5em 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.search-result-title {
+    margin: 0 0 0.35em;
+    font-size: 1.6em;
+}
+
+.search-result-card {
+    padding: 1.1em 1.25em;
+    border-radius: 0.75em;
+
+    @include g.themed() {
+        background-color: g.t("transparent-bg-light");
+    }
+}
+
+.search-result-meta {
+    margin: 0 0 0.5em;
+    font-size: 0.8em;
+    font-style: italic;
+    opacity: 0.75;
+}
+
+.search-result-excerpt {
+    margin: 0;
+}
+
+.search-result mark {
+    padding: 0 0.12em;
+    border-radius: 0.15em;
+
+    @include g.themed() {
+        background-color: g.t("header-footer-bg-color");
+        color: g.t("header-footer-text-color");
+    }
+}
+
+.search-more {
+    display: block;
+    margin: 2em auto 0;
+}
+
+.search-more[hidden] {
+    display: none;
+}

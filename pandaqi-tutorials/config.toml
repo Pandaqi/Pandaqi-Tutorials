@@ -1,5 +1,5 @@
 baseURL = 'https://tutorials.pandaqi.com/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Pandaqi Tutorials'
 description = 'Tutorials about anything and everything'
 author = "Pandaqi"
@@ -44,6 +44,15 @@ enableRobotsTXT = true
     lineNumbersInTable = false
     tabWidth = 4
     noClasses = false
+
+[search]
+    enable = true
+
+    [[search.includes]]
+        kind = 'page'
+
+    [[search.excludes]]
+        path = '/search/**'
 
 [module]
     # A user mount for a component replaces that component's default mount, so the default `assets`

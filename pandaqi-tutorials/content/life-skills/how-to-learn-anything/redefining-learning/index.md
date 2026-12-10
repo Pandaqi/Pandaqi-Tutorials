@@ -37,7 +37,7 @@ No, this is not what learning is. At best, it's forced labor to put useless fact
 Forget all this.
 
 {{% remark %}}
-I wrote a Dutch book that is more in-depth. It's aimed at kids and young adults still in school. It explains what parts of the education system are great and which are terrible. Then it gives practical tips to turn those around and make school fun and useful. Read more about it on my portfolio: [Het Boek tegen School](https://rodepanda.com/en/writing/non-fiction/the-book-against-school/)
+I wrote a Dutch book that is more in-depth. It's aimed at kids and young adults still in school. It explains what parts of the education system are great and which are terrible. Then it gives practical tips to turn those around and make school fun and useful. Read more about it on my portfolio: [Het Boek tegen School](https://portfolio.tiamopastoor.com/en/writing/non-fiction/the-book-against-school/)
 {{% /remark %}}
 
 ## Learning styles

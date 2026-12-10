@@ -11,4 +11,4 @@ The fact that this leads to _getting (professional) work done_ is a nice side ef
 
 And yes, I know you don't have much time, so I write as simple and to-the-point as possible.
 
-You can see these techniques in action by visiting my [portfolio](https://rodepanda.com). That's quite a lot of finished projects for such a short time, isn't it? 😉
+You can see these techniques in action by visiting my [online store](https://thewaywardmelody.com). That's quite a lot of finished projects for such a short time, isn't it? 😉

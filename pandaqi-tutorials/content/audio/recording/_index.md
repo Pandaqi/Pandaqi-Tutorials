@@ -12,6 +12,6 @@ We'll talk about placement, different microphones, gain staging, and many more f
 * [Songwriting](../../audio/songwriting/)
 * [Mixing](../../audio/music-mixing/)
 
-I'm a professional musician under the name [Tiamo el Troubadour](https://eltroubadour.com). 
+I'm a professional musician under the name [Tiamo el Troubadour](https://music.tiamopastoor.com). 
 
 I'm _far_ from perfect and have lots to learn. You'll hear that. But that's why I wrote this guide: to write down my lessons and obstacles as I recorded track after track. To help anybody else on this difficult---but hopefully rewarding---path!

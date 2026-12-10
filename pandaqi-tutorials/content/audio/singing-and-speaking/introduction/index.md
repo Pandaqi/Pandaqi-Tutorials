@@ -23,7 +23,7 @@ These lessons come from years of experience. No, I am not a voice teacher. Quite
 
 In this guide, I merely want to tell you what I learned. What worked, what didn't, and _why_. (Be prepared for anecdotes!)
 
-My music is on streaming services under the name [Tiamo el Troubadour](https://eltroubadour.com). But as I said: the quality of the vocal ... varies. This made me hesitant. How could I ever write a guide on singing when _I_ can't sing like the best of the best? What hypocrisy is this?
+My music is on streaming services under the name [Tiamo el Troubadour](https://music.tiamopastoor.com). But as I said: the quality of the vocal ... varies. This made me hesitant. How could I ever write a guide on singing when _I_ can't sing like the best of the best? What hypocrisy is this?
 
 In the end, though, the best teachers usually aren't the best in their field. I've studied the voice more than enough to give some useful tips to anyone. Hopefully I can prove that to you!
 

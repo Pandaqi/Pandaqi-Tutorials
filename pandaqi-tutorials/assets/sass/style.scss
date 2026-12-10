@@ -16,6 +16,7 @@
 @use "modules/pagination";
 @use "modules/data-transformation";
 @use "modules/pq-widget-tokens";
+@use "modules/search";
 
 /* Respect the visitor's reduced-motion preference across the whole site. */
 @media (prefers-reduced-motion: reduce) {

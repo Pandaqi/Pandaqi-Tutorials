@@ -6,6 +6,9 @@
         <li>
             {{ partial "button.html" (dict "context" . "href" $home_url "content" "Home" "addIcon" true)}}
         </li>
+        <li>
+            {{ partial "button.html" (dict "context" . "href" ("search/" | relURL) "content" "Search")}}
+        </li>
 
         {{ range . }}
         <li>

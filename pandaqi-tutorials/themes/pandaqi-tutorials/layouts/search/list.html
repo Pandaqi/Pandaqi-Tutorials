@@ -1,0 +1,46 @@
+{{ define "main" }}
+	<main class="padding search-page">
+		<header class="overview-text center-block padding">
+			<h1>{{ .Title }}</h1>
+			<div>
+				{{ .Content }}
+			</div>
+		</header>
+
+		<div class="center-block">
+			{{ with site.SearchClient }}
+				{{ $client := . }}
+				{{ if not hugo.IsDevelopment }}{{ $client = $client | minify | fingerprint }}{{ end }}
+				<div data-search-page
+					data-search-client="{{ $client.RelPermalink }}"
+					data-page-size="10"
+					data-label-loading="Searching…"
+					data-label-result="result for"
+					data-label-results="results for"
+					data-label-none="No results found. Try a shorter or different word."
+					data-label-unavailable="Search is unavailable right now.">
+					<form class="search-form" role="search" data-search-form>
+						<label class="visually-hidden" for="search-input">Search the tutorials</label>
+						<input class="search-input" id="search-input" name="q" type="search"
+							placeholder="Type a word, title, or phrase…" autocomplete="off" spellcheck="false"
+							data-search-input>
+						<button class="search-submit" type="submit">Search</button>
+					</form>
+
+					<p class="search-status" role="status" aria-live="polite" data-search-status></p>
+					<ol class="search-results" data-search-results></ol>
+					<button class="search-more" type="button" data-search-more hidden>Load more results</button>
+
+					<noscript>
+						<p>Search needs JavaScript. You can still browse all <a href="{{ site.Home.RelPermalink }}#all-courses">courses</a>.</p>
+					</noscript>
+				</div>
+			{{ end }}
+		</div>
+	</main>
+
+	{{ with resources.Get "js/search.js" }}
+		{{ $js := . | js.Build (dict "minify" true "target" "es2020") | fingerprint }}
+		<script src="{{ $js.RelPermalink }}" defer></script>
+	{{ end }}
+{{ end }}

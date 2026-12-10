@@ -20,8 +20,8 @@ Below are links to all my other projects. I hope they give you joy. And I hope y
 
 * [Tiamo Pastoor | Books & Writing](https://tiamopastoor.com)
 * [Pandaqi | Games](https://pandaqi.com)
-* [Tiamo, El Troubadour | Music](https://eltroubadour.com)
-* [Rode Panda | Portfolio](https://rodepanda.com)
+* [Tiamo, El Troubadour | Music](https://music.tiamopastoor.com)
+* [Rode Panda | Portfolio](https://portfolio.tiamopastoor.com)
 
 My work spans four major areas: **writing, design, games/programming,** and **music**. I taught myself all of that. I even skipped third grade because I could already read---thank you, Harry Potter books lying around!---when we were supposed to _start learning how to read_.
 

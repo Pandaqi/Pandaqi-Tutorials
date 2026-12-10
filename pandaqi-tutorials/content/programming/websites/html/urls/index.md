@@ -53,7 +53,7 @@ Otherwise, it defaults to **relative**.
 
 Whenever I've shown you a panda image, in this course, I've used a relative link. That panda image is saved in the same folder as the article. So instead of having to type the _whole URL_, I can just use a simple relative link.
 
-But if I wanted to point you towards my portfolio website, for example, I'd use the full address: `https://rodepanda.com` That's an absolute link.
+But if I wanted to point you towards my online store, for example, I'd use the full address: `https://thewaywardmelody.com` That's an absolute link.
 
 {{< playful-code lang="html" >}}
 <!-- A relative link; it finds the image in the same folder -->

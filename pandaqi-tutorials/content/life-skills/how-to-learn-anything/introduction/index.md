@@ -29,6 +29,6 @@ In a few chapters, I will also give the practical implementation of the concepts
 
 The rest of this guide expands on all these topics. It provides simple habits and explains why they work, optionally with an example or personal anecdote.
 
-If you want some proof that these techniques work, visit my [portfolio](https://rodepanda.com). I work in four completely different fields, self-taught. As I write this, I am only 25 and have reached some success in each field. That's no "proof", of course, but maybe it inspires or convinces :)
+If you want some proof that these techniques work, visit my [portfolio](https://portfolio.tiamopastoor.com). I work in four completely different fields, self-taught. As I write this, I am only 25 and have reached some success in each field. That's no "proof", of course, but maybe it inspires or convinces :)
 
 Let's start!
