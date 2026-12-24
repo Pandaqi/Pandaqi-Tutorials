@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="100%" height="100%" viewBox="0 0 256 256" version="1.1" xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="rotate(-12 128 128)">
+        <path d="M60.4,112.6C57.8,84.6 78.4,60.2 106.2,56.4C134.6,52.5 160.6,71.9 165.6,99.8C170.6,127.9 151.9,154.4 124.2,160.1C96.3,165.8 69.2,147.7 62.1,120.4C60.9,115.9 60.3,114.2 60.4,112.6Z" style="fill:rgb(178,225,229);stroke:rgb(52,37,0);stroke-width:8px;"/>
+        <path d="M152.8,148.4L199.6,196.2" style="fill:none;stroke:rgb(52,37,0);stroke-width:20px;"/>
+        <path d="M88.4,78.2C96.2,71.4 106.9,68.2 117.1,68.9" style="fill:none;stroke:rgb(255,255,255);stroke-width:8px;opacity:0.65;"/>
+    </g>
+</svg>

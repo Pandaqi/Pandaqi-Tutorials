@@ -1,4 +1,23 @@
 <!DOCTYPE html>
+{{/* Build the list paginator before <head>, so /page/2/ can name itself in the
+     canonical URL. list.html reuses the paginator and layout style from here. */}}
+{{- if or (eq .Kind "section") (eq .Kind "taxonomy") (eq .Kind "term") -}}
+	{{- $layoutStyle := "grid" -}}
+	{{- $page_select := (where .Pages "Section" .Section) -}}
+	{{- with index $page_select 0 -}}
+		{{- if eq .Params.type "article" -}}
+			{{- $layoutStyle = "list" -}}
+			{{- $page_select = (where $.Pages.ByWeight "Section" $.Section) -}}
+		{{- end -}}
+	{{- end -}}
+	{{- $pages := $page_select -}}
+	{{- if .Data.Plural -}}{{- $pages = .Pages -}}{{- end -}}
+	{{- $paginator := .Paginate $pages -}}
+	{{- $.Store.Set "list_paginator" $paginator -}}
+	{{- $.Store.Set "list_layout_style" $layoutStyle -}}
+	{{- $.Store.Set "list_page_url" $paginator.URL -}}
+	{{- $.Store.Set "list_page_number" $paginator.PageNumber -}}
+{{- end -}}
 <html lang="{{ .Site.Language.Locale }}">
 {{ block "head" . }}
 	{{ partial "head.html" . }}

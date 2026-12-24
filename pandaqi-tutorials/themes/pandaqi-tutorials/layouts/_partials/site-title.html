@@ -16,5 +16,9 @@
 {{ if .IsHome }}
     {{ $title = "Pandaqi Tutorials | Free learning for everyone" }}
 {{ end }}
+{{ $page_number := int (or (.Store.Get "list_page_number") 1) }}
+{{ if gt $page_number 1 }}
+    {{ $title = printf "%s (Page %d)" $title $page_number }}
+{{ end }}
 
 {{ return $title }}

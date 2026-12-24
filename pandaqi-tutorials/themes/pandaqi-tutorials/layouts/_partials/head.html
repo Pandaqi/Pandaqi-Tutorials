@@ -10,14 +10,19 @@
 	{{ if not $description }}{{ with .Params.description }}{{ $description = . }}{{ end }}{{ end }}
 	{{ if not $description }}{{ $description = .Summary | plainify | truncate 160 }}{{ end }}
 	{{ if not $description }}{{ $description = .Site.Params.description | default "Free, playful tutorials in programming, writing, design, music, health and more." }}{{ end }}
+	{{ $page_number := int (or (.Store.Get "list_page_number") 1) }}
+	{{ if gt $page_number 1 }}{{ $description = printf "Page %d. %s" $page_number $description }}{{ end }}
 
 	{{ $ogImage := "theme/front-page-image.webp" | absURL }}
 
 	<title>{{ $title }}</title>
 	<meta name="description" content="{{ $description }}">
 	<meta name="author" content="{{ .Site.Params.author }}">
-	<link rel="canonical" href="{{ .Permalink }}">
-	<meta name="robots" content="index, follow, max-image-preview:large">
+	{{- $canonical := .Permalink -}}
+	{{- with .Store.Get "list_page_url" }}{{ $canonical = absURL . }}{{ end -}}
+	<link rel="canonical" href="{{ $canonical }}">
+	{{- $no_index := or (eq .Kind "404") (eq .Type "search") (and (or (eq .Kind "term") (eq .Kind "taxonomy")) (lt (len .Pages) 2)) -}}
+	<meta name="robots" content="{{ if $no_index }}noindex, follow{{ else }}index, follow, max-image-preview:large{{ end }}">
 	<link rel="sitemap" type="application/xml" href="{{ "sitemap.xml" | absURL }}">
 	{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $.Site.Title }}">{{ end }}
 

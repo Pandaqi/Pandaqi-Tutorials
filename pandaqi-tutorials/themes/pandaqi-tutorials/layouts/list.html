@@ -24,24 +24,9 @@
 			{{ end }}
 		</header>
 		
-		{{ $layoutStyle := "grid" }}
-		{{ $pages := slice }}
-		{{ $is_taxonomy := .Data.Plural }}
-		{{ $page_select := (where .Pages "Section" .Section) }}
-
-		{{ $first_page := index $page_select 0 }}
-		{{ if eq $first_page.Params.type "article" }}
-			{{ $layoutStyle = "list" }}
-			{{ $page_select = (where .Pages.ByWeight "Section" .Section) }}
-		{{ end }}
-
+		{{ $layoutStyle := .Store.Get "list_layout_style" | default "grid" }}
+		{{ $pages := (.Store.Get "list_paginator").Pages }}
 		{{ $is_grid := eq $layoutStyle "grid" }}
-		{{ if $is_taxonomy }}
-			{{ $pages = .Paginator.Pages }}
-		{{ else }}
-			{{ $paginator := .Paginate $page_select }} <!-- global paginate can be overriden by adding a number at the end of this! -->
-			{{ $pages = $paginator.Pages }}
-		{{ end }}
 
 		{{ if eq (len $pages) 0 }}
 			<div class="coming-soon-message">
